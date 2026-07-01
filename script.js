@@ -1,0 +1,299 @@
+const header = document.querySelector("[data-header]");
+const navToggle = document.querySelector("[data-nav-toggle]");
+const nav = document.querySelector("[data-nav]");
+const loader = document.querySelector("[data-loader]");
+
+// Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
+const TEAM_ROSTER = {
+  executives: [
+    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "center 62%", imageScale: "1.15", linkedin: "https://www.linkedin.com/in/kveragoblue/" },
+    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "center 28%", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/" },
+    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam" },
+    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik" },
+    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio" },
+    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%" },
+    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296" },
+  ],
+  directors: [
+    { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
+    { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
+    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a" },
+    { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-" },
+    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350" },
+  ],
+};
+
+const PROGRAM_DIRECTOR_MAP = {
+  "startup-career-fair": "Grant Richmond",
+  mtank: "Fiona Jobson",
+  trailblaze: "Devyn Sivin",
+};
+
+function findTeamMember(name) {
+  return [...TEAM_ROSTER.executives, ...TEAM_ROSTER.directors].find((member) => member.name === name);
+}
+
+function sitePrefix() {
+  return window.location.pathname.includes("/programs/") ? "../" : "./";
+}
+
+function assetPath(relativePath) {
+  if (!relativePath.startsWith("./assets/")) return relativePath;
+  return `${sitePrefix()}${relativePath.slice(2)}`;
+}
+
+function renderTeam() {
+  document.querySelectorAll("[data-team-group]").forEach((group) => {
+    const members = TEAM_ROSTER[group.dataset.teamGroup] || [];
+    group.innerHTML = members.map((member, index) => {
+      const portrait = member.image
+        ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
+        : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
+      const profile = member.linkedin
+        ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
+        : "";
+      const bio = member.bio
+        ? `<details class="person-bio"><summary>Read bio</summary><p>${member.bio}</p></details>`
+        : "";
+      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><h3>${member.name}</h3><p>${member.title}</p>${profile}${bio}</div></article>`;
+    }).join("");
+  });
+}
+
+renderTeam();
+
+function renderProgramDirectors() {
+  document.querySelectorAll("[data-program-director]").forEach((card) => {
+    const directorName = PROGRAM_DIRECTOR_MAP[card.dataset.programDirector];
+    if (!directorName) return;
+    const member = findTeamMember(directorName);
+    if (!member) return;
+
+    const portrait = member.image
+      ? `<div class="program-director-portrait"><img src="${assetPath(member.image)}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}" /></div>`
+      : "";
+    const linkedin = member.linkedin
+      ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
+      : "";
+
+    card.innerHTML = `
+      ${portrait}
+      <p class="eyebrow dark">Program director</p>
+      <h3>${member.name}</h3>
+      <p>${member.title}</p>
+      ${linkedin}
+    `;
+    card.classList.add("reveal");
+  });
+}
+
+renderProgramDirectors();
+
+function animateStats() {
+  const stats = document.querySelectorAll("#impact .stat strong");
+  if (!stats.length) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  stats.forEach((stat) => {
+    const raw = stat.textContent.trim();
+    const suffix = raw.includes("+") ? "+" : "";
+    const target = Number.parseInt(raw.replace(/[^\d]/g, ""), 10);
+    if (!Number.isFinite(target)) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          const start = performance.now();
+          const duration = 900;
+          const tick = (now) => {
+            const progress = Math.min((now - start) / duration, 1);
+            const value = Math.round(target * (1 - (1 - progress) ** 3));
+            stat.textContent = `${value.toLocaleString()}${suffix}`;
+            if (progress < 1) window.requestAnimationFrame(tick);
+          };
+          window.requestAnimationFrame(tick);
+        });
+      },
+      { threshold: 0.4 },
+    );
+    observer.observe(stat.closest(".stat") || stat);
+  });
+}
+
+animateStats();
+
+function initMcoPhaseSpy() {
+  const phases = document.querySelectorAll(".mco-phase");
+  if (!phases.length || !("IntersectionObserver" in window)) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          phases.forEach((phase) => phase.classList.remove("is-active"));
+          entry.target.classList.add("is-active");
+        }
+      });
+    },
+    { threshold: 0.55, rootMargin: "-10% 0px -35% 0px" },
+  );
+
+  phases.forEach((phase) => observer.observe(phase));
+}
+
+initMcoPhaseSpy();
+
+const revealEls = document.querySelectorAll(".reveal, [data-program-director]");
+
+document.querySelectorAll("[data-reveal-stagger]").forEach((group) => {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  group.querySelectorAll(".reveal").forEach((el, index) => {
+    el.style.transitionDelay = reduced ? "0ms" : `${index * 80}ms`;
+  });
+});
+
+function runHeroEntrance() {
+  const heroEntries = document.querySelectorAll(".hero-enter");
+  if (!heroEntries.length) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    heroEntries.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+  window.requestAnimationFrame(() => {
+    heroEntries.forEach((el) => el.classList.add("is-visible"));
+  });
+}
+
+const LOADER_KEY = "mpowered-loader-seen";
+const LETTER_COUNT = 24;
+const LETTER_DELAY_MS = 22;
+const LOGO_HOLD_MS = 50;
+
+function hideLoader() {
+  loader?.classList.add("is-hidden");
+}
+
+function runLoader() {
+  if (!loader) {
+    return;
+  }
+
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const alreadySeen = window.sessionStorage.getItem(LOADER_KEY) === "1";
+
+  if (prefersReducedMotion || alreadySeen) {
+    hideLoader();
+    runHeroEntrance();
+    return;
+  }
+
+  window.sessionStorage.setItem(LOADER_KEY, "1");
+  const totalMs = LETTER_COUNT * LETTER_DELAY_MS + 420 + LOGO_HOLD_MS;
+  window.setTimeout(() => {
+    hideLoader();
+    runHeroEntrance();
+  }, totalMs);
+}
+
+if (loader) {
+  runLoader();
+} else {
+  hideLoader();
+  runHeroEntrance();
+}
+
+function setHeaderState() {
+  header?.classList.toggle("is-raised", window.scrollY > 10);
+}
+
+navToggle?.addEventListener("click", () => {
+  const open = !header.classList.contains("is-open");
+  header.classList.toggle("is-open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+  navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+});
+
+nav?.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    header?.classList.remove("is-open");
+    navToggle?.setAttribute("aria-expanded", "false");
+    navToggle?.setAttribute("aria-label", "Open navigation");
+  });
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && header?.classList.contains("is-open")) {
+    header.classList.remove("is-open");
+    navToggle?.setAttribute("aria-expanded", "false");
+    navToggle?.setAttribute("aria-label", "Open navigation");
+    navToggle?.focus();
+  }
+});
+
+const navLinks = Array.from(document.querySelectorAll(".nav-primary a, .nav a[href^='#']"));
+
+function getNavHash(href) {
+  if (!href) return "";
+  if (href.startsWith("#")) return href.slice(1);
+  const hashIndex = href.indexOf("#");
+  return hashIndex >= 0 ? href.slice(hashIndex + 1) : "";
+}
+
+const navSections = navLinks
+  .map((link) => {
+    const hash = getNavHash(link.getAttribute("href") || "");
+    const section = hash ? document.getElementById(hash) : null;
+    return section ? { link, section } : null;
+  })
+  .filter(Boolean);
+
+function setActiveNav() {
+  if (!navSections.length) return;
+  const offset = (header?.offsetHeight || 72) + 24;
+  const position = window.scrollY + offset;
+
+  navLinks.forEach((link) => link.classList.remove("is-active"));
+
+  const aboutSection = document.getElementById("about");
+  if (aboutSection && position < aboutSection.offsetTop - 48) {
+    return;
+  }
+
+  let current = null;
+  navSections.forEach((entry) => {
+    if (entry.section.offsetTop <= position) current = entry;
+  });
+
+  if (current && !current.link.hasAttribute("aria-current")) {
+    current.link.classList.add("is-active");
+  }
+}
+
+window.addEventListener("scroll", () => {
+  setHeaderState();
+  setActiveNav();
+}, { passive: true });
+setHeaderState();
+setActiveNav();
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.14, rootMargin: "0px 0px -8% 0px" },
+  );
+
+  revealEls.forEach((el) => {
+    observer.observe(el);
+  });
+} else {
+  revealEls.forEach((el) => el.classList.add("is-visible"));
+}

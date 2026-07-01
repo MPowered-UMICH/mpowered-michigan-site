@@ -1,0 +1,432 @@
+# Codex Handoff - MPowered Michigan Site
+
+## Goal
+
+Prepare and iterate the MPowered Entrepreneurship website as a Codex-ready project with all current context, content constraints, design direction, source materials, and review criteria in one place.
+
+## Required Codex Materials
+
+Read these before substantial implementation or final review:
+
+- [AGENTS.md](./AGENTS.md) - Codex auto-loaded project rules.
+- [SITE_CREATION_SKILLS.md](./SITE_CREATION_SKILLS.md) - Codex copy of the site-creation skill pack used for Cursor direction.
+- [CURSOR_HANDOFF.md](./CURSOR_HANDOFF.md) - prior Cursor handoff and June 18/19 prep record.
+
+Skill pack included:
+
+- `website-experience-builder`
+- `site-quality-rubric-neighbormind-level`
+- `design-taste-frontend`
+
+## Current State
+
+### June 19 programs, partners, and MCombinator launch pass
+
+- `team.html` and `TEAM_ROSTER` were intentionally left unchanged.
+- Homepage `#programs` is now a user-controlled seven-program selector with explicit visual weight for MCombinator, Startup Career Fair, and MTank. It includes TrailBlaze, Innovation Challenge, Marketing, and 1K Pitches without reverting to an equal card grid.
+- MCombinator now uses the confirmed facts in `MCOMBINATOR_RESEARCH.md`: one-semester format, five-startup cohort, 0% mandatory equity, $1K-$2K micro-grants, mentorship, voluntary Give-Back Pledge, four curriculum phases, Sophia Figueroa and Ivana Vera Sanchez as Managing Directors, and the September 13 / September 20 timeline.
+- The public Apply Now route uses the confirmed MPowered email because no application URL is published in the project.
+- Added a tiered partner system on the homepage and a dedicated `partners.html` page using only the approved logos in `assets/partners/`.
+- Partner relationships are presented as institutional credibility (CFE + Ross +Impact Studio), brand clout (Red Bull + GitHub), and startup ecosystem (Ann Arbor SPARK + Zell Lurie Institute).
+- Desktop and mobile selectors are user-controlled and keyboard-accessible. New transitions are disabled under `prefers-reduced-motion`.
+
+### June 19 confirmed team roster correction
+
+- Public roster source of truth is now the user-confirmed 12-person list in `TEAM_ROSTER`; old official-site assignments must not be restored.
+- Executive team: Karen Vera Sanchez (Co-President), Elliott Hayes (Co-President), Masson Sam (CTO), Aleena Malik (CMO), Halley Maglio (Chief Outreach Officer), Lauren Smith (COO), and Srinitya Pamulapati (CFO).
+- Program directors: Ivana Vera Sanchez and Sophia Figueroa (MCombinator Co-Directors), Devyn Sivin (TrailBlaze), Fiona Jobson (MTank), and Grant Richmond (Startup Career Fair).
+- Lauren Smith has no published LinkedIn until a URL is confirmed. Ivana's optional local image path is not used because `assets/ivana-vera-sanchez.jpg` does not currently exist.
+- Only Ivana and Sophia have confirmed public bios. Bio dropdowns remain conditional in `script.js`.
+- Stale program-page assignments for Sam Yu, Aleena Malik, Lauren Smith, and Ivana Vera were removed or corrected.
+- User-approved local assets added: `mpowered-campus-logo.png`, `mpowered-team-group.jpg`, `karen-vera-sanchez.jpg`, `elliott-hayes.jpg`, and `fiona-jobson.jpeg`. The group and portrait images were mechanically resized/compressed for web use; source attachments were not altered.
+- Public LinkedIn/profile-scraper attempts for remaining headshots hit the LinkedIn auth wall or rate limiting. Do not claim those images were retrieved; logged-in Chrome requires separate explicit approval as a fallback.
+
+### June 19 immersive redesign correction
+
+- Previous 91/100 claim was too generous; the pre-redesign build was reassessed at 68/100 because repeated bordered grids, a dashboard-like hero, generic typography rhythm, and limited purposeful motion made it feel generated.
+- Homepage now uses approved remote Startup Career Fair media as its real first-viewport focal point; no asset was downloaded or saved.
+- Removed the hero dashboard, infinite program ticker, and generic history card grid.
+- Programs now use an editorial index, while impact, involvement, and MCombinator each have distinct section compositions.
+- Pathfinder is the signature interaction, with program codes, clearer active state, purposeful result continuity, and responsive single-column behavior.
+- Team page uses large 4:5 portrait frames; missing approved headshots use restrained numbered frames rather than fake portraits or initial tiles.
+- Bio dropdowns are data-driven and render only when a confirmed bio exists. Ivana Vera Sanchez and Sophia Figueroa currently have confirmed bios.
+- Shared program detail pages now use landscape media and open editorial sidebars instead of square media/card-box layouts.
+- Loader is shortened to roughly one second and still bypassed for reduced-motion users.
+
+### June 19 Codex launch-quality pass
+
+- Homepage now leads with MPowered as Michigan's student-led entrepreneurship home and features MCombinator directly in the hero.
+- Added a visitor-controlled entrepreneurship pathfinder routing to all six programs or the partner/contact path.
+- Removed unconfirmed application/interview and MCombinator process claims from public copy.
+- Reframed the MCombinator homepage and detail page around confirmed facts only: it is a new MPowered program, its team is coordinating promotion with CFE, and details/questions have a dedicated route.
+- `team.html` now renders from the centralized confirmed `TEAM_ROSTER` in `script.js`; only approved local imagery is used, with initial fallbacks for missing headshots.
+- Current displayed roster uses `Srinitya Pamulapati` and `Sophia Figueroa` per the latest confirmed roster.
+- Approved headshots and missing LinkedIn URLs remain the largest team-page content gap; no assets were downloaded or saved in this pass.
+
+This is a static site in `/Users/masclaw/.openclaw/workspace/mpowered-michigan-site`.
+
+Current pages:
+
+- `index.html` - home, programs, history, work, MCombinator, join/contact CTA.
+- `team.html` - executive team and program directors.
+- `contact.html` - contact routes for students, startups, CFE/partners, community.
+- `programs/*.html` - program detail pages.
+
+Current assets:
+
+- `assets/mpowered-logo.png`
+- `assets/mpowered-loader.json`
+- `assets/lottie.min.js`
+- `assets/masson-sam.jpg`
+
+Current implementation:
+
+- Static HTML/CSS/JS with no build step.
+- Responsive navigation with mobile menu.
+- Lottie loader.
+- Scroll reveal animations.
+- Program interaction rail for Innovation Challenge, Startup Career Fair, MTank, TrailBlaze, Marketing, and MCombinator.
+- MTank visual has a subtle shark-fin animation.
+- Team page includes Masson Sam as Chief Technology Officer.
+- Masson LinkedIn is `https://www.linkedin.com/in/masson-sam`.
+
+## Run
+
+```bash
+cd /Users/masclaw/.openclaw/workspace/mpowered-michigan-site
+python3 -m http.server 5182 --bind 127.0.0.1
+```
+
+Preview:
+
+- `http://127.0.0.1:5182/`
+- `http://127.0.0.1:5182/team.html`
+- `http://127.0.0.1:5182/contact.html`
+
+Last known QA:
+
+- `/`, `/team.html`, and `/contact.html` returned HTTP 200.
+- `assets/mpowered-loader.json` validated with `python3 -m json.tool`.
+- Public copy was scanned for demo/placeholder/TODO language.
+- Old Chief Operating Officer wording was removed.
+
+## Design Read
+
+Reading this as: a University of Michigan student entrepreneurship organization site for students, founders, sponsors, alumni, CFE partners, and the broader Michigan startup ecosystem, with a Michigan-bold, ambitious, student-led, credible, energetic feel, where the main conversions are joining the interest list/newsletter, exploring programs/events, and giving sponsors/alumni a clear engagement path.
+
+Experience loop:
+
+- Hook: MPowered is the student-led entrepreneurship home at Michigan.
+- Orient: visitors quickly understand programs, events, team, and how to get involved.
+- Invite: visitors choose their path as curious student, founder, sponsor, alumni, or event attendee.
+- Prove: real programs, events, team, photos, social presence, event examples, sponsor/alumni context.
+- Reward: each section or interaction gives visitors a clearer program, event, person, or next step.
+- Convert: join interest list, subscribe, attend an event, explore a program, or contact MPowered.
+
+## Quality Bar
+
+Build toward a 90+/100 launch-quality score.
+
+Hard fails:
+
+- Generic hero.
+- No clear conversion path.
+- No signature moment.
+- Repeated card grids only.
+- Invented proof.
+- Broken mobile layout.
+- Broken contact path.
+- Unmotivated motion.
+- Reduced-motion ignored.
+- Slow, jumpy, or visibly janky page.
+
+Signature moment target:
+
+- Build or improve an entrepreneurship pathfinder or program selector.
+- It should route visitors toward MCombinator, MTank, TrailBlaze, Startup Career Fair, newsletter, student involvement, or sponsor/alumni contact.
+- It should help users understand themselves, the offer, or their next best step.
+
+Motion standard:
+
+- Motion must explain, guide, respond, connect state, or express MPowered's brand character.
+- Avoid random parallax, auto-advancing key content, custom cursors, decorative particles, and motion that fights CTAs.
+- Respect reduced-motion preferences.
+
+## Rubric
+
+Score serious passes out of 100:
+
+- First viewport and hook: 12 pts.
+- Clarity and scannability: 10 pts.
+- Experience loop and story: 12 pts.
+- Visual system and brand feel: 10 pts.
+- Real assets and trust: 12 pts.
+- Signature moment: 12 pts.
+- Motion and interaction: 10 pts.
+- Conversion and functionality: 12 pts.
+- Mobile, accessibility, performance: 10 pts.
+
+Final review format:
+
+- Score: `[x]/100`.
+- Experience verdict: sticky / clear but flat / pretty but confusing / broken.
+- Top 3 strengths.
+- Top 3 gaps.
+- Best signature moment.
+- Weakest section.
+- Highest-ROI next change.
+- Missing assets blocking quality.
+- Motion verdict: useful / excessive / underused / broken.
+- Conversion verdict: clear / unclear / too high-friction / broken.
+
+## Source Material
+
+Official MPowered site:
+
+- `https://mpowered.umich.edu/`
+- Team page: `https://mpowered.umich.edu/team.html`
+
+Remote media currently referenced from official MPowered assets:
+
+- Startup Career Fair: `https://mpowered.umich.edu/img/scf-gif.gif`
+- TrailBlaze: `https://mpowered.umich.edu/img/trailblaze-gif.gif`
+- MTank: `https://mpowered.umich.edu/img/final_mtank2_16x9.png`
+- Current team headshots from `https://mpowered.umich.edu/img/...`
+
+Important: these remote images are not downloaded into the project. Replace them with approved local MPowered assets only after the team shares or approves them.
+
+Useful Drive / email artifacts:
+
+- `MCombinator Website info`: `https://docs.google.com/document/d/1fetQ5ILO-8fVELTHN467UooSspPRDzI04yZY5Ks-8yw/edit`
+- `MTank Instagram 25-26`: `https://docs.google.com/document/d/1guO2G1Mo8TZY2TNTj0IZPZMx9LGkaW8A0JdPBkLnGlo/edit`
+- `MTank Marketing Deliverables`: `https://docs.google.com/document/d/1ypSY0fELO8wFqPdlbdlVyO2lBmWaf_X-bIiZnPhWXOM/edit`
+- `Network MPowered`: `https://docs.google.com/spreadsheets/d/1CY4gCEA2BlKKCTKUFo35O_OtdeZNI6nT8aNaV4rlshw/edit`
+- `MTank 2026 Event`: `https://docs.google.com/presentation/d/1GQ5Dpha-XHlusEcrUnNufUbWuLyF3Oulxaj_MxhK5u4/edit`
+- `MTank Marketing 2025-2026` folder: `https://drive.google.com/drive/folders/1Q2fOBCPYGkH2C9e89RZtHia3rzgYfoWJ`
+- `MTank Logo.jpg`: `https://drive.google.com/file/d/19HqMyzFKJZxARM3UuqHKxTZ99cR0DOsd/view`
+- `MTank Poster 2026 Draft 2`: `https://drive.google.com/file/d/1sBJy3eJ6Dvbzt8Qkm6DAFy5bvonGq8_S/view`
+- `Fav part of mpowered 2.mp4`: `https://drive.google.com/file/d/10XkZbD5l84o_-KE7xyzPa69yjRQIzJMO/view`
+
+Do not download or save attachments/assets from these sources without Masson's explicit approval.
+
+## Confirmed / User-Provided Team Prep
+
+Confirmed or user-provided roster for prep:
+
+- Karen Vera Sanchez - Co-President.
+- Elliott Hayes - Co-President.
+- Masson Sam - Chief Technology Officer.
+- Aleena Malik - Chief Marketing Officer.
+- Halley Maglio - Chief Outreach Officer.
+- Lauren Smith - Chief Operating Officer.
+- Sri Pamulapati - Chief Financial Officer.
+- Ivana Vera - Co-Director of MCombinator.
+- Sophie Figueroa - Co-Director of MCombinator.
+- Devyn Sivin - Director of TrailBlaze.
+- Fiona Jobson - Director of MTank.
+- Grant Richmond - Director of Startup Career Fair.
+
+Ready-to-implement Ivana entry once the image exists locally:
+
+```js
+{
+  name: "Ivana Vera Sanchez",
+  title: "Co-Director of MCombinator",
+  linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307",
+  image: "assets/ivana-vera-sanchez.jpg",
+  imageStatus: "Provided in chat; needs to be saved into project before use.",
+  bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability."
+}
+```
+
+Confirmed co-president entries:
+
+```js
+[
+  {
+    name: "Karen Vera Sanchez",
+    title: "Co-President",
+    linkedin: "https://www.linkedin.com/in/kveragoblue/"
+  },
+  {
+    name: "Elliott Hayes",
+    title: "Co-President",
+    linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/"
+  }
+]
+```
+
+Sophia Figueroa email info from June 17:
+
+- Role: `MCombinator Co-director`.
+- LinkedIn: `www.linkedin.com/in/figueroa-sophia`.
+- Bio: `Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity.`
+- Her headshot attachment exists in email but is not saved locally. Ask before downloading/saving it.
+
+Ivana Vera Sanchez email info:
+
+- Role: `Co-Director of MCombinator`.
+- LinkedIn: `https://www.linkedin.com/in/ivana-vera-2217b9307`.
+- Bio: `Ivana is from Mexico City. Currently a sophomore, majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability.`
+- Headshot was provided in chat. Save it as `assets/ivana-vera-sanchez.jpg` only if Masson has placed the image file into the project or explicitly approves saving/downloading it.
+
+Fiona Jobson LinkedIn:
+
+- Masson confirmed Fiona's LinkedIn on June 19, 2026: `https://www.linkedin.com/in/fiona-j-`.
+
+Lauren Smith LinkedIn:
+
+- Needs confirmation. Masson's June 19 note did not include a clear Lauren URL. Do not guess or publish a Lauren LinkedIn until confirmed.
+
+Name/title cleanup:
+
+- User called her `Sophie Figueroa`; email signature says `Sophia Figueroa`, and LinkedIn slug is `figueroa-sophia`. Confirm preferred display name before launch.
+- User wrote `Ivana Vera`; latest bio says `Ivana Vera Sanchez`. Use `Ivana Vera Sanchez` unless she/Masson asks for a shorter display name.
+- User wrote `Sri Pamulapati`; emails show `Srinitya Pamulapati`. Confirm preferred display name before launch.
+- Use consistent title casing: `Co-Director of MCombinator`, `Director of TrailBlaze`, `Director of MTank`, etc.
+
+Available team emails from MPowered headshot / leadership threads:
+
+- Aleena Malik: `aleenam@umich.edu`.
+- Halley Maglio: `halleyma@umich.edu`.
+- Lauren Smith: `laurenis@umich.edu`.
+- Srinitya Pamulapati: `srinitya@umich.edu`.
+- Ivana Vera Sanchez: `ivanasan@umich.edu`.
+- Sophia Figueroa: `sophfig@umich.edu`.
+- Devyn Sivin: `devynsiv@umich.edu` / `devynssivin@gmail.com` appeared in one headshot email.
+- Fiona Jobson: `fjobson@umich.edu`.
+- Grant Richmond: `rigrant@umich.edu`.
+
+Confirmed president context:
+
+- Masson confirmed Karen Vera Sanchez and Elliott Hayes as MPowered Co-Presidents on June 19, 2026.
+- Karen LinkedIn: `https://www.linkedin.com/in/kveragoblue/`.
+- Elliott LinkedIn: `https://www.linkedin.com/in/elliott-hayes-ba951a294/`.
+- Nicholas Moroz appears in an MPowered executive board meeting invite and OpenClaw opportunity thread; only include if confirmed.
+
+## MCombinator Context
+
+- Ivana Vera Sanchez emailed on June 9 about adding MCombinator to the MPowered website.
+- The MCombinator team is working on a promotional campaign with CFE.
+- CFE requested a website where people can learn more about the new program.
+- Ivana shared a Google Doc named `MCombinator Website info`.
+- Current CLI access could not read that doc body because the Docs API is disabled for the UMich OAuth project. Masson should open the doc manually or re-auth Docs before relying on its details.
+- Until the doc is available, use only confirmed MCombinator framing and avoid invented application details, timelines, outcomes, or eligibility rules.
+
+## Additional MPowered Context
+
+- MPowered leadership application email gives useful public-facing language: MPowered is looking for people ready to build, lead, take initiative, and create an inclusive, energized community around entrepreneurship.
+- Public MPowered Instagram from email signature: `https://instagram.com/mpoweredentrepreneurship`.
+- Leadership application form from email: `https://forms.gle/mLm8XkYzzx47zRah6` historical 2026-2027 application; reuse only if still current.
+- General meetings have been framed as required member meetings, usually 6-7 PM, with examples at the Michigan League Building and mass meetings.
+- MTank event copy from March email: Shark Tank-style event where students pitch business ideas to a team of "sharks"; winner receives a prize; event includes free food and networking.
+- MTank 2026 event example: Friday, March 27, 2026, 3:30-5 PM, Union Room 2210 ABC.
+- MPowered headshots were coordinated for new exec/directors at the Robotics Building, 2505 Hayward St, Ann Arbor, MI 48109. This implies official exec/director headshots may exist from April 2026.
+- Drop the Google Apps Script POKE SCRIPT issue from the active MPowered plate.
+- Most useful next work is MPowered site iteration before the June 25 website check-in.
+
+## Needs From MPowered
+
+- Official domain decision.
+- Strongest event photos/videos for hero, programs, and work section.
+- Official MCombinator description, application timeline, audience, and CTA.
+- Final team roster, titles, headshots, and LinkedIn links.
+- Confirmation whether Sophia Figueroa should be added to the team page now, and whether her title should read `MCombinator Co-director`, `Co-Director of MCombinator`, or another house style.
+- Confirmation that Ivana's provided headshot may be saved locally as `assets/ivana-vera-sanchez.jpg`.
+- Preferred contact email/forms by route.
+- Sponsor/startup partner logos if allowed.
+- Accessibility and mobile QA before launch.
+
+## Best Next Codex Tasks
+
+1. Audit the existing pages in browser at `/`, `/team.html`, and `/contact.html`.
+2. Strengthen the homepage hierarchy so it has a clearer join path, stronger program CTAs, real proof, and visible links to Instagram/application/contact.
+3. Add or improve the entrepreneurship pathfinder/program selector.
+4. Rebuild `team.html` around the confirmed roster; implement fully confirmed entries and keep missing facts private.
+5. Improve MCombinator content using only confirmed copy until the Google Doc details are available.
+6. Strengthen MTank copy with Shark Tank-style student pitch framing, prize, food, networking, and real event assets once approved.
+7. Replace or localize remote MPowered media only after assets are approved/shared.
+8. Run mobile checks for nav, hero, program grid, team cards, and contact routes.
+9. Score the result using the rubric above and fix hard fails before calling it ready.
+
+## Suggested First Codex Prompt
+
+```text
+Read AGENTS.md and CODEX_HANDOFF.md first. Use them as the source of truth.
+
+Work on the MPowered Michigan static site. The goal is launch-quality iteration before the June 25 website check-in, not a broad framework rewrite.
+
+Start by auditing index.html, team.html, contact.html, styles.css, and script.js. Then propose and implement the highest-ROI first pass:
+- strengthen homepage hierarchy and conversion paths,
+- add or improve the entrepreneurship pathfinder/program selector,
+- make MCombinator clearer without inventing details,
+- make team.html easier to update from the confirmed roster,
+- preserve all existing functionality.
+
+Do not invent missing bios, headshots, sponsors, stats, dates, application details, testimonials, or logos. Do not download or save attachments/assets without Masson's explicit approval.
+
+Keep the site static and lightweight. Verify desktop/mobile behavior, nav, CTAs, reduced motion, and HTTP 200 for the main pages. Score the result against the rubric before calling it ready.
+```
+
+## Verification Commands
+
+```bash
+cd /Users/masclaw/.openclaw/workspace/mpowered-michigan-site
+python3 -m http.server 5182 --bind 127.0.0.1
+curl -I --max-time 3 http://127.0.0.1:5182/
+curl -I --max-time 3 http://127.0.0.1:5182/team.html
+curl -I --max-time 3 http://127.0.0.1:5182/contact.html
+python3 -m json.tool assets/mpowered-loader.json >/dev/null
+rg -n "TODO|placeholder|demo|lorem|fake|sample" .
+```
+
+---
+
+## MCombinator Deep Research (Added June 19, 2026)
+
+Full MCombinator research is now in `MCOMBINATOR_RESEARCH.md`. Read it before working on MCombinator content.
+
+Key additions:
+- MCombinator is MPowered's one-semester pre-seed student startup accelerator
+- 5-startup cohort, 4-phase curriculum (Problem & Market → MVP Sprint → Early Traction → Demo Day)
+- Zero mandatory equity, micro-grants ($1,000-$2,000), exclusive mentorship
+- CFE and Ross Business+Impact Studio partnerships confirmed
+- Application timeline: open April 15, close Sept 13, cohort announced Sept 20
+- Sophia Figueroa and Ivana Vera Sanchez are Managing Directors
+- Give-Back Pledge: voluntary 1-2% SAFE or future donation
+
+Do not invent: application URL, faculty names, sponsor logos, demo day dates, testimonials.
+Title preference (Managing Director vs Co-Director) needs confirmation.
+
+---
+
+## CFE Deep Research (Added June 19, 2026)
+
+Full CFE research is in `CFE_RESEARCH.md`. Read it before writing about CFE or the MCombinator-CFE partnership.
+
+Key points:
+- CFE founded 2008 by Dr. Thomas Zurbuchen, College of Engineering
+- Mission: unlock entrepreneurial potential at UM through education, coaching, immersive experiences, industry connections
+- 30,000+ students empowered, 30+ course sections
+- Tagline: LEARN. LAUNCH. LEAD.
+- CFE is the institutional backbone; MPowered is the student-led engine — they are symbiotic, not hierarchical
+- Ivana Vera Sanchez personally bridges both: Trailblaze Director + ELP 2026-27 Cohort + MCombinator Managing Director
+- MCombinator's CFE partnership gives teams access to tech innovation resources, expert faculty, and deep-tech/software tools
+- Ross Business+Impact Studio is the second confirmed MCombinator partner (business frameworks, impact design, strategic ops)
+
+---
+
+## CFE & Ross Deep Research UPDATE (June 19, 2026)
+
+Full research saved to `CFE_RESEARCH.md`. This replaces the earlier CFE section in this handoff.
+
+Key additions from deep research:
+- CFE operates on LEARN / LAUNCH / LEAD three-pillar structure
+- Fuel program: rolling 4x/year, SBIR-style, stage-based grants ($500 Jumpstart to larger amounts), 12-week milestones
+- ELP: year-long selective program with paired coaching, summer startup internships, US treks
+- Perot Jain TechLab: 3 tracks (Mcity, Electrification, Climate Change), students embed in post-Series A startups
+- Ross +Impact Studio: year-long incubator with Founders Program ($2K prototype funding, Friday coworkings, free breakfast, expert coaching) + Applebaum Impact Design Fellows
+- 15-Credit Entrepreneurship Minor open to all undergrads
+- 30+ ENTR course sections, 12-credit Graduate Certificate
+- Ivana Vera Sanchez is the living bridge: MPowered Trailblaze Director + CFE ELP 2026-27 Cohort + MCombinator Managing Director + CFE blog contributor
+- Collaboration page should show MPowered at the center of the CFE-Ross-MPowered triangle
