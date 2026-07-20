@@ -1,5 +1,18 @@
 # MPowered Michigan Site Handoff
 
+## July 2026 Asset Integration Pass
+
+- Fall 2026 MPowered application form (confirmed): `https://forms.gle/p5iEdFiHLDt48kzQ7`
+- Added Esferica as an MPowered partner (homepage strip + `partners.html`). Replace `assets/partners/esferica.svg` with the official logo export when available.
+- Innovation Challenge page now uses CFE-confirmed event framing (Duderstadt Center, Freenove robotics, GitHub/Freenove/Spherical Logistics/CFE sponsors, prize tiers) plus links to the CFE recap and Google Photos album: `https://photos.app.goo.gl/VJv6fzXSnRH2dH8n7`
+- Interim brand SVGs added from chat-provided logo art:
+  - `assets/mpowered-wordmark.svg`
+  - `assets/programs/mcombinator-logo.svg`
+- Pending local exports from `.ai` source files (user paths on Mac):
+  - `mpowered (1).ai` → replace `assets/mpowered-wordmark.svg` (or add PNG export)
+  - `m combinator art files all (1).ai` → replace `assets/programs/mcombinator-logo.svg`
+- Google Photos album should be downloaded/exported into `assets/programs/innovation-challenge/` before swapping hero media off logo placeholders.
+
 ## July 2026 Logo Asset Drop (Pending)
 
 - Leadership confirmed new logo assets are coming. Hold program and partner logo updates until files are provided in chat or placed under `assets/programs/` and `assets/partners/`.
