@@ -179,8 +179,8 @@ textarea {
 .brand-logo {
   display: block;
   width: auto;
-  height: 34px;
-  border-radius: 3px;
+  height: 38px;
+  border-radius: 0;
 }
 
 .footer-brand .brand-logo {
