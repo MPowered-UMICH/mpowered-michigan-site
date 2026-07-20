@@ -3,7 +3,6 @@
 ## July 2026 Asset Integration Pass
 
 - Fall 2026 MPowered application form (confirmed): `https://forms.gle/p5iEdFiHLDt48kzQ7`
-- Added Esferica as an MPowered partner (homepage strip + `partners.html`). Replace `assets/partners/esferica.svg` with the official logo export when available.
 - Innovation Challenge page now uses CFE-confirmed event framing (Duderstadt Center, Freenove robotics, GitHub/Freenove/Spherical Logistics/CFE sponsors, prize tiers) plus links to the CFE recap and Google Photos album: `https://photos.app.goo.gl/VJv6fzXSnRH2dH8n7`
 - Interim brand SVGs added from chat-provided logo art:
   - `assets/mpowered-wordmark.svg` (navy text for light backgrounds)
