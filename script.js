@@ -2,6 +2,7 @@ const header = document.querySelector("[data-header]");
 const navToggle = document.querySelector("[data-nav-toggle]");
 const nav = document.querySelector("[data-nav]");
 const loader = document.querySelector("[data-loader]");
+const loaderVideo = document.querySelector("[data-loader-video]");
 
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
@@ -149,6 +150,23 @@ function initMcoPhaseSpy() {
 
 initMcoPhaseSpy();
 
+const heroVideo = document.querySelector("[data-hero-video]");
+
+if (heroVideo) {
+  const heroMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const syncHeroMotion = () => {
+    if (heroMotionPreference.matches) {
+      heroVideo.pause();
+      heroVideo.currentTime = 0;
+      return;
+    }
+    heroVideo.play().catch(() => {});
+  };
+
+  syncHeroMotion();
+  heroMotionPreference.addEventListener?.("change", syncHeroMotion);
+}
+
 const revealEls = document.querySelectorAll(".reveal, [data-program-director]");
 
 document.querySelectorAll("[data-reveal-stagger]").forEach((group) => {
@@ -170,13 +188,11 @@ function runHeroEntrance() {
   });
 }
 
-const LOADER_KEY = "mpowered-loader-seen";
-const LETTER_COUNT = 24;
-const LETTER_DELAY_MS = 22;
-const LOGO_HOLD_MS = 50;
+const LOADER_FALLBACK_MS = 2800;
 
 function hideLoader() {
   loader?.classList.add("is-hidden");
+  window.setTimeout(() => loaderVideo?.pause(), 450);
 }
 
 function runLoader() {
@@ -185,20 +201,30 @@ function runLoader() {
   }
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const alreadySeen = window.sessionStorage.getItem(LOADER_KEY) === "1";
-
-  if (prefersReducedMotion || alreadySeen) {
+  if (prefersReducedMotion) {
     hideLoader();
     runHeroEntrance();
     return;
   }
 
-  window.sessionStorage.setItem(LOADER_KEY, "1");
-  const totalMs = LETTER_COUNT * LETTER_DELAY_MS + 420 + LOGO_HOLD_MS;
-  window.setTimeout(() => {
+  let finished = false;
+  const finishLoader = () => {
+    if (finished) return;
+    finished = true;
     hideLoader();
     runHeroEntrance();
-  }, totalMs);
+  };
+
+  window.setTimeout(finishLoader, LOADER_FALLBACK_MS);
+
+  if (!loaderVideo) {
+    finishLoader();
+    return;
+  }
+
+  loaderVideo.currentTime = 0;
+  loaderVideo.addEventListener("ended", finishLoader, { once: true });
+  loaderVideo.play().catch(finishLoader);
 }
 
 if (loader) {

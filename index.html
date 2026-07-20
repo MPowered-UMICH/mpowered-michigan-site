@@ -16,42 +16,14 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260720-partner-media" />
+    <link rel="stylesheet" href="./styles.css?v=20260720-loader-clean-exit" />
   </head>
   <body>
     <div class="loader" data-loader>
-      <div class="loader-brand" aria-label="MPowered Entrepreneurship">
-        <div class="loader-letters" data-loader-letters aria-hidden="true">
-          <div class="loader-line loader-line-main">
-            <span class="loader-char loader-char-m" style="--i: 0">M</span>
-            <span class="loader-char" style="--i: 1">P</span>
-            <span class="loader-char" style="--i: 2">O</span>
-            <span class="loader-char" style="--i: 3">W</span>
-            <span class="loader-char" style="--i: 4">E</span>
-            <span class="loader-char" style="--i: 5">R</span>
-            <span class="loader-char" style="--i: 6">E</span>
-            <span class="loader-char" style="--i: 7">D</span>
-          </div>
-          <div class="loader-line loader-line-sub">
-            <span class="loader-char" style="--i: 8">E</span>
-            <span class="loader-char" style="--i: 9">N</span>
-            <span class="loader-char" style="--i: 10">T</span>
-            <span class="loader-char" style="--i: 11">R</span>
-            <span class="loader-char" style="--i: 12">E</span>
-            <span class="loader-char" style="--i: 13">P</span>
-            <span class="loader-char" style="--i: 14">R</span>
-            <span class="loader-char" style="--i: 15">E</span>
-            <span class="loader-char" style="--i: 16">N</span>
-            <span class="loader-char" style="--i: 17">E</span>
-            <span class="loader-char" style="--i: 18">U</span>
-            <span class="loader-char" style="--i: 19">R</span>
-            <span class="loader-char" style="--i: 20">S</span>
-            <span class="loader-char" style="--i: 21">H</span>
-            <span class="loader-char" style="--i: 22">I</span>
-            <span class="loader-char" style="--i: 23">P</span>
-          </div>
-        </div>
-      </div>
+      <video class="loader-video" data-loader-video muted playsinline preload="auto" aria-hidden="true">
+        <source src="./assets/mpowered-loader-intro-display-matched-v2.mp4?v=display-match-v2" type="video/mp4" />
+      </video>
+      <span class="visually-hidden">Loading MPowered Entrepreneurship</span>
     </div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
@@ -79,7 +51,21 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <img class="hero-media" src="./assets/mpowered-team-group.jpg" alt="MPowered student leadership team on the stairs" />
+        <div class="hero-media" aria-hidden="true">
+          <img class="hero-media-poster" src="./assets/mpowered-hero-poster.jpg" alt="" />
+          <video
+            class="hero-media-video"
+            data-hero-video
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="./assets/mpowered-hero-poster.jpg"
+          >
+            <source src="./assets/mpowered-hero-loop.mp4" type="video/mp4" />
+          </video>
+        </div>
         <div class="container hero-stage">
           <div class="hero-copy hero-enter">
             <p class="hero-kicker">University of Michigan · Student-led entrepreneurship</p>
@@ -302,6 +288,6 @@
       </div>
     </footer>
 
-    <script src="./script.js"></script>
+    <script src="./script.js?v=20260720-loader-clean-exit"></script>
   </body>
 </html>
