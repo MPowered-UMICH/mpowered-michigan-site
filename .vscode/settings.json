@@ -1,0 +1,10 @@
+{
+  "remote.autoForwardPorts": true,
+  "remote.autoForwardPortsSource": "output",
+  "remote.portsAttributes": {
+    "5182": {
+      "label": "MPowered Site",
+      "onAutoForward": "notify"
+    }
+  }
+}

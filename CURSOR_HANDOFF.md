@@ -1,5 +1,32 @@
 # MPowered Michigan Site Handoff
 
+## July 2026 Asset Integration Pass
+
+- Fall 2026 MPowered application form (confirmed): `https://forms.gle/p5iEdFiHLDt48kzQ7`
+- Added Esferica as an MPowered partner (homepage strip + `partners.html`). Replace `assets/partners/esferica.svg` with the official logo export when available.
+- Innovation Challenge page now uses CFE-confirmed event framing (Duderstadt Center, Freenove robotics, GitHub/Freenove/Spherical Logistics/CFE sponsors, prize tiers) plus links to the CFE recap and Google Photos album: `https://photos.app.goo.gl/VJv6fzXSnRH2dH8n7`
+- Interim brand SVGs added from chat-provided logo art:
+  - `assets/mpowered-wordmark.svg` (navy text for light backgrounds)
+  - `assets/mpowered-wordmark-dark.svg` (white text for blue header)
+  - `assets/programs/mcombinator-logo.svg`
+- If chat-uploaded PNG exports do not land in the workspace, drag official exports into those paths to replace the interim SVGs.
+- Pending local exports from `.ai` source files (user paths on Mac):
+  - `mpowered (1).ai` → replace `assets/mpowered-wordmark.svg` (or add PNG export)
+  - `m combinator art files all (1).ai` → replace `assets/programs/mcombinator-logo.svg`
+- Google Photos album should be downloaded/exported into `assets/programs/innovation-challenge/` before swapping hero media off logo placeholders.
+
+## July 2026 Logo Asset Drop (Pending)
+
+- Leadership confirmed new logo assets are coming. Hold program and partner logo updates until files are provided in chat or placed under `assets/programs/` and `assets/partners/`.
+- Homepage partner strip targets: `assets/partners/michigan.png`, `ross-impact.png`, `redbull.svg`, `github-logo.svg`, `spark.svg`, `zli-logo.png`.
+- Program tile targets: `assets/programs/mco-logo.svg`, `scf-gif.gif`, `mtank.png`, `trailblaze.gif`, `ic-logo-16x9.png`, `marketing-logo.png`, `1kp-logo.png`.
+- Do not download or localize remote assets without Masson's explicit approval. Swap paths only after approved files exist locally.
+
+## July 2026 Homepage Hero Pass
+
+- Homepage hero ("Build what's next at Michigan.") now uses a split layout so the full team group photo stays visible without a dark overlay wash.
+- Em dashes were removed from homepage public copy per leadership feedback.
+
 ## June 19 Programs, Partners, and MCombinator Launch Pass
 
 - Team page is complete for this pass and was not reworked.
