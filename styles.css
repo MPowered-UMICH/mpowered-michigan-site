@@ -5908,3 +5908,73 @@ body {
     width: 100%;
   }
 }
+
+/* Homepage hero — split layout so the full team photo stays visible */
+.hero.hero-home {
+  min-height: auto;
+  padding: calc(var(--header-height) + 48px) 0 72px;
+  overflow: visible;
+  color: #fff;
+  background: var(--blue);
+  border-bottom: 0;
+}
+
+.hero.hero-home::before,
+.hero.hero-home::after {
+  display: none;
+}
+
+.hero-home-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(400px, 1.12fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.hero-home .hero-copy {
+  width: 100%;
+  text-shadow: none;
+}
+
+.hero-home-media {
+  height: min(640px, 72vh);
+  margin: 0;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.hero-home-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+@media (max-width: 980px) {
+  .hero-home-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-home-media {
+    height: min(560px, 88vw);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero.hero-home {
+    padding-bottom: 48px;
+  }
+
+  .hero-home .hero-copy {
+    width: 100%;
+  }
+
+  .hero-home-media {
+    height: min(460px, 100vw);
+    border-radius: 20px;
+  }
+}
