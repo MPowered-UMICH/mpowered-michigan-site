@@ -20,6 +20,67 @@ Skill pack included:
 
 ## Current State
 
+### July 20 MTank 2026-27 editorial page
+
+- `programs/mtank.html` now uses a program-specific editorial system similar in depth to Marketing while retaining its own stage-and-pitch identity.
+- Confirmed public framing: students can pitch startup ideas, receive live judge feedback and coaching, gain exposure, and compete for capital.
+- Confirmed 2026-27 dates are January 24 for the application deadline, February 19 for semi-finals, and March 26 for finals. No year is attached to the individual dates because the supplied source names the cycle but not the calendar year for each event.
+- Award pathways can change each year. Confirmed examples are overall placement, top art startup, and top sustainability startup.
+- The supplied team information names Marketing, Shark Leads, and Sponsorship. The page presents those three confirmed roles and does not invent a fourth role despite the source saying the team is split into four parts.
+- Competition and team application URLs are still unconfirmed. Public calls to action route to the confirmed MPowered contact page instead of using blank or guessed application links.
+- Fiona Jobson's user-supplied bio is now in `TEAM_ROSTER` and appears on the Team page and MTank director profile.
+- Homepage Marketing and Innovation Challenge program images now use full-bleed cover treatment instead of the smaller padded logo treatment.
+- The redundant Team-page introduction and four-person hero mosaic were removed by user request. `team.html` now begins directly with the Leadership roster.
+
+### July 20 Fable design audit correction
+
+- Fable completed a read-only desktop and mobile audit of the full local site, with Marketing as the priority. The result was a narrow no-ship driven by visible credibility and layout issues rather than a structural failure.
+- Marketing now uses one identity moment in the hero, preserves real container gutters, pairs the campaign image with the connective-tissue statement, and adds a confirmed four-part facts strip: five disciplines, 3 to 5 hours per week, four programs supported, and CMO-led.
+- The Marketing operating-model headline has a wider measure, mobile gutters are symmetric, and the final invitation no longer uses the MPowered logo as decorative filler.
+- The Alumni hero eyebrow now uses maize on navy and the hero headline has a less cramped measure.
+- Partners now uses the actual local CFE mark. Ross and Zell Lurie white artwork receives a navy support field, and the Zell Lurie mark is centered in its logo area. The user-preferred Red Bull bull asset is shown on the homepage and Partners page.
+- The supplied `freako-logistics.png` remains preserved, but the Freako Logistics partner entry has been removed from all public pages because the visible artwork does not identify Freako Logistics. Restore it only when the company relationship and correct official logo are confirmed.
+- The outdated 1,000 Pitches image and constructed 10K visual were replaced with the official current ZLI program image from `https://zli.umich.edu/wp-content/uploads/2025/09/Newsletter-Asset-1920-x-900-px-5.jpg`. It is referenced remotely on the homepage and program page until localizing official remote media is approved for launch.
+- The Team hero now uses a mosaic of confirmed student leader portraits instead of the questionable group image. The homepage group image remains a launch asset risk until an approved real event or team photograph is supplied.
+- All public HTML, CSS, and JavaScript files are free of em dash and en dash characters.
+
+### July 20 official 10,000 Pitches site
+
+- The current official program page is `https://zli.umich.edu/program/10000-pitches/`.
+- The 2026 application opens August 1. Do not present the 2025 Submittable page as an active 2026 application.
+- Confirmed eligibility covers students, faculty, staff, and alumni from the Ann Arbor, Dearborn, and Flint campuses. A University of Michigan email is required, teams are welcome with one submission per team, and entrants can submit multiple unique ideas.
+- Only student participants are eligible for cash prizes. Do not publish unconfirmed prize amounts or category lists.
+- `programs/1000-pitches.html` now links to the official ZLI page and uses the current eligibility and pitch guidance. The homepage summary now mentions all three campuses and the August 1 opening.
+
+### July 20 alumni founder feature
+
+- `alumni.html` now centers MPowered co-founder and first president Ashwin Lalendran as the alumni page's primary story.
+- The page now follows one deliberate sequence: Ashwin's story, the founding idea, founder-to-alumni conversations, ways to participate, the reconnection process, and one final invitation. Repeated section numbering was removed, and the primary alumni intake action now appears only after the participation details.
+- The founder-story layout now uses shorter founding principles, a single quiet source treatment, a tighter ending, and a wider two-column composition. The alumni participation section is an open editorial list rather than a boxed card grid, the founder-to-alumni section no longer includes an unsupported explanatory paragraph, and the standard program-link footer follows the final invitation without an extra promotional block.
+- The primary approved founder portrait is stored at `assets/alumni/ashwin-lalendran-portrait.png` at 700 by 525 pixels. The earlier Michigan Daily image remains at `assets/alumni/ashwin-lalendran.png` for archival reference but is no longer shown publicly.
+- Public founder copy is grounded in The Michigan Daily's April 7, 2009 profile, `Students of the year: Ashwin Lalendran`: `https://www.michigandaily.com/uncategorized/students-year-ashwin-lalendran/`.
+- The feature presents three supported founding principles: connect classroom learning to building, open access to companies, competitions, and alumni, and pass leadership to younger students.
+- The hero now makes alumni reconnection the primary action, with the Michigan Daily profile as the secondary action. The page connects the founding story to a current founder-alumni bridge without claiming that unconfirmed mentorship services already exist.
+- Alumni intake still uses the confirmed MPowered email until a public Google Form URL is supplied.
+- The alumni source spreadsheet is `https://docs.google.com/spreadsheets/d/1BiR15qXle5GXAnQlAd0tMjLdSCV3S8PUQ1NvtdSiI_0/edit`. Its public website permission field must govern whether any alumni profile is published.
+
+### July 20 Marketing program overview
+
+- `programs/marketing.html` and the homepage Marketing program summary now use the user-provided `MPowered Marketing Website Overview.pdf` as their content source.
+- Confirmed public framing: Marketing builds, protects, and grows MPowered's brand across the organization and supports Innovation Challenge, Startup Career Fair, MTank, and TrailBlaze campaigns.
+- The Marketing page now presents five sub-teams: Social Media, Graphic Design & Creative, Content & Copywriting, Photography & Videography, and Brand Partnerships & PR.
+- Confirmed operating context includes approximately 3 to 5 hours per week, flexible sub-team meetings, MPowered general meetings, deliverable-driven work, full campaign lifecycle exposure, and portfolio-ready outcomes.
+- Marketing uses a page-specific editorial system instead of the shared program-detail layout: a full-screen maize opening with one campaign identity image, the connective-tissue statement and proof strip, a direct transition into the blue Build / Protect / Grow mandate, five creative disciplines, a closed four-step workflow timeline, and a clean final invitation.
+
+### July 20 official MCombinator application and artwork
+
+- The confirmed MCombinator application route is `https://forms.gle/p5iEdFiHLDt48kzQ7`.
+- Both public MCombinator `Apply now` buttons use that form and open it in a new tab.
+- User-provided official artwork is stored locally as `assets/programs/mcombinator-wordmark.png`, `assets/mpowered-blue-official.png`, and `assets/partners/freako-logistics.png`.
+- The original Illustrator source is preserved at `assets/source/m-combinator-art-files.ai`.
+- The old generated `mco-logo.svg` is no longer used publicly.
+- The supplied Freako asset is preserved but withheld from public logo displays until the logo-name mismatch is resolved.
+
 ### June 19 programs, partners, and MCombinator launch pass
 
 - `team.html` and `TEAM_ROSTER` were intentionally left unchanged.

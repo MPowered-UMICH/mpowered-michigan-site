@@ -18,7 +18,7 @@ const TEAM_ROSTER = {
     { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
     { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a" },
-    { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-" },
+    { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
     { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350" },
   ],
 };
@@ -75,12 +75,16 @@ function renderProgramDirectors() {
     const linkedin = member.linkedin
       ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
       : "";
+    const bio = member.bio
+      ? `<p class="program-director-bio">${member.bio}</p>`
+      : "";
 
     card.innerHTML = `
       ${portrait}
       <p class="eyebrow dark">Program director</p>
       <h3>${member.name}</h3>
       <p>${member.title}</p>
+      ${bio}
       ${linkedin}
     `;
     card.classList.add("reveal");
