@@ -7938,7 +7938,18 @@ body.nav-open {
   width: 112px;
   height: 112px;
   margin-bottom: 14px;
+  overflow: hidden;
   border: 2px solid rgba(255, 203, 5, 0.45);
+  border-radius: 20px;
+}
+
+.program-template .program-director-portrait img,
+.program-template .program-director-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
   border-radius: 0;
 }
 
