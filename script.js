@@ -51,7 +51,7 @@ function renderTeam() {
         ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
         : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
       const profile = member.linkedin
-        ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
+        ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
         : "";
       const bio = member.bio
         ? `<details class="person-bio"><summary>Read bio</summary><p>${member.bio}</p></details>`
@@ -74,7 +74,7 @@ function renderProgramDirectors() {
       ? `<div class="program-director-portrait"><img src="${assetPath(member.image)}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}" /></div>`
       : "";
     const linkedin = member.linkedin
-      ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
+      ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
       : "";
     const bio = member.bio
       ? `<p class="program-director-bio">${member.bio}</p>`
@@ -189,6 +189,7 @@ function runHeroEntrance() {
 }
 
 const LOADER_FALLBACK_MS = 2800;
+const loaderSkip = document.querySelector("[data-loader-skip]");
 
 function hideLoader() {
   loader?.classList.add("is-hidden");
@@ -216,6 +217,7 @@ function runLoader() {
   };
 
   window.setTimeout(finishLoader, LOADER_FALLBACK_MS);
+  loaderSkip?.addEventListener("click", finishLoader, { once: true });
 
   if (!loaderVideo) {
     finishLoader();
@@ -238,27 +240,63 @@ function setHeaderState() {
   header?.classList.toggle("is-raised", window.scrollY > 10);
 }
 
-navToggle?.addEventListener("click", () => {
-  const open = !header.classList.contains("is-open");
+function getNavFocusables() {
+  if (!navToggle || !nav) return [];
+  return [navToggle, ...nav.querySelectorAll("a, button")].filter(
+    (el) => !el.hasAttribute("disabled") && el.getAttribute("aria-hidden") !== "true",
+  );
+}
+
+function setNavOpen(open) {
+  if (!header || !navToggle) return;
   header.classList.toggle("is-open", open);
   navToggle.setAttribute("aria-expanded", String(open));
   navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  document.body.classList.toggle("nav-open", open);
+  if (open) {
+    const firstLink = nav?.querySelector("a");
+    window.requestAnimationFrame(() => firstLink?.focus());
+  }
+}
+
+navToggle?.addEventListener("click", () => {
+  setNavOpen(!header.classList.contains("is-open"));
 });
 
 nav?.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    header?.classList.remove("is-open");
-    navToggle?.setAttribute("aria-expanded", "false");
-    navToggle?.setAttribute("aria-label", "Open navigation");
-  });
+  link.addEventListener("click", () => setNavOpen(false));
+});
+
+document.addEventListener("pointerdown", (event) => {
+  if (!header?.classList.contains("is-open")) return;
+  if (header.contains(event.target)) return;
+  setNavOpen(false);
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && header?.classList.contains("is-open")) {
-    header.classList.remove("is-open");
-    navToggle?.setAttribute("aria-expanded", "false");
-    navToggle?.setAttribute("aria-label", "Open navigation");
+  if (!header?.classList.contains("is-open")) return;
+
+  if (event.key === "Escape") {
+    setNavOpen(false);
     navToggle?.focus();
+    return;
+  }
+
+  if (event.key !== "Tab") return;
+
+  const focusables = getNavFocusables();
+  if (focusables.length < 2) return;
+
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+  const active = document.activeElement;
+
+  if (event.shiftKey && active === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && active === last) {
+    event.preventDefault();
+    first.focus();
   }
 });
 

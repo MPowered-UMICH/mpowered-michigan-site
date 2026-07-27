@@ -92,9 +92,37 @@ textarea {
 
 .loader-video {
   display: block;
-  width: min(120vw, 900px);
-  max-width: none;
+  width: min(100vw - 32px, 900px);
+  max-width: 100%;
+  max-height: min(78vh, 520px);
   height: auto;
+  object-fit: contain;
+}
+
+.loader-skip {
+  position: absolute;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 2;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 16px;
+  color: var(--blue);
+  background: var(--maize);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.loader-skip:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.loader.is-hidden .loader-skip {
+  pointer-events: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -221,8 +249,10 @@ textarea {
 
 .nav-toggle {
   display: none;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
   align-content: center;
   justify-items: center;
   gap: 4px;
@@ -1235,6 +1265,20 @@ h3 {
   font-weight: 800;
 }
 
+.person-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 2px;
+}
+
+.person-bio summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 2px;
+}
+
 .contact-layout {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -1315,6 +1359,10 @@ h3 {
 }
 
 .footer-links-row a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 2px;
   color: rgba(255, 255, 255, 0.76);
   font-size: 14px;
   font-weight: 600;
@@ -1978,6 +2026,7 @@ h3 {
 
   .nav-primary a {
     width: 100%;
+    min-height: 44px;
     padding: 12px 14px;
     border-radius: 0;
     border-bottom: none;
@@ -2002,6 +2051,7 @@ h3 {
     margin-left: 0;
     margin-top: 8px;
     width: 100%;
+    min-height: 44px;
     justify-content: center;
   }
 
@@ -7288,5 +7338,35 @@ body {
 
   .hero-media-poster {
     display: block;
+  }
+}
+
+/* ADA pass — Jul 2026 */
+.loader {
+  position: fixed;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+.skip-link {
+  z-index: 1100;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (max-width: 640px) {
+  .loader-video {
+    width: min(100vw - 24px, 900px);
+    max-height: min(70vh, 420px);
+  }
+
+  .hero-media {
+    right: 0;
+    width: 100%;
+    max-width: 100%;
   }
 }
