@@ -69,7 +69,7 @@
 
 ## June 19 Confirmed Team Roster Correction
 
-- `TEAM_ROSTER` in `script.js` is the public source of truth: Karen Vera Sanchez, Elliott Hayes, Masson Sam, Aleena Malik, Halley Maglio, Lauren Smith, Srinitya Pamulapati, Ivana Vera Sanchez, Sophia Figueroa, Devyn Sivin, Fiona Jobson, and Grant Richmond.
+- Team page uses a Michigan navy hero, maize accents, co-presidents as a featured pair, then officers/directors in a filled five-across row so the CFO is no longer stranded with empty space beside her.
 - Do not restore old official-site roster names or roles.
 - Lauren has no confirmed LinkedIn and must render without a LinkedIn link.
 - Only Ivana and Sophia currently have confirmed bios. Ivana's local headshot path remains unused until the file exists or saving is approved.

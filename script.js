@@ -46,9 +46,19 @@ function assetPath(relativePath) {
   return `${sitePrefix()}${relativePath.slice(2)}`;
 }
 
+function getTeamGroupMembers(groupKey) {
+  if (groupKey === "executives-presidents") {
+    return TEAM_ROSTER.executives.filter((member) => member.title === "Co-President");
+  }
+  if (groupKey === "executives-officers") {
+    return TEAM_ROSTER.executives.filter((member) => member.title !== "Co-President");
+  }
+  return TEAM_ROSTER[groupKey] || [];
+}
+
 function renderTeam() {
   document.querySelectorAll("[data-team-group]").forEach((group) => {
-    const members = TEAM_ROSTER[group.dataset.teamGroup] || [];
+    const members = getTeamGroupMembers(group.dataset.teamGroup);
     group.innerHTML = members.map((member, index) => {
       const portrait = member.image
         ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`

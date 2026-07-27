@@ -8008,3 +8008,212 @@ body.nav-open {
     justify-content: center;
   }
 }
+
+/* Team page — Michigan navy/maize roster layout */
+.team-page {
+  background:
+    linear-gradient(180deg, #f3f6fa 0%, #fff 24%, #f7f8fa 100%);
+}
+
+.team-hero {
+  padding: calc(var(--header-height) + 36px) 0 clamp(28px, 4vw, 40px);
+  color: #fff;
+  background:
+    linear-gradient(135deg, rgba(255, 203, 5, 0.16), transparent 42%),
+    linear-gradient(180deg, #001a33 0%, #00274c 58%, #003366 100%);
+  border-bottom: 4px solid var(--maize);
+}
+
+.team-hero-copy {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.team-hero-copy .eyebrow.dark {
+  color: var(--maize);
+}
+
+.team-hero-copy h1 {
+  margin: 0;
+  max-width: 16ch;
+  color: #fff;
+  font-size: clamp(42px, 6vw, 68px);
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.team-hero-lede {
+  max-width: 46ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: clamp(16px, 1.6vw, 19px);
+  line-height: 1.5;
+}
+
+.team-page .team-section {
+  padding-top: clamp(40px, 5vw, 72px);
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+
+.team-section-heading {
+  display: grid;
+  gap: 10px;
+  max-width: none;
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.team-section-heading .eyebrow {
+  margin: 0;
+  color: var(--blue);
+}
+
+.team-section-heading h2 {
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(28px, 3.4vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.team-executives {
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 39, 76, 0.1);
+}
+
+.team-directors {
+  color: #fff;
+  background:
+    linear-gradient(180deg, #001a33 0%, #00274c 100%);
+  border-top: 0;
+}
+
+.team-directors .team-section-heading .eyebrow {
+  color: var(--maize);
+}
+
+.team-directors .team-section-heading h2 {
+  color: #fff;
+}
+
+.team-page .team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(28px, 3.5vw, 48px) clamp(16px, 2vw, 24px);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.team-page .team-grid-presidents {
+  justify-content: stretch;
+  max-width: 920px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+  padding-bottom: clamp(28px, 4vw, 40px);
+  border-bottom: 3px solid var(--maize);
+}
+
+.team-page .team-grid-presidents .person-card {
+  flex: 1 1 calc(50% - 12px);
+  max-width: none;
+  min-width: min(100%, 280px);
+}
+
+.team-page .team-grid-officers .person-card,
+.team-page .team-grid-directors .person-card {
+  flex: 1 1 180px;
+  max-width: calc((100% - 96px) / 5);
+  min-width: min(100%, 170px);
+}
+
+.team-page .person-card {
+  min-width: 0;
+}
+
+.team-page .person-portrait {
+  aspect-ratio: 4 / 5;
+  border-radius: 0;
+  border-top: 4px solid var(--maize);
+  background: #001a33;
+}
+
+.team-page .person-marker {
+  border-radius: 0;
+  border-top: 4px solid var(--maize);
+}
+
+.team-page .person-card-body {
+  padding: 16px 0 0;
+}
+
+.team-page .person-card h3 {
+  color: var(--blue);
+  font-size: clamp(18px, 1.7vw, 22px);
+  letter-spacing: -0.03em;
+}
+
+.team-page .person-card p {
+  color: rgba(0, 39, 76, 0.72);
+  font-weight: 700;
+}
+
+.team-page .person-link {
+  color: var(--blue);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.team-directors .person-card h3 {
+  color: #fff;
+}
+
+.team-directors .person-card p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.team-directors .person-link {
+  color: var(--maize);
+}
+
+.team-directors .person-bio {
+  border-top-color: rgba(255, 255, 255, 0.18);
+}
+
+.team-directors .person-bio summary {
+  color: var(--maize);
+}
+
+.team-directors .person-bio p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.team-page .team-close {
+  border-top: 4px solid var(--maize);
+}
+
+@media (max-width: 1100px) {
+  .team-page .team-grid-officers .person-card,
+  .team-page .team-grid-directors .person-card {
+    max-width: calc((100% - 48px) / 3);
+  }
+}
+
+@media (max-width: 720px) {
+  .team-hero-copy h1 {
+    max-width: none;
+  }
+
+  .team-page .team-grid-presidents {
+    max-width: none;
+  }
+
+  .team-page .team-grid-presidents .person-card,
+  .team-page .team-grid-officers .person-card,
+  .team-page .team-grid-directors .person-card {
+    flex: 1 1 calc(50% - 12px);
+    max-width: calc(50% - 12px);
+  }
+}
