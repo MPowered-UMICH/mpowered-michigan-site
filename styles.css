@@ -7760,16 +7760,22 @@ body.nav-open {
 }
 
 .program-how .section-heading {
-  max-width: 40rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  max-width: none;
   margin-bottom: clamp(20px, 3vw, 28px);
 }
 
 .program-how .section-heading .eyebrow {
   color: var(--maize);
+  grid-column: auto;
 }
 
 .program-how .section-heading h2 {
+  max-width: 28ch;
   color: #fff;
+  white-space: normal;
 }
 
 .program-steps {
