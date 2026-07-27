@@ -8213,7 +8213,8 @@ body.nav-open {
   .team-page .team-grid-presidents .person-card,
   .team-page .team-grid-officers .person-card,
   .team-page .team-grid-directors .person-card {
-    flex: 1 1 calc(50% - 12px);
-    max-width: calc(50% - 12px);
+    flex: 1 1 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+    min-width: 0;
   }
 }
