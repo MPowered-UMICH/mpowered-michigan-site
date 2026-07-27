@@ -7,20 +7,20 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
   executives: [
-    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "center 62%", imageScale: "1.15", linkedin: "https://www.linkedin.com/in/kveragoblue/" },
-    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "center 28%", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/" },
-    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam" },
-    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik" },
-    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio" },
-    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%" },
-    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296" },
+    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
+    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "24% 8%", imageScale: "1.38", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
+    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
+    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
+    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%", bio: "" },
+    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296", bio: "" },
   ],
   directors: [
     { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
-    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a" },
+    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a", bio: "" },
     { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
-    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350" },
+    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350", bio: "" },
   ],
 };
 
@@ -65,11 +65,10 @@ function renderTeam() {
         : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
       const profile = member.linkedin
         ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
-        : "";
-      const bio = member.bio
-        ? `<details class="person-bio"><summary>Read bio</summary><p>${member.bio}</p></details>`
-        : "";
-      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><h3>${member.name}</h3><p>${member.title}</p>${profile}${bio}</div></article>`;
+        : `<span class="person-link person-link-empty" aria-hidden="true">LinkedIn</span>`;
+      const bioText = typeof member.bio === "string" ? member.bio.trim() : "";
+      const bio = `<details class="person-bio"${bioText ? "" : " data-bio-empty"}><summary>Read bio</summary><p>${bioText}</p></details>`;
+      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><div class="person-card-copy"><h3>${member.name}</h3><p>${member.title}</p></div><div class="person-card-actions">${profile}${bio}</div></div></article>`;
     }).join("");
   });
 }

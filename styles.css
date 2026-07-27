@@ -8015,13 +8015,16 @@ body.nav-open {
     linear-gradient(180deg, #f3f6fa 0%, #fff 24%, #f7f8fa 100%);
 }
 
+.team-leadership-flow {
+  background: #fff;
+}
+
 .team-hero {
-  padding: calc(var(--header-height) + 36px) 0 clamp(28px, 4vw, 40px);
+  padding: calc(var(--header-height) + 36px) 0 clamp(36px, 5vw, 56px);
   color: #fff;
   background:
-    linear-gradient(135deg, rgba(255, 203, 5, 0.16), transparent 42%),
-    linear-gradient(180deg, #001a33 0%, #00274c 58%, #003366 100%);
-  border-bottom: 4px solid var(--maize);
+    linear-gradient(135deg, rgba(255, 203, 5, 0.14), transparent 42%),
+    linear-gradient(180deg, #001a33 0%, #00274c 62%, #003366 100%);
 }
 
 .team-hero-copy {
@@ -8051,6 +8054,23 @@ body.nav-open {
   line-height: 1.5;
 }
 
+.team-hero-leadership {
+  margin: clamp(18px, 3vw, 28px) 0 0;
+}
+
+.team-hero .team-hero-leadership .eyebrow {
+  color: var(--maize);
+}
+
+.team-hero .team-hero-leadership h2,
+.team-hero .team-section-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(28px, 3.4vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
 .team-page .team-section {
   padding-top: clamp(40px, 5vw, 72px);
   padding-bottom: clamp(40px, 5vw, 72px);
@@ -8078,7 +8098,14 @@ body.nav-open {
 
 .team-executives {
   background: #fff;
-  border-bottom: 1px solid rgba(0, 39, 76, 0.1);
+  padding: clamp(28px, 4vw, 44px) 0 clamp(40px, 5vw, 72px);
+  border-bottom: 1px solid rgba(0, 39, 76, 0.08);
+}
+
+.team-executives .team-section-heading {
+  text-align: center;
+  justify-items: center;
+  margin-bottom: clamp(28px, 4vw, 40px);
 }
 
 .team-directors {
@@ -8086,6 +8113,11 @@ body.nav-open {
   background:
     linear-gradient(180deg, #001a33 0%, #00274c 100%);
   border-top: 0;
+}
+
+.team-directors .team-section-heading {
+  text-align: center;
+  justify-items: center;
 }
 
 .team-directors .team-section-heading .eyebrow {
@@ -8097,9 +8129,7 @@ body.nav-open {
 }
 
 .team-page .team-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
   gap: clamp(28px, 3.5vw, 48px) clamp(16px, 2vw, 24px);
   background: transparent;
   border: 0;
@@ -8108,32 +8138,25 @@ body.nav-open {
 }
 
 .team-page .team-grid-presidents {
-  justify-content: stretch;
-  max-width: 920px;
-  margin-bottom: clamp(28px, 4vw, 48px);
-  padding-bottom: clamp(28px, 4vw, 40px);
-  border-bottom: 3px solid var(--maize);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(880px, 100%);
+  margin: 0 auto clamp(28px, 4vw, 48px);
 }
 
-.team-page .team-grid-presidents .person-card {
-  flex: 1 1 calc(50% - 12px);
-  max-width: none;
-  min-width: min(100%, 280px);
-}
-
-.team-page .team-grid-officers .person-card,
-.team-page .team-grid-directors .person-card {
-  flex: 1 1 180px;
-  max-width: calc((100% - 96px) / 5);
-  min-width: min(100%, 170px);
+.team-page .team-grid-officers,
+.team-page .team-grid-directors {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .team-page .person-card {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
 }
 
 .team-page .person-portrait {
   aspect-ratio: 4 / 5;
+  overflow: hidden;
   border-radius: 0;
   border-top: 4px solid var(--maize);
   background: #001a33;
@@ -8144,44 +8167,113 @@ body.nav-open {
   border-top: 4px solid var(--maize);
 }
 
+.team-page .person-photo-portrait {
+  object-position: var(--portrait-position, center top);
+  transform: scale(var(--portrait-scale, 1));
+  transform-origin: center;
+}
+
 .team-page .person-card-body {
-  padding: 16px 0 0;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 0 0;
+}
+
+.team-page .person-card-copy {
+  display: grid;
+  gap: 4px;
+  min-height: 4.6em;
+}
+
+.team-page .person-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: auto;
+  min-height: 1.4em;
 }
 
 .team-page .person-card h3 {
+  margin: 0;
   color: var(--blue);
-  font-size: clamp(18px, 1.7vw, 22px);
+  font-size: clamp(17px, 1.5vw, 21px);
   letter-spacing: -0.03em;
+  line-height: 1.2;
 }
 
-.team-page .person-card p {
+.team-page .person-card-copy > p {
+  margin: 0;
   color: rgba(0, 39, 76, 0.72);
+  font-size: 13px;
   font-weight: 700;
+  line-height: 1.35;
 }
 
-.team-page .person-link {
+.team-page .person-link,
+.team-page .person-bio summary {
   color: var(--blue);
+  font-size: 13px;
   font-weight: 800;
+  line-height: 1.2;
   text-decoration: underline;
   text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.team-page .person-link-empty {
+  display: inline-block;
+  min-width: 4.6em;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.team-page .person-bio {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.team-page .person-bio summary {
+  list-style: none;
+}
+
+.team-page .person-bio summary::-webkit-details-marker {
+  display: none;
+}
+
+.team-page .person-bio[open] {
+  flex: 1 1 100%;
+}
+
+.team-page .person-bio[open] summary {
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.team-page .person-bio p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.team-page .person-bio[data-bio-empty] p:empty {
+  display: none;
 }
 
 .team-directors .person-card h3 {
   color: #fff;
 }
 
-.team-directors .person-card p {
+.team-directors .person-card-copy > p {
   color: rgba(255, 255, 255, 0.72);
 }
 
-.team-directors .person-link {
-  color: var(--maize);
-}
-
-.team-directors .person-bio {
-  border-top-color: rgba(255, 255, 255, 0.18);
-}
-
+.team-directors .person-link,
 .team-directors .person-bio summary {
   color: var(--maize);
 }
@@ -8191,13 +8283,13 @@ body.nav-open {
 }
 
 .team-page .team-close {
-  border-top: 4px solid var(--maize);
+  border-top: 0;
 }
 
 @media (max-width: 1100px) {
-  .team-page .team-grid-officers .person-card,
-  .team-page .team-grid-directors .person-card {
-    max-width: calc((100% - 48px) / 3);
+  .team-page .team-grid-officers,
+  .team-page .team-grid-directors {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -8206,15 +8298,10 @@ body.nav-open {
     max-width: none;
   }
 
-  .team-page .team-grid-presidents {
-    max-width: none;
-  }
-
-  .team-page .team-grid-presidents .person-card,
-  .team-page .team-grid-officers .person-card,
-  .team-page .team-grid-directors .person-card {
-    flex: 1 1 calc(50% - 10px);
-    max-width: calc(50% - 10px);
-    min-width: 0;
+  .team-page .team-grid-presidents,
+  .team-page .team-grid-officers,
+  .team-page .team-grid-directors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
   }
 }
