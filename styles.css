@@ -7573,7 +7573,19 @@ body.nav-open {
   }
 }
 
-/* Program template — shared layout for all program pages except MCombinator */
+/* Temporary preview verification banner — remove after confirm */
+.preview-build-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  padding: 10px 16px;
+  color: var(--blue);
+  background: var(--maize);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
 .program-template {
   background: var(--paper);
 }
