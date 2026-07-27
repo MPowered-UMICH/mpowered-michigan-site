@@ -1,0 +1,319 @@
+{
+  "loaderSamples": [
+    {
+      "cls": "loader",
+      "opacity": "1",
+      "pe": "auto",
+      "display": "grid",
+      "scrollW": 390,
+      "clientW": 390,
+      "t": 0
+    },
+    {
+      "cls": "loader",
+      "opacity": "1",
+      "pe": "auto",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 800
+    },
+    {
+      "cls": "loader",
+      "opacity": "1",
+      "pe": "auto",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 1600
+    },
+    {
+      "cls": "loader is-hidden",
+      "opacity": "1",
+      "pe": "none",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 2500
+    },
+    {
+      "cls": "loader is-hidden",
+      "opacity": "1",
+      "pe": "none",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 4000
+    },
+    {
+      "cls": "loader is-hidden",
+      "opacity": "1",
+      "pe": "none",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 6000
+    },
+    {
+      "cls": "loader is-hidden",
+      "opacity": "1",
+      "pe": "none",
+      "display": "grid",
+      "scrollW": 395,
+      "clientW": 390,
+      "t": 8000
+    }
+  ],
+  "wrap": [
+    {
+      "text": "Michigan's oldest and largest student entrepreneurship organization.",
+      "fontSize": "44px",
+      "w": 375,
+      "right": 395,
+      "overflow": false
+    },
+    {
+      "text": "Built by students. Expanded by every generation.",
+      "fontSize": "36px",
+      "w": 350,
+      "right": 370,
+      "overflow": false
+    },
+    {
+      "text": "Seven ways to build at Michigan.",
+      "fontSize": "36px",
+      "w": 350,
+      "right": 370,
+      "overflow": false
+    },
+    {
+      "text": "Built with Michigan's entrepreneurship ecosystem.",
+      "fontSize": "32px",
+      "w": 350,
+      "right": 370,
+      "overflow": false
+    }
+  ],
+  "path": {
+    "sectionCls": "section section-pad page-close",
+    "interactive": [
+      {
+        "tag": "A",
+        "text": "Contact MPowered",
+        "w": 350,
+        "h": 50,
+        "href": "./contact.html"
+      },
+      {
+        "tag": "A",
+        "text": "Follow on Instagram",
+        "w": 350,
+        "h": 50,
+        "href": "https://instagram.com/mpoweredentrepreneurship"
+      },
+      {
+        "tag": "A",
+        "text": "mpowered-directors@umich.edu",
+        "w": 244,
+        "h": 19,
+        "href": "mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list"
+      }
+    ],
+    "text": "GET INVOLVED\n\nStart from where you are.\n\nQuestions about membership, programs, or partnerships? We'll route you to the right team.\n\nContact MPowered\nFollow on Instagram\n\nOr email mpowered-directors@umich.edu to join the interest list."
+  },
+  "contact": {
+    "hasForm": false,
+    "ctas": [
+      {
+        "text": "Email MPowered",
+        "href": "mailto:mpowered-directors@umich.edu",
+        "w": 294,
+        "h": 50,
+        "cls": "button primary"
+      },
+      {
+        "text": "01\nStudents\n\nJoin a team, attend a program, build a venture,",
+        "href": "mailto:mpowered-directors@umich.edu?subject=Student%20membership%20inquiry",
+        "w": 350,
+        "h": 146,
+        "cls": "route-card reveal"
+      },
+      {
+        "text": "02\nStartups\n\nRecruit Michigan talent, pitch at MTank, or con",
+        "href": "mailto:mpowered-directors@umich.edu?subject=Startup%20partnership%20inquiry",
+        "w": 350,
+        "h": 123,
+        "cls": "route-card reveal"
+      },
+      {
+        "text": "03\nCFE + partners\n\nCoordinate MCombinator, entrepreneurship ",
+        "href": "mailto:mpowered-directors@umich.edu?subject=CFE%20%2F%20partner%20inquiry",
+        "w": 350,
+        "h": 146,
+        "cls": "route-card reveal"
+      },
+      {
+        "text": "04\nSchools + community\n\nCollaborate on TrailBlaze and youth ",
+        "href": "mailto:mpowered-directors@umich.edu?subject=School%20%2F%20community%20inquiry",
+        "w": 350,
+        "h": 123,
+        "cls": "route-card reveal"
+      },
+      {
+        "text": "05\nSponsors + alumni\n\nSupport programs, recruit talent, or s",
+        "href": "mailto:mpowered-directors@umich.edu?subject=Sponsor%20or%20alumni%20inquiry",
+        "w": 350,
+        "h": 145,
+        "cls": "route-card reveal"
+      },
+      {
+        "text": "Follow on Instagram",
+        "href": "https://instagram.com/mpoweredentrepreneurship",
+        "w": 350,
+        "h": 50,
+        "cls": "button primary light"
+      },
+      {
+        "text": "Join interest list",
+        "href": "mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list",
+        "w": 350,
+        "h": 50,
+        "cls": "button secondary light"
+      },
+      {
+        "text": "mpowered-directors@umich.edu",
+        "href": "mailto:mpowered-directors@umich.edu",
+        "w": 209,
+        "h": 20,
+        "cls": ""
+      }
+    ]
+  },
+  "nav_a11y": {
+    "headerOpen": true,
+    "bodyOverflow": "hidden auto",
+    "toggleAriaControls": null,
+    "navId": "",
+    "linkHeights": [
+      {
+        "text": "About",
+        "h": 47,
+        "w": 298
+      },
+      {
+        "text": "Programs",
+        "h": 47,
+        "w": 298
+      },
+      {
+        "text": "Team",
+        "h": 47,
+        "w": 298
+      },
+      {
+        "text": "Alumni",
+        "h": 47,
+        "w": 298
+      },
+      {
+        "text": "Partners",
+        "h": 47,
+        "w": 298
+      },
+      {
+        "text": "Get involved",
+        "h": 36,
+        "w": 298
+      }
+    ]
+  },
+  "after_outside_click_still_open": true,
+  "linkedin": {
+    "w": 59,
+    "h": 17,
+    "padding": "0px",
+    "display": "inline"
+  },
+  "routes": {
+    "blocks": [
+      {
+        "cls": "contact-routes",
+        "tag": "DIV",
+        "hasLink": true,
+        "text": "01\nStudents\n\nJoin a team, attend a progr"
+      },
+      {
+        "cls": "route-card reveal",
+        "tag": "A",
+        "hasLink": false,
+        "text": "01\nStudents\n\nJoin a team, attend a progr"
+      },
+      {
+        "cls": "route-card reveal",
+        "tag": "A",
+        "hasLink": false,
+        "text": "02\nStartups\n\nRecruit Michigan talent, pi"
+      },
+      {
+        "cls": "route-card reveal",
+        "tag": "A",
+        "hasLink": false,
+        "text": "03\nCFE + partners\n\nCoordinate MCombinato"
+      },
+      {
+        "cls": "route-card reveal",
+        "tag": "A",
+        "hasLink": false,
+        "text": "04\nSchools + community\n\nCollaborate on T"
+      },
+      {
+        "cls": "route-card reveal",
+        "tag": "A",
+        "hasLink": false,
+        "text": "05\nSponsors + alumni\n\nSupport programs, "
+      }
+    ],
+    "mailButtons": [
+      {
+        "text": "Email MPowered",
+        "h": 50,
+        "w": 294
+      },
+      {
+        "text": "01\nStudents\n\nJoin a team, attend a progr",
+        "h": 146,
+        "w": 350
+      },
+      {
+        "text": "02\nStartups\n\nRecruit Michigan talent, pi",
+        "h": 123,
+        "w": 350
+      },
+      {
+        "text": "03\nCFE + partners\n\nCoordinate MCombinato",
+        "h": 146,
+        "w": 350
+      },
+      {
+        "text": "04\nSchools + community\n\nCollaborate on T",
+        "h": 123,
+        "w": 350
+      },
+      {
+        "text": "05\nSponsors + alumni\n\nSupport programs, ",
+        "h": 145,
+        "w": 350
+      },
+      {
+        "text": "Join interest list",
+        "h": 50,
+        "w": 350
+      },
+      {
+        "text": "mpowered-directors@umich.edu",
+        "h": 20,
+        "w": 209
+      }
+    ]
+  }
+}

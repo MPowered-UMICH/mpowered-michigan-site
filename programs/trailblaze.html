@@ -9,25 +9,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles.css?v=20260728-how-flat" />
   </head>
-  <body>
+  <body class="program-template">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
           <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -35,22 +36,42 @@
       </div>
     </header>
 
-    <main>
-      <section class="container program-page-hero">
-        <div class="program-page-copy">
-          <a class="program-back-link" href="../index.html#programs">← All programs</a>
-          <p class="eyebrow dark">Program 03 · Community</p>
-          <h1>TrailBlaze</h1>
-          <p class="hero-lede">Teach kids about entrepreneurship through workshops, creativity, and access.</p>
+    <main id="main">
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy hero-enter">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 03 · Community</p>
+            <h1>TrailBlaze</h1>
+            <p class="program-hero-lede">
+              Entrepreneurship workshops and experiences that help younger students and newcomers get started through
+              creativity, mentorship, and access.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="../contact.html">Partner or volunteer</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
+            </div>
+            <dl class="program-hero-facts" aria-label="TrailBlaze facts">
+              <div>
+                <dt>Audience</dt>
+                <dd>Middle school</dd>
+              </div>
+              <div>
+                <dt>Format</dt>
+                <dd>Workshops</dd>
+              </div>
+              <div>
+                <dt>Led by</dt>
+                <dd>U-M mentors</dd>
+              </div>
+            </dl>
+          </div>
         </div>
-        <figure class="program-page-media">
-          <img src="../assets/programs/trailblaze.gif" alt="TrailBlaze" loading="lazy" />
-        </figure>
       </section>
 
-      <section class="section section-pad">
-        <div class="container program-detail-grid">
-          <div class="program-detail-copy reveal">
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
             <h2>Entrepreneurship starts earlier here.</h2>
             <p>
               TrailBlaze brings entrepreneurship education to middle school students through workshops, creative
@@ -60,29 +81,68 @@
               The program extends MPowered's mission beyond campus - helping young students see themselves as builders
               long before they arrive at Michigan.
             </p>
-            <ul class="program-detail-list">
+            <ul class="program-about-list">
               <li>Middle school entrepreneurship workshops</li>
               <li>Student-led teaching and mentorship</li>
               <li>Community and school partnerships</li>
             </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="../contact.html">Partner with TrailBlaze</a>
-            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+                    <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
+            <h2>From partnership to workshop floor.</h2>
+          </header>
+          <ol class="program-steps" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Partner with schools</h3>
+                <p>Work with community and school partners to open the door for younger students.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Run workshops</h3>
+                <p>Lead creative, hands-on sessions that introduce entrepreneurship and problem-solving.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Mentor and follow up</h3>
+                <p>Michigan students mentor participants and keep the momentum going after the session.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Leadership</p>
+            <h2>Built with student mentors.</h2>
+            <p>Ask about volunteering, school partnerships, or joining the TrailBlaze team.</p>
           </div>
           <aside class="program-director-card reveal" data-program-director="trailblaze"></aside>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Get involved</p>
-                <h2>Ready to take the next step?</h2>
-                <p class="close-lede">Reach out to MPowered and we'll connect you with the right program team.</p>
-                <div class="hero-actions">
-                  <a class="button primary light" href="../contact.html">Contact MPowered</a>
-                  <a class="button secondary light" href="../index.html#programs">Explore programs</a>
-                </div>
+            <h2>Bring TrailBlaze to a school - or help run it.</h2>
+            <p class="close-lede">Reach out to MPowered and we will connect you with the TrailBlaze team.</p>
+            <div class="hero-actions">
+              <a class="button primary light" href="../contact.html">Contact MPowered</a>
+              <a class="button secondary light" href="../index.html#programs">Explore programs</a>
+            </div>
           </div>
         </div>
       </section>
@@ -111,6 +171,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script src="../script.js?v=20260728-how-flat"></script>
   </body>
 </html>

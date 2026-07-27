@@ -69,11 +69,11 @@
 
 ## June 19 Confirmed Team Roster Correction
 
-- `TEAM_ROSTER` in `script.js` is the public source of truth: Karen Vera Sanchez, Elliott Hayes, Masson Sam, Aleena Malik, Halley Maglio, Lauren Smith, Srinitya Pamulapati, Ivana Vera Sanchez, Sophia Figueroa, Devyn Sivin, Fiona Jobson, and Grant Richmond.
+- Team page uses a Michigan navy hero, maize accents, co-presidents as a featured pair, then officers/directors in a filled five-across row so the CFO is no longer stranded with empty space beside her.
 - Do not restore old official-site roster names or roles.
 - Lauren has no confirmed LinkedIn and must render without a LinkedIn link.
 - Only Ivana and Sophia currently have confirmed bios. Ivana's local headshot path remains unused until the file exists or saving is approved.
-- Program pages now show Grant for Startup Career Fair, Fiona for MTank, Devyn for TrailBlaze, and a neutral contact route for Innovation Challenge because no current director was confirmed.
+- Program pages now show Grant for Startup Career Fair, Fiona for MTank, Devyn for TrailBlaze, Aleena for Marketing, and Karen Vera Sanchez as the Innovation Challenge program contact (she led IC 2024; current director not confirmed). Shared program template keeps scroll reveals only; the orbiting Lottie mark was removed from program pages.
 - Approved local imagery now covers Karen, Elliott, Masson, Fiona, and the team-page group hero. Remaining portraits were not retrievable through public LinkedIn access; keep placeholders unless logged-in Chrome use or another asset source is explicitly approved.
 
 ## June 19 Codex Immersive Redesign

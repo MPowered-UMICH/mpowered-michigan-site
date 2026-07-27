@@ -7,20 +7,20 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
   executives: [
-    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "center 62%", imageScale: "1.15", linkedin: "https://www.linkedin.com/in/kveragoblue/" },
-    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "center 28%", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/" },
-    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam" },
-    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik" },
-    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio" },
-    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%" },
-    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296" },
+    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
+    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "24% 8%", imageScale: "1.38", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
+    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
+    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
+    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%", bio: "" },
+    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296", bio: "" },
   ],
   directors: [
     { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
-    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a" },
+    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a", bio: "" },
     { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
-    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350" },
+    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350", bio: "" },
   ],
 };
 
@@ -28,6 +28,9 @@ const PROGRAM_DIRECTOR_MAP = {
   "startup-career-fair": "Grant Richmond",
   mtank: "Fiona Jobson",
   trailblaze: "Devyn Sivin",
+  marketing: "Aleena Malik",
+  // No current IC director confirmed; Karen led IC 2024 and is Co-President.
+  "innovation-challenge": "Karen Vera Sanchez",
 };
 
 function findTeamMember(name) {
@@ -43,20 +46,29 @@ function assetPath(relativePath) {
   return `${sitePrefix()}${relativePath.slice(2)}`;
 }
 
+function getTeamGroupMembers(groupKey) {
+  if (groupKey === "executives-presidents") {
+    return TEAM_ROSTER.executives.filter((member) => member.title === "Co-President");
+  }
+  if (groupKey === "executives-officers") {
+    return TEAM_ROSTER.executives.filter((member) => member.title !== "Co-President");
+  }
+  return TEAM_ROSTER[groupKey] || [];
+}
+
 function renderTeam() {
   document.querySelectorAll("[data-team-group]").forEach((group) => {
-    const members = TEAM_ROSTER[group.dataset.teamGroup] || [];
+    const members = getTeamGroupMembers(group.dataset.teamGroup);
     group.innerHTML = members.map((member, index) => {
       const portrait = member.image
         ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
         : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
       const profile = member.linkedin
-        ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
-        : "";
-      const bio = member.bio
-        ? `<details class="person-bio"><summary>Read bio</summary><p>${member.bio}</p></details>`
-        : "";
-      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><h3>${member.name}</h3><p>${member.title}</p>${profile}${bio}</div></article>`;
+        ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
+        : `<span class="person-link person-link-empty" aria-hidden="true">LinkedIn</span>`;
+      const bioText = typeof member.bio === "string" ? member.bio.trim() : "";
+      const bio = `<details class="person-bio"${bioText ? "" : " data-bio-empty"}><summary>Read bio</summary><p>${bioText}</p></details>`;
+      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><div class="person-card-copy"><h3>${member.name}</h3><p>${member.title}</p></div><div class="person-card-actions">${profile}${bio}</div></div></article>`;
     }).join("");
   });
 }
@@ -74,15 +86,17 @@ function renderProgramDirectors() {
       ? `<div class="program-director-portrait"><img src="${assetPath(member.image)}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}" /></div>`
       : "";
     const linkedin = member.linkedin
-      ? `<a href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn</a>`
+      ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
       : "";
     const bio = member.bio
       ? `<p class="program-director-bio">${member.bio}</p>`
       : "";
 
+    const label = card.dataset.directorLabel || "Program director";
+
     card.innerHTML = `
       ${portrait}
-      <p class="eyebrow dark">Program director</p>
+      <p class="eyebrow dark">${label}</p>
       <h3>${member.name}</h3>
       <p>${member.title}</p>
       ${bio}
@@ -150,6 +164,193 @@ function initMcoPhaseSpy() {
 
 initMcoPhaseSpy();
 
+// Visitor-controlled routes only. Swap mailto join href when a public form URL is confirmed.
+const PATHFINDER = [
+  {
+    id: "founder",
+    choice: "I'm building a startup",
+    theme: "prototype",
+    code: "MCombinator",
+    label: "Recommended route",
+    title: "MCombinator",
+    body: "One-semester pre-seed accelerator with mentorship, micro-grants, and zero mandatory equity.",
+    fit: "Best if you have a team ready to validate, build, and pitch through a structured semester.",
+    href: "https://forms.gle/p5iEdFiHLDt48kzQ7",
+    cta: "Apply now",
+    external: true,
+    secondaryHref: "./programs/mcombinator.html",
+    secondaryCta: "Explore the program",
+  },
+  {
+    id: "pitch",
+    choice: "I want to pitch on stage",
+    theme: "pitch",
+    code: "MTank",
+    label: "Recommended route",
+    title: "MTank",
+    body: "Shark Tank-style pitch night with real judges, prizes, food, and networking on campus.",
+    fit: "Best if you want stage experience, feedback, and a high-energy public pitch.",
+    href: "./programs/mtank.html",
+    cta: "Explore MTank",
+  },
+  {
+    id: "career",
+    choice: "I'm exploring startup careers",
+    theme: "career",
+    code: "Startup Career Fair",
+    label: "Recommended route",
+    title: "Startup Career Fair",
+    body: "750+ students meet 45+ high-growth startups for internships, roles, and founder conversations.",
+    fit: "Best if you want direct access to startup teams hiring Michigan talent.",
+    href: "./programs/startup-career-fair.html",
+    cta: "Explore Startup Career Fair",
+  },
+  {
+    id: "learn",
+    choice: "I'm new to entrepreneurship",
+    theme: "community",
+    code: "TrailBlaze",
+    label: "Recommended route",
+    title: "TrailBlaze",
+    body: "Entrepreneurship workshops and experiences that help younger students and newcomers get started.",
+    fit: "Best if you want to learn, meet builders, and explore before committing to a bigger program.",
+    href: "./programs/trailblaze.html",
+    cta: "Explore TrailBlaze",
+  },
+  {
+    id: "join",
+    choice: "I want to join MPowered",
+    theme: "connect",
+    code: "Get involved",
+    label: "Recommended route",
+    title: "Join the interest list",
+    body: "Reach out to learn about membership, events, open roles, and how students plug into MPowered.",
+    fit: "Best if you want to get involved with the organization behind Michigan's student entrepreneurship programs.",
+    href: "mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list",
+    cta: "Email MPowered",
+  },
+  {
+    id: "partner",
+    choice: "I'm a partner or sponsor",
+    theme: "connect",
+    code: "Partners",
+    label: "Recommended route",
+    title: "Work with MPowered",
+    body: "Coordinate on programs, recruiting, sponsorship, or campus-wide entrepreneurship collaboration.",
+    fit: "Best for CFE partners, startups, sponsors, alumni, and community groups looking to engage.",
+    href: "./contact.html",
+    cta: "Contact MPowered",
+  },
+];
+
+function initPathfinder() {
+  const root = document.querySelector("[data-pathfinder]");
+  const choices = root?.querySelector("[data-pathfinder-choices]");
+  const result = root?.querySelector("[data-pathfinder-result]");
+  if (!root || !choices || !result) return;
+
+  choices.innerHTML = PATHFINDER.map((route, index) => `
+    <button
+      type="button"
+      class="path-choice${index === 0 ? " is-active" : ""}"
+      role="tab"
+      aria-selected="${index === 0 ? "true" : "false"}"
+      aria-controls="path-result-panel"
+      id="path-choice-${route.id}"
+      data-path-id="${route.id}"
+      tabindex="${index === 0 ? "0" : "-1"}"
+    >
+      <span class="path-choice-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+      <span class="path-choice-label">${route.choice}</span>
+    </button>
+  `).join("");
+
+  result.id = "path-result-panel";
+
+  function applyRoute(route) {
+    result.dataset.pathTheme = route.theme;
+    result.setAttribute("aria-labelledby", "path-result-title");
+    const externalAttrs = route.external
+      ? ` target="_blank" rel="noreferrer"`
+      : "";
+    const externalHint = route.external
+      ? `<span class="visually-hidden"> (opens in new tab)</span>`
+      : "";
+    const secondary = route.secondaryHref
+      ? `<a class="button secondary light" href="${route.secondaryHref}">${route.secondaryCta}</a>`
+      : "";
+    result.innerHTML = `
+      <p class="path-result-label">${route.label}</p>
+      <h3 id="path-result-title">${route.title}</h3>
+      <p class="path-result-body">${route.body}</p>
+      <p class="path-fit">${route.fit}</p>
+      <div class="path-result-footer">
+        <a class="button primary" href="${route.href}"${externalAttrs}>${route.cta}${externalHint}</a>
+        ${secondary}
+      </div>
+    `;
+  }
+
+  function renderRoute(route, animate) {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (animate && !reduced) {
+      result.classList.add("is-updating");
+      window.setTimeout(() => {
+        applyRoute(route);
+        result.classList.remove("is-updating");
+      }, 160);
+      return;
+    }
+    applyRoute(route);
+  }
+
+  function activateChoice(button, animate) {
+    const route = PATHFINDER.find((entry) => entry.id === button.dataset.pathId);
+    if (!route) return;
+
+    choices.querySelectorAll(".path-choice").forEach((choice) => {
+      const active = choice === button;
+      choice.classList.toggle("is-active", active);
+      choice.setAttribute("aria-selected", String(active));
+      choice.setAttribute("tabindex", active ? "0" : "-1");
+    });
+    renderRoute(route, animate);
+  }
+
+  renderRoute(PATHFINDER[0], false);
+
+  choices.addEventListener("click", (event) => {
+    const button = event.target.closest(".path-choice");
+    if (!button) return;
+    activateChoice(button, true);
+  });
+
+  choices.addEventListener("keydown", (event) => {
+    const tabs = Array.from(choices.querySelectorAll(".path-choice"));
+    const currentIndex = tabs.indexOf(document.activeElement);
+    if (currentIndex < 0) return;
+
+    let nextIndex = currentIndex;
+    if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+      nextIndex = (currentIndex + 1) % tabs.length;
+    } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
+      nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = tabs.length - 1;
+    } else {
+      return;
+    }
+
+    event.preventDefault();
+    tabs[nextIndex].focus();
+    activateChoice(tabs[nextIndex], true);
+  });
+}
+
+initPathfinder();
+
 const heroVideo = document.querySelector("[data-hero-video]");
 
 if (heroVideo) {
@@ -189,6 +390,23 @@ function runHeroEntrance() {
 }
 
 const LOADER_FALLBACK_MS = 2800;
+const LOADER_SESSION_KEY = "mpowered-intro-seen";
+const loaderSkip = document.querySelector("[data-loader-skip]");
+
+function markIntroSeen() {
+  try {
+    sessionStorage.setItem(LOADER_SESSION_KEY, "1");
+  } catch (e) {}
+  document.documentElement.classList.add("intro-seen");
+}
+
+function hasSeenIntro() {
+  try {
+    return sessionStorage.getItem(LOADER_SESSION_KEY) === "1";
+  } catch (e) {
+    return false;
+  }
+}
 
 function hideLoader() {
   loader?.classList.add("is-hidden");
@@ -201,7 +419,8 @@ function runLoader() {
   }
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (prefersReducedMotion) {
+  if (prefersReducedMotion || hasSeenIntro()) {
+    markIntroSeen();
     hideLoader();
     runHeroEntrance();
     return;
@@ -211,11 +430,13 @@ function runLoader() {
   const finishLoader = () => {
     if (finished) return;
     finished = true;
+    markIntroSeen();
     hideLoader();
     runHeroEntrance();
   };
 
   window.setTimeout(finishLoader, LOADER_FALLBACK_MS);
+  loaderSkip?.addEventListener("click", finishLoader, { once: true });
 
   if (!loaderVideo) {
     finishLoader();
@@ -238,27 +459,63 @@ function setHeaderState() {
   header?.classList.toggle("is-raised", window.scrollY > 10);
 }
 
-navToggle?.addEventListener("click", () => {
-  const open = !header.classList.contains("is-open");
+function getNavFocusables() {
+  if (!navToggle || !nav) return [];
+  return [navToggle, ...nav.querySelectorAll("a, button")].filter(
+    (el) => !el.hasAttribute("disabled") && el.getAttribute("aria-hidden") !== "true",
+  );
+}
+
+function setNavOpen(open) {
+  if (!header || !navToggle) return;
   header.classList.toggle("is-open", open);
   navToggle.setAttribute("aria-expanded", String(open));
   navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  document.body.classList.toggle("nav-open", open);
+  if (open) {
+    const firstLink = nav?.querySelector("a");
+    window.requestAnimationFrame(() => firstLink?.focus());
+  }
+}
+
+navToggle?.addEventListener("click", () => {
+  setNavOpen(!header.classList.contains("is-open"));
 });
 
 nav?.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    header?.classList.remove("is-open");
-    navToggle?.setAttribute("aria-expanded", "false");
-    navToggle?.setAttribute("aria-label", "Open navigation");
-  });
+  link.addEventListener("click", () => setNavOpen(false));
+});
+
+document.addEventListener("pointerdown", (event) => {
+  if (!header?.classList.contains("is-open")) return;
+  if (header.contains(event.target)) return;
+  setNavOpen(false);
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && header?.classList.contains("is-open")) {
-    header.classList.remove("is-open");
-    navToggle?.setAttribute("aria-expanded", "false");
-    navToggle?.setAttribute("aria-label", "Open navigation");
+  if (!header?.classList.contains("is-open")) return;
+
+  if (event.key === "Escape") {
+    setNavOpen(false);
     navToggle?.focus();
+    return;
+  }
+
+  if (event.key !== "Tab") return;
+
+  const focusables = getNavFocusables();
+  if (focusables.length < 2) return;
+
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+  const active = document.activeElement;
+
+  if (event.shiftKey && active === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && active === last) {
+    event.preventDefault();
+    first.focus();
   }
 });
 

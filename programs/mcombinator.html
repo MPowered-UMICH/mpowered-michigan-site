@@ -18,17 +18,18 @@
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body class="mcombinator-page">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
           <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
             <a href="../index.html#programs">Programs</a>
@@ -41,7 +42,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="mco-page-hero">
         <div class="container mco-page-hero-inner">
           <div class="mco-page-hero-copy reveal">
@@ -71,7 +72,7 @@
               </div>
             </dl>
             <div class="hero-actions">
-              <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now</a>
+              <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now<span class="visually-hidden"> (opens in new tab)</span></a>
               <a class="button secondary light" href="#curriculum">See the curriculum</a>
             </div>
           </div>
@@ -223,7 +224,7 @@
             <p>Applications close</p>
             <strong>September 13, 2026</strong>
             <span>Cohort announced September 20, 2026</span>
-            <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now</a>
+            <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now<span class="visually-hidden"> (opens in new tab)</span></a>
             <small>Continue to the official MCombinator application form.</small>
           </div>
         </div>

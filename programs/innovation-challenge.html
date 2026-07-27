@@ -9,25 +9,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles.css?v=20260728-how-flat" />
   </head>
-  <body>
+  <body class="program-template">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
           <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -35,60 +36,120 @@
       </div>
     </header>
 
-    <main>
-      <section class="container program-page-hero">
-        <div class="program-page-copy">
-          <a class="program-back-link" href="../index.html#programs">← All programs</a>
-          <p class="eyebrow dark">Program 04 · Build</p>
-          <h1>Innovation Challenge</h1>
-          <p class="hero-lede">Prototyping and design competition that pushes Michigan students to solve real problems fast.</p>
+    <main id="main">
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy hero-enter">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 04 · Build</p>
+            <h1>Innovation Challenge</h1>
+            <p class="program-hero-lede">
+              A prototyping and design competition that pushes Michigan students to solve real problems fast - across
+              majors and schools.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="../contact.html">Get involved</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
+            </div>
+            <dl class="program-hero-facts" aria-label="Innovation Challenge facts">
+              <div>
+                <dt>Format</dt>
+                <dd>Build &amp; compete</dd>
+              </div>
+              <div>
+                <dt>Teams</dt>
+                <dd>Cross-major</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Prototyping</dd>
+              </div>
+            </dl>
+          </div>
         </div>
-        <figure class="program-page-media program-page-media--logo">
-          <img src="../assets/programs/ic-logo-16x9.png" alt="Innovation Challenge" loading="lazy" class="program-media-brand" />
-        </figure>
       </section>
 
-      <section class="section section-pad">
-        <div class="container program-detail-grid">
-          <div class="program-detail-copy reveal">
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
             <h2>Build fast. Think like a founder.</h2>
             <p>
-              Innovation Challenge is MPowered's fast-paced prototyping and design competition. Students work in teams
-              to identify problems, build solutions, and present their ideas to judges and peers across campus.
+              Innovation Challenge is MPowered's prototyping and design competition. Students work in teams to identify
+              problems, build solutions, and present their ideas to judges and peers across campus.
             </p>
             <p>
               The program is built for students who want hands-on entrepreneurial experience - whether you are in
               engineering, business, design, or any other major on campus.
             </p>
-            <ul class="program-detail-list">
-              <li>36-hour team design, build, and pitch sprint</li>
+            <ul class="program-about-list">
               <li>Team-based prototyping and design sprints</li>
               <li>Campus-wide competition format</li>
               <li>Problem-solving with entrepreneurial framing</li>
             </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="../contact.html">Join Innovation Challenge</a>
-            </div>
           </div>
-          <aside class="program-director-card reveal">
-            <p class="eyebrow dark">Get involved</p>
-            <h3>Innovation Challenge team</h3>
-            <p>Contact MPowered to ask about the program and its current leadership.</p>
-            <a href="../contact.html">Contact MPowered</a>
-          </aside>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+                    <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
+            <h2>Register. Build. Compete.</h2>
+          </header>
+          <ol class="program-steps" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Register and team up</h3>
+                <p>Join with classmates across majors, or meet teammates on the floor.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Build and compete</h3>
+                <p>Work against the clock to design, prototype, and refine a solution.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Pitch or demo</h3>
+                <p>Present the work to judges and peers - and leave with a sharper founder skillset.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Leadership</p>
+            <h2>Start with someone who has run the floor.</h2>
+            <p>
+              Karen Vera Sanchez led Innovation Challenge in 2024 and now serves as Co-President. Reach out through her
+              profile or contact MPowered for the latest cycle details.
+            </p>
+          </div>
+          <aside
+            class="program-director-card reveal"
+            data-program-director="innovation-challenge"
+            data-director-label="Program contact"
+          ></aside>
+        </div>
+      </section>
+
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Get involved</p>
-                <h2>Ready to take the next step?</h2>
-                <p class="close-lede">Reach out to MPowered and we'll connect you with the right program team.</p>
-                <div class="hero-actions">
-                  <a class="button primary light" href="../contact.html">Contact MPowered</a>
-                  <a class="button secondary light" href="../index.html#programs">Explore programs</a>
-                </div>
+            <h2>Ready to build with a team?</h2>
+            <p class="close-lede">Reach out to MPowered and we will connect you with Innovation Challenge.</p>
+            <div class="hero-actions">
+              <a class="button primary light" href="../contact.html">Contact MPowered</a>
+              <a class="button secondary light" href="../index.html#programs">Explore programs</a>
+            </div>
           </div>
         </div>
       </section>
@@ -117,6 +178,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script src="../script.js?v=20260728-how-flat"></script>
   </body>
 </html>
