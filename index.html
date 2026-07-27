@@ -16,7 +16,14 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260727-ada-pass" />
+    <link rel="stylesheet" href="./styles.css?v=20260727-session-programs" />
+    <script>
+      try {
+        if (sessionStorage.getItem("mpowered-intro-seen") === "1") {
+          document.documentElement.classList.add("intro-seen");
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div class="loader" data-loader>
@@ -40,6 +47,7 @@
         <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="#about">About</a>
+            <a href="#pathfinder">Your path</a>
             <a href="#programs">Programs</a>
             <a href="./team.html">Team</a>
           <a href="./alumni.html">Alumni</a>
@@ -76,14 +84,9 @@
               Ann Arbor ecosystem.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#programs">Explore programs</a>
-              <a class="button secondary" href="#about">Who we are</a>
+              <a class="button primary" href="#pathfinder">Find your path</a>
+              <a class="button secondary" href="#programs">Explore programs</a>
             </div>
-            <a class="hero-mcombinator hero-enter button secondary" href="./programs/mcombinator.html">
-              <span class="hero-mcombinator-label">Now building</span>
-              <strong>MCombinator</strong>
-              <span class="hero-mcombinator-cta">Explore the program →</span>
-            </a>
           </div>
         </div>
       </section>
@@ -114,34 +117,60 @@
           </div>
           <div class="about-actions reveal">
             <a class="button secondary dark" href="./team.html">Meet the team</a>
+            <a class="button primary dark" href="#pathfinder">Find your path</a>
           </div>
         </div>
       </section>
 
-      <section class="section section-pad section-divider" id="history">
+      <section class="pathfinder section-pad" id="pathfinder" aria-labelledby="pathfinder-title">
+        <div class="container">
+          <div class="pathfinder-header reveal">
+            <p class="eyebrow">Find your path</p>
+            <h2 id="pathfinder-title">Where do you want to start?</h2>
+            <p>Tell us what you came for. We'll route you to one program or contact path.</p>
+          </div>
+          <div class="pathfinder-tool reveal" data-pathfinder>
+            <div
+              class="pathfinder-choices"
+              data-pathfinder-choices
+              role="tablist"
+              aria-label="Choose your entrepreneurship path"
+            ></div>
+            <div
+              class="path-result"
+              data-pathfinder-result
+              data-path-theme="prototype"
+              role="tabpanel"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad history-band" id="history">
         <div class="container">
           <div class="section-heading reveal">
             <p class="eyebrow dark">History</p>
             <h2>Built by students. Expanded by every generation.</h2>
             <p>Every class leaves MPowered stronger - widening the paths the next cohort can take into building.</p>
           </div>
-          <div class="history-grid" data-reveal-stagger>
-            <article class="history-card reveal">
-              <span>Then</span>
+          <ol class="history-timeline" data-reveal-stagger>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Then</span>
               <h3>Campus entrepreneurship needed a center of gravity.</h3>
               <p>MPowered became the student organization that brought people, startups, and opportunities together.</p>
-            </article>
-            <article class="history-card reveal">
-              <span>Now</span>
+            </li>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Now</span>
               <h3>Students need clearer paths into building.</h3>
               <p>Programs like MCombinator, the Startup Career Fair, MTank, and TrailBlaze turn curiosity into action.</p>
-            </article>
-            <article class="history-card reveal">
-              <span>Next</span>
+            </li>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Next</span>
               <h3>Every generation widens the door for founders.</h3>
               <p>Students arrive with ideas, leave with teams, and carry Michigan entrepreneurship into the world.</p>
-            </article>
-          </div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -150,7 +179,6 @@
           <div class="section-heading reveal">
             <p class="eyebrow dark">Programs</p>
             <h2>Seven ways to build at Michigan.</h2>
-            <p>From MCombinator to career fairs and pitch nights - each program has its own page with leadership and how to get involved.</p>
           </div>
           <div class="program-grid" data-reveal-stagger aria-label="MPowered programs">
             <a class="program-tile program-tile-featured program-tile-brand reveal" href="./programs/mcombinator.html">
@@ -253,7 +281,7 @@
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Get involved</p>
-            <h2>Start from where you are.</h2>
+            <h2>Talk to MPowered.</h2>
             <p class="close-lede">Questions about membership, programs, or partnerships? We'll route you to the right team.</p>
             <div class="hero-actions">
               <a class="button primary light" href="./contact.html">Contact MPowered</a>
@@ -289,6 +317,6 @@
       </div>
     </footer>
 
-    <script src="./script.js?v=20260720-loader-clean-exit"></script>
+    <script src="./script.js?v=20260727-session-programs"></script>
   </body>
 </html>
