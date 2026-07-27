@@ -7600,15 +7600,72 @@ body.nav-open {
 
 .program-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0;
-  max-width: 760px;
+  grid-template-columns: minmax(0, 1.35fr) minmax(140px, 220px);
+  gap: clamp(20px, 4vw, 48px);
+  align-items: end;
+  max-width: 980px;
   padding-bottom: clamp(28px, 4vw, 40px);
 }
 
 .program-hero-copy {
   display: grid;
   gap: 14px;
+}
+
+.program-scroll-lottie {
+  width: min(220px, 100%);
+  aspect-ratio: 1;
+  margin: 0;
+  pointer-events: none;
+}
+
+.program-scroll-lottie svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.program-hero-lottie {
+  justify-self: end;
+  opacity: 0.92;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.28));
+}
+
+.program-hero-lottie.hero-enter {
+  transition-delay: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .program-scroll-lottie:not(.is-static) {
+    /* Keep the static mark visible when motion is reduced. */
+  }
+
+  .program-hero-lottie.hero-enter {
+    transition-delay: 0ms;
+  }
+}
+
+.program-how-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(96px, 140px);
+  gap: clamp(16px, 3vw, 28px);
+  align-items: end;
+  margin-bottom: clamp(20px, 3vw, 28px);
+}
+
+.program-how-head .section-heading {
+  margin-bottom: 0;
+}
+
+.program-how-lottie {
+  width: min(140px, 100%);
+  opacity: 0.88;
+}
+
+.program-scroll-lottie.is-static {
+  background:
+    radial-gradient(circle at center, var(--maize) 0 34%, transparent 35%),
+    radial-gradient(circle at center, transparent 46%, rgba(255, 203, 5, 0.35) 47% 49%, transparent 50%);
 }
 
 .program-hero-copy .eyebrow.dark {
@@ -7761,7 +7818,6 @@ body.nav-open {
 
 .program-how .section-heading {
   max-width: 40rem;
-  margin-bottom: clamp(20px, 3vw, 28px);
 }
 
 .program-how .section-heading .eyebrow {
@@ -7935,8 +7991,20 @@ body.nav-open {
 }
 
 .program-template .program-director-portrait {
-  margin-bottom: 12px;
+  width: 112px;
+  height: 112px;
+  margin-bottom: 14px;
   border: 2px solid rgba(255, 203, 5, 0.45);
+  border-radius: 0;
+}
+
+.program-template .program-director-bio {
+  margin: 10px 0 14px;
+  padding-top: 12px;
+  color: rgba(255, 255, 255, 0.72) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 13px !important;
+  line-height: 1.45;
 }
 
 .program-template .page-close {
@@ -7947,8 +8015,16 @@ body.nav-open {
   .program-leadership-grid,
   .program-steps,
   .program-dates,
-  .program-hero-facts {
+  .program-hero-facts,
+  .program-hero-grid,
+  .program-how-head {
     grid-template-columns: 1fr;
+  }
+
+  .program-hero-lottie,
+  .program-how-lottie {
+    justify-self: start;
+    width: min(160px, 42vw);
   }
 
   .program-hero-copy h1 {

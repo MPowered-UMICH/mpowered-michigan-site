@@ -73,7 +73,7 @@
 - Do not restore old official-site roster names or roles.
 - Lauren has no confirmed LinkedIn and must render without a LinkedIn link.
 - Only Ivana and Sophia currently have confirmed bios. Ivana's local headshot path remains unused until the file exists or saving is approved.
-- Program pages now show Grant for Startup Career Fair, Fiona for MTank, Devyn for TrailBlaze, and a neutral contact route for Innovation Challenge because no current director was confirmed.
+- Program pages now show Grant for Startup Career Fair, Fiona for MTank, Devyn for TrailBlaze, Aleena for Marketing, and Karen Vera Sanchez as the Innovation Challenge program contact (she led IC 2024; current director not confirmed). Shared program template pages play the branded Lottie mark on hero enter and again in How it works on scroll.
 - Approved local imagery now covers Karen, Elliott, Masson, Fiona, and the team-page group hero. Remaining portraits were not retrievable through public LinkedIn access; keep placeholders unless logged-in Chrome use or another asset source is explicitly approved.
 
 ## June 19 Codex Immersive Redesign

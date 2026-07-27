@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260727-program-scan" />
+    <link rel="stylesheet" href="../styles.css?v=20260728-program-lottie" />
   </head>
   <body class="program-template">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -39,7 +39,7 @@
     <main id="main">
       <section class="program-hero">
         <div class="container program-hero-grid">
-          <div class="program-hero-copy">
+          <div class="program-hero-copy hero-enter">
             <a class="program-back-link" href="../index.html#programs">← All programs</a>
             <p class="eyebrow dark">Program 03 · Community</p>
             <h1>TrailBlaze</h1>
@@ -66,6 +66,12 @@
               </div>
             </dl>
           </div>
+          <div
+            class="program-scroll-lottie program-hero-lottie hero-enter"
+            data-scroll-lottie
+            data-lottie-src="../assets/mpowered-loader.json"
+            aria-hidden="true"
+          ></div>
         </div>
       </section>
 
@@ -92,10 +98,18 @@
 
       <section class="section section-pad program-how" id="how-it-works">
         <div class="container">
-          <header class="section-heading reveal">
-            <p class="eyebrow dark">How it works</p>
-            <h2>From partnership to workshop floor.</h2>
-          </header>
+          <div class="program-how-head">
+            <header class="section-heading reveal">
+              <p class="eyebrow dark">How it works</p>
+              <h2>From partnership to workshop floor.</h2>
+            </header>
+            <div
+              class="program-scroll-lottie program-how-lottie reveal"
+              data-scroll-lottie
+              data-lottie-src="../assets/mpowered-loader.json"
+              aria-hidden="true"
+            ></div>
+          </div>
           <ol class="program-steps" data-reveal-stagger>
             <li class="reveal">
               <span>01</span>
@@ -171,6 +185,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js?v=20260727-program-scan"></script>
+    <script src="../script.js?v=20260728-program-lottie"></script>
   </body>
 </html>
