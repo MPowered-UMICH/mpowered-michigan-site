@@ -28,6 +28,7 @@ const PROGRAM_DIRECTOR_MAP = {
   "startup-career-fair": "Grant Richmond",
   mtank: "Fiona Jobson",
   trailblaze: "Devyn Sivin",
+  marketing: "Aleena Malik",
 };
 
 function findTeamMember(name) {
@@ -80,9 +81,11 @@ function renderProgramDirectors() {
       ? `<p class="program-director-bio">${member.bio}</p>`
       : "";
 
+    const label = card.dataset.directorLabel || "Program director";
+
     card.innerHTML = `
       ${portrait}
-      <p class="eyebrow dark">Program director</p>
+      <p class="eyebrow dark">${label}</p>
       <h3>${member.name}</h3>
       <p>${member.title}</p>
       ${bio}

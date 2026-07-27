@@ -12,9 +12,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260720-partner-media" />
+    <link rel="stylesheet" href="../styles.css?v=20260727-program-template" />
   </head>
-  <body>
+  <body class="program-template">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
@@ -31,7 +31,7 @@
             <a href="../index.html#about">About</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -40,46 +40,16 @@
     </header>
 
     <main id="main">
-      <section class="container program-page-hero">
-        <div class="program-page-copy">
-          <a class="program-back-link" href="../index.html#programs">← All programs</a>
-          <p class="eyebrow dark">Program 06 · Ideas</p>
-          <h1>10,000 Pitches</h1>
-          <p class="hero-lede">
-            Share a bold idea in 60 seconds, receive feedback, and connect with creative Wolverines across all three
-            University of Michigan campuses.
-          </p>
-        </div>
-        <figure class="program-page-media pitches-program-photo">
-          <img
-            src="https://zli.umich.edu/wp-content/uploads/2025/09/Newsletter-Asset-1920-x-900-px-5.jpg"
-            alt="University of Michigan podium on a blue stage"
-            loading="eager"
-          />
-        </figure>
-      </section>
-
-      <section class="section section-pad">
-        <div class="container program-detail-grid">
-          <div class="program-detail-copy reveal">
-            <h2>Everyone has an idea worth pitching.</h2>
-            <p>
-              10,000 Pitches expands the familiar pitch format across the University of Michigan. Students, faculty,
-              staff, and alumni from Ann Arbor, Dearborn, and Flint can use the competition to test an idea, practice
-              communicating it clearly, and connect with a university-wide community of builders.
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 06 · Ideas</p>
+            <h1>10,000 Pitches</h1>
+            <p class="program-hero-lede">
+              Share a bold idea in 60 seconds across all three University of Michigan campuses. Applications open
+              August 1.
             </p>
-            <p>
-              The official 2026 application opens August 1. Current program details and application updates are
-              published by the Zell Lurie Institute for Entrepreneurship.
-            </p>
-            <ul class="program-detail-list">
-              <li>Open across the Ann Arbor, Dearborn, and Flint campuses</li>
-              <li>Students, faculty, staff, and alumni are encouraged to submit</li>
-              <li>Use a University of Michigan email address to enter</li>
-              <li>Teams are welcome, with one submission per team</li>
-              <li>Submit as many unique ideas as you want</li>
-              <li>Only student participants are eligible for cash prizes</li>
-            </ul>
             <div class="hero-actions">
               <a
                 class="button primary"
@@ -87,32 +57,133 @@
                 target="_blank"
                 rel="noreferrer"
               >
-                Visit the official site
+                Visit the official site<span class="visually-hidden"> (opens in new tab)</span>
               </a>
-              <a class="button secondary" href="../contact.html">Contact MPowered</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
             </div>
+            <dl class="program-hero-facts" aria-label="10,000 Pitches facts">
+              <div>
+                <dt>Length</dt>
+                <dd>60 seconds</dd>
+              </div>
+              <div>
+                <dt>Campuses</dt>
+                <dd>All three U-M</dd>
+              </div>
+              <div>
+                <dt>Apps open</dt>
+                <dd>August 1</dd>
+              </div>
+            </dl>
           </div>
-          <aside class="program-director-card reveal">
+          <figure class="program-hero-media">
+            <img
+              src="https://zli.umich.edu/wp-content/uploads/2025/09/Newsletter-Asset-1920-x-900-px-5.jpg"
+              alt="University of Michigan podium on a blue stage"
+              width="1920"
+              height="900"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
+            <h2>Everyone has an idea worth pitching.</h2>
+            <p>
+              10,000 Pitches expands the familiar pitch format across the University of Michigan. Students, faculty,
+              staff, and alumni from Ann Arbor, Dearborn, and Flint can use the competition to test an idea, practice
+              communicating it clearly, and connect with a university-wide community of builders.
+            </p>
+            <p>
+              Official program details and application updates are published by the Zell Lurie Institute for
+              Entrepreneurship. MPowered helps students find the path in.
+            </p>
+            <ul class="program-about-list">
+              <li>Open across Ann Arbor, Dearborn, and Flint</li>
+              <li>Students, faculty, staff, and alumni can submit</li>
+              <li>Pitch it in 60 seconds or less</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
+            <h2>Prepare. Submit. Share.</h2>
+          </header>
+          <ol class="program-steps" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Prepare a 60-second pitch</h3>
+                <p>Introduce yourself, name the problem and who it is for, then explain your solution.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Submit through ZLI</h3>
+                <p>Use the official Zell Lurie Institute program page and Submittable flow when applications open.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Get feedback and exposure</h3>
+                <p>Share the pitch, gather feedback, and connect with builders across Michigan.</p>
+              </div>
+            </li>
+          </ol>
+          <p class="program-how-note reveal">
+            Hosted with the Zell Lurie Institute. The 2026 application opens August 1.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Partnership</p>
+            <h2>Official details live with ZLI.</h2>
+            <p>
+              MPowered points students to the university-wide competition. Application rules, gallery, and awards are
+              published by Zell Lurie.
+            </p>
+          </div>
+          <aside class="program-leadership-card reveal">
             <p class="eyebrow dark">How to pitch</p>
             <h3>Pitch it in 60 seconds</h3>
             <p>Introduce yourself, describe the problem and who it affects, then explain why your solution is impactful or innovative.</p>
             <p><strong>2026 application opens August 1.</strong></p>
             <a href="https://zli.umich.edu/program/10000-pitches/" target="_blank" rel="noreferrer">
-              View official program details →
+              View official program details →<span class="visually-hidden"> (opens in new tab)</span>
             </a>
           </aside>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Get involved</p>
-            <h2>Ready to take the next step?</h2>
-            <p class="close-lede">Reach out to MPowered and we'll connect you with the right program team.</p>
+            <h2>Ready to pitch an idea?</h2>
+            <p class="close-lede">Start on the official ZLI page, or contact MPowered if you need a route into the competition.</p>
             <div class="hero-actions">
-              <a class="button primary light" href="../contact.html">Contact MPowered</a>
-              <a class="button secondary light" href="../index.html#programs">Explore programs</a>
+              <a
+                class="button primary light"
+                href="https://zli.umich.edu/program/10000-pitches/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Official 10,000 Pitches site<span class="visually-hidden"> (opens in new tab)</span>
+              </a>
+              <a class="button secondary light" href="../contact.html">Contact MPowered</a>
             </div>
           </div>
         </div>
@@ -142,6 +213,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script src="../script.js?v=20260727-program-template"></script>
   </body>
 </html>
