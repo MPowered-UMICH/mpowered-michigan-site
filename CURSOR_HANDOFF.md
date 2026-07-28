@@ -1,3 +1,11 @@
+### July 28 application form correction
+
+- Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.
+- Get Involved / Apply to the team CTAs use that overall form.
+- MCombinator public Apply buttons now route to `mailto:mpowered-directors@umich.edu` until a dedicated MCombinator application URL is confirmed.
+- Do not wire the overall MPowered form back onto MCombinator Apply CTAs.
+
+
 # MPowered Michigan Site Handoff
 
 ## July 28 Get Involved Hub
@@ -56,8 +64,8 @@
 
 ## July 20 Official MCombinator Application and Artwork
 
-- The confirmed MCombinator application route is `https://forms.gle/p5iEdFiHLDt48kzQ7`.
-- Both public MCombinator `Apply now` buttons use that form and open it in a new tab.
+- The form `https://forms.gle/p5iEdFiHLDt48kzQ7` is the overall MPowered application, not MCombinator.
+- MCombinator Apply CTAs use email inquiry until a dedicated MCombinator form URL is confirmed.
 - User-provided official artwork is stored locally as `assets/programs/mcombinator-wordmark.png`, `assets/mpowered-blue-official.png`, and `assets/partners/freako-logistics.png`.
 - The original Illustrator source is preserved at `assets/source/m-combinator-art-files.ai`.
 - The old generated `mco-logo.svg` is no longer used publicly.

@@ -189,11 +189,11 @@ const PATHFINDER = [
     title: "MCombinator",
     body: "One-semester pre-seed accelerator with mentorship, micro-grants, and zero mandatory equity.",
     fit: "Best if you have a team ready to validate, build, and pitch through a structured semester.",
-    href: "https://forms.gle/p5iEdFiHLDt48kzQ7",
-    cta: "Apply now",
-    external: true,
-    secondaryHref: "./programs/mcombinator.html",
-    secondaryCta: "Explore the program",
+    href: "./programs/mcombinator.html",
+    cta: "Explore MCombinator",
+    secondaryHref: "https://forms.gle/p5iEdFiHLDt48kzQ7",
+    secondaryCta: "Apply to MPowered",
+    secondaryExternal: true,
   },
   {
     id: "pitch",
@@ -290,8 +290,14 @@ function initPathfinder() {
     const externalHint = route.external
       ? `<span class="visually-hidden"> (opens in new tab)</span>`
       : "";
+    const secondaryExternalAttrs = route.secondaryExternal
+      ? ` target="_blank" rel="noreferrer"`
+      : "";
+    const secondaryExternalHint = route.secondaryExternal
+      ? `<span class="visually-hidden"> (opens in new tab)</span>`
+      : "";
     const secondary = route.secondaryHref
-      ? `<a class="button secondary light" href="${route.secondaryHref}">${route.secondaryCta}</a>`
+      ? `<a class="button secondary light" href="${route.secondaryHref}"${secondaryExternalAttrs}>${route.secondaryCta}${secondaryExternalHint}</a>`
       : "";
     result.innerHTML = `
       <p class="path-result-label">${route.label}</p>

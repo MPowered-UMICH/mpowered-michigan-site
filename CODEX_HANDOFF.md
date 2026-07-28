@@ -20,6 +20,13 @@ Skill pack included:
 
 ## Current State
 
+### July 28 application form correction
+
+- Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.
+- Get Involved / Apply to the team CTAs use that overall form.
+- MCombinator public Apply buttons now route to `mailto:mpowered-directors@umich.edu` until a dedicated MCombinator application URL is confirmed.
+- Do not wire the overall MPowered form back onto MCombinator Apply CTAs.
+
 ### July 28 performance polish
 
 - Compressed public headshots and program tile images; homepage program tiles now use optimized JPEG versions.
@@ -32,7 +39,7 @@ Skill pack included:
 - Rebased onto `cursor/cloud-agent-1785193595492-axtim` (shared program template + team polish), not stale `main`.
 - `contact.html` is the Get Involved hub: fall apply, newsletter/interest list, email, Instagram, audience routing, explore links.
 - Homepage `#get-involved` mirrors the four primary actions and links into the hub.
-- Fall apply: `https://forms.gle/mLm8XkYzzx47zRah6`. Newsletter still uses directors email until a subscribe URL exists.
+- Overall MPowered apply: `https://forms.gle/p5iEdFiHLDt48kzQ7`. Newsletter still uses directors email until a subscribe URL exists.
 
 ### July 20 MTank 2026-27 editorial page
 
@@ -88,8 +95,8 @@ Skill pack included:
 
 ### July 20 official MCombinator application and artwork
 
-- The confirmed MCombinator application route is `https://forms.gle/p5iEdFiHLDt48kzQ7`.
-- Both public MCombinator `Apply now` buttons use that form and open it in a new tab.
+- The form `https://forms.gle/p5iEdFiHLDt48kzQ7` is the overall MPowered application, not MCombinator.
+- MCombinator Apply CTAs use email inquiry until a dedicated MCombinator form URL is confirmed.
 - User-provided official artwork is stored locally as `assets/programs/mcombinator-wordmark.png`, `assets/mpowered-blue-official.png`, and `assets/partners/freako-logistics.png`.
 - The original Illustrator source is preserved at `assets/source/m-combinator-art-files.ai`.
 - The old generated `mco-logo.svg` is no longer used publicly.
