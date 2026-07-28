@@ -8181,23 +8181,13 @@ body.nav-open {
   display: flex;
   flex: 1 1 auto;
   flex-direction: column;
-  gap: 12px;
+  gap: 0;
   padding: 14px 0 0;
 }
 
 .team-page .person-card-copy {
   display: grid;
   gap: 4px;
-  min-height: 4.6em;
-}
-
-.team-page .person-card-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 10px;
-  margin-top: auto;
-  min-height: 28px;
 }
 
 .team-page .person-card h3 {
@@ -8216,56 +8206,47 @@ body.nav-open {
   line-height: 1.35;
 }
 
-.team-page .person-link,
-.team-page .person-bio summary {
-  color: var(--blue);
+.team-page .person-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 8px;
+  color: rgba(0, 39, 76, 0.62);
   font-size: 13px;
-  font-weight: 800;
-  line-height: 1.2;
-  text-decoration: none;
-  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.team-page .person-meta-sep {
+  color: rgba(0, 39, 76, 0.28);
+  font-weight: 700;
 }
 
 .team-page .person-linkedin {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  flex: 0 0 auto;
-  border-radius: 6px;
-  background: transparent;
-  transition: background 160ms ease;
+  gap: 6px;
+  color: rgba(0, 39, 76, 0.72);
+  text-decoration: none;
+  transition: color 140ms ease;
 }
 
 .team-page .person-linkedin:hover,
 .team-page .person-linkedin:focus-visible {
-  background: rgba(10, 102, 194, 0.1);
+  color: var(--blue);
   outline: none;
+  text-decoration: underline;
+  text-decoration-color: rgba(10, 102, 194, 0.45);
+  text-underline-offset: 3px;
 }
 
 .team-page .person-linkedin-icon {
   display: block;
-  width: 16px;
-  height: 16px;
-  border-radius: 3px;
-}
-
-.team-page .person-linkedin-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-.team-page .person-link-empty,
-.team-page .person-bio-empty {
-  display: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  flex: 0 0 auto;
 }
 
 .team-page .person-bio {
@@ -8275,41 +8256,36 @@ body.nav-open {
 }
 
 .team-page .person-bio summary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 28px;
-  padding: 0 10px;
+  display: inline;
   list-style: none;
-  color: var(--blue);
-  background: rgba(0, 39, 76, 0.05);
-  border: 1px solid rgba(0, 39, 76, 0.14);
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  transition: background 160ms ease, border-color 160ms ease;
-}
-
-.team-page .person-bio summary:hover,
-.team-page .person-bio summary:focus-visible {
-  background: rgba(255, 203, 5, 0.18);
-  border-color: rgba(0, 39, 76, 0.28);
-  outline: none;
+  color: rgba(0, 39, 76, 0.72);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
 }
 
 .team-page .person-bio summary::-webkit-details-marker {
   display: none;
 }
 
+.team-page .person-bio summary:hover,
+.team-page .person-bio summary:focus-visible {
+  color: var(--blue);
+  outline: none;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 203, 5, 0.7);
+  text-underline-offset: 3px;
+}
+
 .team-page .person-bio[open] {
   flex: 1 1 100%;
+  width: 100%;
 }
 
 .team-page .person-bio[open] summary {
-  display: inline-flex;
-  margin-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 6px;
 }
 
 .team-page .person-bio p {
@@ -8320,7 +8296,10 @@ body.nav-open {
   line-height: 1.55;
 }
 
-.team-page .person-bio[data-bio-empty] p:empty {
+.team-page .person-card-actions,
+.team-page .person-link-empty,
+.team-page .person-bio-empty,
+.team-page .person-linkedin-label {
   display: none;
 }
 
@@ -8332,25 +8311,25 @@ body.nav-open {
   color: rgba(255, 255, 255, 0.72);
 }
 
-.team-directors .person-link,
-.team-directors .person-bio summary {
-  color: var(--blue);
+.team-directors .person-meta {
+  color: rgba(255, 255, 255, 0.7);
 }
 
-.team-directors .person-bio summary {
-  background: rgba(255, 255, 255, 0.92);
-  border-color: rgba(255, 255, 255, 0.55);
+.team-directors .person-meta-sep {
+  color: rgba(255, 255, 255, 0.35);
 }
 
-.team-directors .person-bio summary:hover,
-.team-directors .person-bio summary:focus-visible {
-  background: var(--maize);
-  border-color: var(--maize);
+.team-directors .person-linkedin,
+.team-directors .person-bio summary {
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .team-directors .person-linkedin:hover,
-.team-directors .person-linkedin:focus-visible {
-  background: rgba(255, 255, 255, 0.14);
+.team-directors .person-linkedin:focus-visible,
+.team-directors .person-bio summary:hover,
+.team-directors .person-bio summary:focus-visible {
+  color: var(--maize);
+  text-decoration-color: rgba(255, 203, 5, 0.7);
 }
 
 .team-directors .person-bio p {

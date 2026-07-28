@@ -57,18 +57,22 @@ function getTeamGroupMembers(groupKey) {
 }
 
 function linkedInAction(member) {
-  if (!member.linkedin) {
-    return `<span class="person-link person-link-empty" aria-hidden="true"></span>`;
-  }
-  return `<a class="person-link person-linkedin" href="${member.linkedin}" target="_blank" rel="noreferrer" aria-label="${member.name} on LinkedIn (opens in new tab)"><img class="person-linkedin-icon" src="${assetPath("./assets/linkedin.svg")}" alt="" width="16" height="16" decoding="async" /><span class="person-linkedin-label">LinkedIn</span></a>`;
+  if (!member.linkedin) return "";
+  return `<a class="person-linkedin" href="${member.linkedin}" target="_blank" rel="noreferrer"><img class="person-linkedin-icon" src="${assetPath("./assets/linkedin.svg")}" alt="" width="14" height="14" decoding="async" /><span>LinkedIn</span><span class="visually-hidden"> (opens in new tab)</span></a>`;
 }
 
 function bioAction(member) {
   const bioText = typeof member.bio === "string" ? member.bio.trim() : "";
-  if (!bioText) {
-    return `<span class="person-bio person-bio-empty" aria-hidden="true"></span>`;
-  }
+  if (!bioText) return "";
   return `<details class="person-bio"><summary>Bio</summary><p>${bioText}</p></details>`;
+}
+
+function personMeta(member) {
+  const linkedin = linkedInAction(member);
+  const bio = bioAction(member);
+  if (!linkedin && !bio) return "";
+  const sep = linkedin && bio ? `<span class="person-meta-sep" aria-hidden="true">·</span>` : "";
+  return `<div class="person-meta">${linkedin}${sep}${bio}</div>`;
 }
 
 function renderTeam() {
@@ -78,7 +82,7 @@ function renderTeam() {
       const portrait = member.image
         ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
         : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
-      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><div class="person-card-copy"><h3>${member.name}</h3><p>${member.title}</p></div><div class="person-card-actions">${linkedInAction(member)}${bioAction(member)}</div></div></article>`;
+      return `<article class="person-card reveal">${portrait}<div class="person-card-body"><div class="person-card-copy"><h3>${member.name}</h3><p>${member.title}</p>${personMeta(member)}</div></div></article>`;
     }).join("");
   });
 }
