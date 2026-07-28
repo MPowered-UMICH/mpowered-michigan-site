@@ -8813,9 +8813,15 @@ body.nav-open {
 
 .involve-simple-card h3 {
   margin: 0;
+  color: inherit;
   font-size: clamp(26px, 3vw, 34px);
   letter-spacing: -0.04em;
   line-height: 1.05;
+}
+
+.involve-simple-card--newsletter h3,
+.involve-simple-card--newsletter .involve-simple-cta {
+  color: #fff;
 }
 
 .involve-simple-card p {
