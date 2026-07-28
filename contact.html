@@ -6,7 +6,7 @@
     <title>Get Involved | MPowered Entrepreneurship</title>
     <meta
       name="description"
-      content="Get involved with MPowered Entrepreneurship: apply for fall, join the newsletter, email the team, follow on Instagram, and find your path into Michigan entrepreneurship."
+      content="Get involved with MPowered: apply to the team, join the newsletter, and follow on Instagram."
     />
     <link rel="icon" type="image/png" href="./assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,9 +15,9 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260728-get-involved" />
+    <link rel="stylesheet" href="./styles.css?v=20260728-involve-simple" />
   </head>
-  <body>
+  <body class="involve-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
@@ -44,210 +44,65 @@
     </header>
 
     <main id="main">
-      <section class="page-hero involve-hero">
-        <p class="eyebrow">Get involved</p>
-        <h1>One place to plug into everything MPowered.</h1>
-        <p>
-          Apply for fall, join the newsletter, email the directors, follow on Instagram, or tell us who you are so we
-          can route you to the right team.
-        </p>
+      <section class="involve-simple-hero">
+        <div class="container involve-simple-hero-inner">
+          <p class="eyebrow">Get involved</p>
+          <h1>MPowered</h1>
+          <p class="involve-simple-lede">Apply to the team, join the newsletter, or follow along on Instagram.</p>
+        </div>
       </section>
 
-      <section class="section section-pad involve-actions" id="ways-in" aria-labelledby="ways-in-title">
+      <section class="section section-pad involve-simple" id="ways-in" aria-labelledby="ways-in-title">
         <div class="container">
-          <div class="section-intro involve-intro reveal">
-            <div>
-              <p class="eyebrow">Start here</p>
-              <h2 id="ways-in-title">Four ways to tap in.</h2>
-            </div>
-            <p>
-              Whether you want to join the organization, stay in the loop, ask a question, or follow the work in public,
-              pick the path that fits and take the next step now.
-            </p>
-          </div>
-
-          <div class="involve-action-list" data-reveal-stagger>
+          <h2 id="ways-in-title" class="visually-hidden">Ways to get involved</h2>
+          <div class="involve-simple-grid" data-reveal-stagger>
             <a
-              class="involve-action reveal"
+              class="involve-simple-card involve-simple-card--apply reveal"
               id="apply"
               href="https://forms.gle/mLm8XkYzzx47zRah6"
               target="_blank"
               rel="noreferrer"
             >
-              <span class="involve-action-index">01</span>
-              <div class="involve-action-copy">
-                <h3>Apply for fall</h3>
-                <p>
-                  Ready to build, lead, and help grow Michigan's student entrepreneurship community? Submit the fall
-                  leadership application.
-                </p>
-              </div>
-              <span class="involve-action-cta">Open application</span>
+              <span class="involve-simple-kicker">01</span>
+              <h3>Apply to the team</h3>
+              <p>Join MPowered for the fall and help build Michigan entrepreneurship.</p>
+              <span class="involve-simple-cta">Open application</span>
             </a>
 
             <a
-              class="involve-action reveal"
+              class="involve-simple-card involve-simple-card--newsletter reveal"
               id="newsletter"
               href="mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20newsletter%20%2F%20interest%20list"
             >
-              <span class="involve-action-index">02</span>
-              <div class="involve-action-copy">
-                <h3>Join the newsletter</h3>
-                <p>
-                  Get program news, event updates, and ways to plug into MPowered. Email the directors to join the
-                  interest list.
-                </p>
-              </div>
-              <span class="involve-action-cta">Email to subscribe</span>
+              <span class="involve-simple-kicker">02</span>
+              <h3>Join the newsletter</h3>
+              <p>Get program news, events, and ways to plug into MPowered.</p>
+              <span class="involve-simple-cta">Email to join</span>
             </a>
 
             <a
-              class="involve-action reveal"
-              id="email"
-              href="mailto:mpowered-directors@umich.edu?subject=MPowered%20inquiry"
-            >
-              <span class="involve-action-index">03</span>
-              <div class="involve-action-copy">
-                <h3>Email MPowered</h3>
-                <p>
-                  Questions about membership, programs, startups, sponsors, alumni, or campus partners? Write
-                  mpowered-directors@umich.edu and we will help route you.
-                </p>
-              </div>
-              <span class="involve-action-cta">mpowered-directors@umich.edu</span>
-            </a>
-
-            <a
-              class="involve-action reveal"
+              class="involve-simple-card involve-simple-card--instagram reveal"
               id="social"
               href="https://instagram.com/mpoweredentrepreneurship"
               target="_blank"
               rel="noreferrer"
             >
-              <span class="involve-action-index">04</span>
-              <div class="involve-action-copy">
-                <h3>Find us on Instagram</h3>
-                <p>
-                  Follow @mpoweredentrepreneurship for event recaps, program calls, and what the community is building
-                  right now.
-                </p>
-              </div>
-              <span class="involve-action-cta">@mpoweredentrepreneurship</span>
+              <span class="involve-simple-kicker">
+                <img class="involve-ig-icon" src="./assets/instagram.svg" alt="" width="28" height="28" decoding="async" />
+              </span>
+              <h3>Instagram</h3>
+              <p>Follow @mpoweredentrepreneurship for events, calls, and community updates.</p>
+              <span class="involve-simple-cta">
+                <img class="involve-ig-icon involve-ig-icon--inline" src="./assets/instagram.svg" alt="" width="18" height="18" decoding="async" />
+                @mpoweredentrepreneurship
+              </span>
             </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-pad involve-routes" id="who-you-are" aria-labelledby="who-you-are-title">
-        <div class="container contact-layout">
-          <div class="contact-panel reveal">
-            <p class="eyebrow dark">Tell us who you are</p>
-            <h2 id="who-you-are-title">We will point you to the right door.</h2>
-            <p>
-              Students, startups, sponsors, alumni, CFE partners, and community groups all enter through one contact
-              path. Choose your lane and email with context already in the subject line.
-            </p>
-            <a class="button primary" href="mailto:mpowered-directors@umich.edu">Email MPowered</a>
-          </div>
-          <div class="contact-routes" data-reveal-stagger>
-            <a
-              class="route-card reveal"
-              href="mailto:mpowered-directors@umich.edu?subject=Student%20membership%20inquiry"
-            >
-              <span>01</span>
-              <h3>Students</h3>
-              <p>Join a team, attend a program, build a venture, or find your first startup community.</p>
-            </a>
-            <a
-              class="route-card reveal"
-              href="mailto:mpowered-directors@umich.edu?subject=Startup%20partnership%20inquiry"
-            >
-              <span>02</span>
-              <h3>Startups</h3>
-              <p>Recruit Michigan talent, pitch at MTank, or connect with campus builders.</p>
-            </a>
-            <a
-              class="route-card reveal"
-              href="mailto:mpowered-directors@umich.edu?subject=CFE%20%2F%20partner%20inquiry"
-            >
-              <span>03</span>
-              <h3>CFE + partners</h3>
-              <p>Coordinate MCombinator, entrepreneurship programming, and campus-wide promotion.</p>
-            </a>
-            <a
-              class="route-card reveal"
-              href="mailto:mpowered-directors@umich.edu?subject=School%20%2F%20community%20inquiry"
-            >
-              <span>04</span>
-              <h3>Schools + community</h3>
-              <p>Collaborate on TrailBlaze and youth entrepreneurship experiences.</p>
-            </a>
-            <a
-              class="route-card reveal"
-              href="mailto:mpowered-directors@umich.edu?subject=Sponsor%20or%20alumni%20inquiry"
-            >
-              <span>05</span>
-              <h3>Sponsors + alumni</h3>
-              <p>Support programs, recruit talent, or stay connected to Michigan entrepreneurship.</p>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-pad involve-explore" id="explore" aria-labelledby="explore-title">
-        <div class="container">
-          <div class="section-intro involve-intro reveal">
-            <div>
-              <p class="eyebrow">Keep going</p>
-              <h2 id="explore-title">Explore the rest of MPowered.</h2>
-            </div>
-            <p>
-              Already know what you need? Jump into programs, meet the leadership team, reconnect as alumni, or see who
-              backs the work.
-            </p>
           </div>
 
-          <nav class="involve-explore-list" aria-label="Explore MPowered" data-reveal-stagger>
-            <a class="involve-explore-link reveal" href="./index.html#programs">
-              <strong>Programs</strong>
-              <span>MCombinator, MTank, Startup Career Fair, TrailBlaze, and more</span>
-            </a>
-            <a class="involve-explore-link reveal" href="./team.html">
-              <strong>Team</strong>
-              <span>Meet the executive team and program directors</span>
-            </a>
-            <a class="involve-explore-link reveal" href="./alumni.html">
-              <strong>Alumni</strong>
-              <span>Reconnect with the founders and Michigan builders</span>
-            </a>
-            <a class="involve-explore-link reveal" href="./partners.html">
-              <strong>Partners</strong>
-              <span>CFE, Ross, SPARK, and the ecosystem around us</span>
-            </a>
-          </nav>
-        </div>
-      </section>
-
-      <section class="section section-pad page-close">
-        <div class="container">
-          <div class="close-panel reveal">
-            <p class="eyebrow">Ready when you are</p>
-            <h2>Start a conversation today.</h2>
-            <p class="close-lede">
-              Apply for fall, join the newsletter, or email the directors. Instagram is where the day-to-day work shows
-              up first.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary light" href="https://forms.gle/mLm8XkYzzx47zRah6" target="_blank" rel="noreferrer">Apply for fall</a>
-              <a class="button secondary light" href="mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20newsletter%20%2F%20interest%20list">Join newsletter</a>
-            </div>
-            <p class="close-note">
-              Or email
-              <a href="mailto:mpowered-directors@umich.edu">mpowered-directors@umich.edu</a>
-              ·
-              <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
-            </p>
-          </div>
+          <p class="involve-simple-email reveal">
+            Questions?
+            <a href="mailto:mpowered-directors@umich.edu">mpowered-directors@umich.edu</a>
+          </p>
         </div>
       </section>
     </main>
