@@ -20,6 +20,13 @@ Skill pack included:
 
 ## Current State
 
+### July 28 Get Involved hub (on current site base)
+
+- Rebased onto `cursor/cloud-agent-1785193595492-axtim` (shared program template + team polish), not stale `main`.
+- `contact.html` is the Get Involved hub: fall apply, newsletter/interest list, email, Instagram, audience routing, explore links.
+- Homepage `#get-involved` mirrors the four primary actions and links into the hub.
+- Fall apply: `https://forms.gle/mLm8XkYzzx47zRah6`. Newsletter still uses directors email until a subscribe URL exists.
+
 ### July 20 MTank 2026-27 editorial page
 
 - `programs/mtank.html` now uses a program-specific editorial system similar in depth to Marketing while retaining its own stage-and-pitch identity.

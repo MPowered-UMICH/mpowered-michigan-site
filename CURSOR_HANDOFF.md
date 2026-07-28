@@ -1,5 +1,10 @@
 # MPowered Michigan Site Handoff
 
+## July 28 Get Involved Hub
+
+- Built on the current site branch (`cursor/cloud-agent-1785193595492-axtim`), not old `main`.
+- `contact.html` + homepage `#get-involved` cover fall apply, newsletter, email, Instagram, and audience routing.
+
 ## July 20 MTank 2026-27 Editorial Page
 
 - `programs/mtank.html` now has a full-page MTank hero, founder value sequence, changing award pathways, confirmed three-date timeline, hands-on team roles, Fiona Jobson's director profile, and a final competitor/team invitation.
