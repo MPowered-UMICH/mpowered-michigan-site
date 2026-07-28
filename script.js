@@ -60,7 +60,7 @@ function linkedInAction(member) {
   if (!member.linkedin) {
     return `<span class="person-link person-link-empty" aria-hidden="true"></span>`;
   }
-  return `<a class="person-link person-linkedin" href="${member.linkedin}" target="_blank" rel="noreferrer" aria-label="${member.name} on LinkedIn (opens in new tab)"><img class="person-linkedin-icon" src="${assetPath("./assets/linkedin.svg")}" alt="" width="20" height="20" decoding="async" /><span class="person-linkedin-label">LinkedIn</span></a>`;
+  return `<a class="person-link person-linkedin" href="${member.linkedin}" target="_blank" rel="noreferrer" aria-label="${member.name} on LinkedIn (opens in new tab)"><img class="person-linkedin-icon" src="${assetPath("./assets/linkedin.svg")}" alt="" width="16" height="16" decoding="async" /><span class="person-linkedin-label">LinkedIn</span></a>`;
 }
 
 function bioAction(member) {

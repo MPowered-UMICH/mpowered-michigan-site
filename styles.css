@@ -8195,9 +8195,9 @@ body.nav-open {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px 10px;
   margin-top: auto;
-  min-height: 34px;
+  min-height: 28px;
 }
 
 .team-page .person-card h3 {
@@ -8230,24 +8230,25 @@ body.nav-open {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border-radius: 6px;
   background: transparent;
-  transition: background 160ms ease, transform 160ms ease;
+  transition: background 160ms ease;
 }
 
 .team-page .person-linkedin:hover,
 .team-page .person-linkedin:focus-visible {
   background: rgba(10, 102, 194, 0.1);
   outline: none;
-  transform: translateY(-1px);
 }
 
 .team-page .person-linkedin-icon {
   display: block;
-  width: 20px;
-  height: 20px;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
 }
 
 .team-page .person-linkedin-label {
@@ -8277,14 +8278,14 @@ body.nav-open {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 34px;
-  padding: 0 12px;
+  min-height: 28px;
+  padding: 0 10px;
   list-style: none;
   color: var(--blue);
   background: rgba(0, 39, 76, 0.05);
   border: 1px solid rgba(0, 39, 76, 0.14);
   border-radius: 999px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
