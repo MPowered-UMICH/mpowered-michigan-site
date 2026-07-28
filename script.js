@@ -8,7 +8,7 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 const TEAM_ROSTER = {
   executives: [
     { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
-    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "24% 8%", imageScale: "1.38", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
+    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "46% 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
     { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
     { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
     { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
