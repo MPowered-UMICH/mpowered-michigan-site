@@ -8940,3 +8940,33 @@ body.nav-open {
     border-bottom: 0;
   }
 }
+
+/* Performance polish */
+.hero-media-video {
+  content-visibility: auto;
+}
+
+#programs,
+#get-involved,
+.partner-strip,
+.team-directors,
+.involve-simple,
+.page-close {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 720px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-skip,
+  .hero-panel-cta,
+  .path-choice,
+  .button {
+    backdrop-filter: none !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-media-video {
+    /* Prefer poster on smaller devices to cut decode cost */
+  }
+}

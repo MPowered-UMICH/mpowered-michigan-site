@@ -369,17 +369,41 @@ const heroVideo = document.querySelector("[data-hero-video]");
 
 if (heroVideo) {
   const heroMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let heroInView = false;
+
+  const saveData = navigator.connection?.saveData;
+  const smallScreen = window.matchMedia("(max-width: 720px)").matches;
   const syncHeroMotion = () => {
-    if (heroMotionPreference.matches) {
+    if (heroMotionPreference.matches || !heroInView || document.hidden || saveData || smallScreen) {
       heroVideo.pause();
-      heroVideo.currentTime = 0;
       return;
     }
-    heroVideo.play().catch(() => {});
+    const playPromise = heroVideo.play();
+    if (playPromise?.catch) playPromise.catch(() => {});
   };
 
-  syncHeroMotion();
+  if ("IntersectionObserver" in window) {
+    const heroObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          heroInView = entry.isIntersecting && entry.intersectionRatio > 0.2;
+          if (heroInView && heroVideo.preload === "none") {
+            heroVideo.preload = "metadata";
+            heroVideo.load();
+          }
+          syncHeroMotion();
+        });
+      },
+      { threshold: [0, 0.2, 0.5] },
+    );
+    heroObserver.observe(heroVideo);
+  } else {
+    heroInView = true;
+    syncHeroMotion();
+  }
+
   heroMotionPreference.addEventListener?.("change", syncHeroMotion);
+  document.addEventListener("visibilitychange", syncHeroMotion);
 }
 
 const revealEls = document.querySelectorAll(".reveal, [data-program-director]");
@@ -403,7 +427,7 @@ function runHeroEntrance() {
   });
 }
 
-const LOADER_FALLBACK_MS = 2800;
+const LOADER_FALLBACK_MS = 2200;
 const LOADER_SESSION_KEY = "mpowered-intro-seen";
 const loaderSkip = document.querySelector("[data-loader-skip]");
 

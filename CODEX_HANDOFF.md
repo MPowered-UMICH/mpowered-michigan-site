@@ -20,6 +20,13 @@ Skill pack included:
 
 ## Current State
 
+### July 28 performance polish
+
+- Compressed public headshots and program tile images; homepage program tiles now use optimized JPEG versions.
+- Hero loop video re-encoded (~1.4MB to ~520KB), pauses when offscreen / reduced-motion / save-data / small screens.
+- Loader uses `preload="metadata"` and shorter fallback; Inter font weights reduced to 400/700/800.
+- Scripts deferred; below-fold sections use `content-visibility`. Unused giant GIFs/Lottie remain in assets but are not referenced.
+
 ### July 28 Get Involved hub (on current site base)
 
 - Rebased onto `cursor/cloud-agent-1785193595492-axtim` (shared program template + team polish), not stale `main`.
