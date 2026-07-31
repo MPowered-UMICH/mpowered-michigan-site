@@ -11,7 +11,8 @@
 - Program, partner, team, and director images now have intrinsic dimensions to prevent layout shift. Shared header and active-section behavior now uses IntersectionObserver instead of a raw scroll listener.
 - Homepage section navigation, mobile menu focus and Escape behavior, and pathfinder click/arrow-key controls were browser-tested.
 - Every page now has Open Graph title/description/type and Twitter summary metadata. Canonical URLs and an absolute social image remain blocked on confirmation of the official production domain.
-- Shared CSS and JavaScript use `v=20260729-launch` cache-busting. Preserve that or increment it when launch assets change.
+- The tablet/mobile footer is a balanced two-column grid of six primary destinations. Detailed program links remain above 980px; narrower screens use one `Explore programs` route plus Team, Alumni, Partners, Get involved, and Instagram.
+- Shared JavaScript uses `v=20260729-launch`; shared CSS uses `v=20260730-footer`. Preserve or increment those keys when their launch assets change.
 - Remaining external launch inputs: official domain, newsletter subscribe URL, dedicated MCombinator application form, permission/local asset for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
 
 ## July 28 MPowered Build on the Get Involved Branch
@@ -351,6 +352,12 @@ Do not download or save attachments/assets without Masson's explicit approval. T
 - Ivana Vera Sanchez headshot was provided in chat, but Cursor should use the local file only after it exists in `assets/`.
 
 ## Best Next Cursor Tasks
+
+Team card behavior is now intentional: cards do not stretch with an open neighbor, biographies expand only their own card, and each LinkedIn/action row is left-aligned with the person's name. Preserve this behavior during future roster work. Shared stylesheet cache key: `20260730-team`.
+
+The Partners Brand Clout tier uses large-format Red Bull and GitHub marks (112-144px desktop, 104px mobile). Do not collapse them back to the small institutional-logo treatment. Shared stylesheet cache key: `20260730-partners`.
+
+Team LinkedIn actions now explicitly remove inherited inline padding, align the icon with the first word of each name, and use a 16px icon with a 14px label. Preserve this alignment. Shared stylesheet cache key: `20260730-team-actions`.
 
 1. Audit the existing pages in browser at `http://127.0.0.1:5182/`, `/team.html`, and `/contact.html`.
 2. Rebuild `team.html` around the confirmed roster above; implement Ivana immediately once her image exists locally, and mark missing bios/headshots/LinkedIn as content gaps instead of inventing details.

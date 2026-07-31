@@ -27,6 +27,7 @@ Skill pack included:
 - Replaced the shared raw scroll listener with IntersectionObserver-driven header elevation, active homepage navigation, and section markers. Homepage About / Your path / Programs navigation, the mobile menu focus flow and Escape close behavior, and pathfinder click/arrow-key controls were browser-tested.
 - Added tactile pressed states, shortened the returning-visitor hero entrance, fixed the homepage About grid's narrow-screen min-content overflow, and standardized CSS/JS cache-busting on `v=20260729-launch`.
 - Added per-page `og:title`, `og:description`, `og:type`, and `twitter:card` metadata without inventing a canonical host. Add canonical URLs and an absolute social preview image only after the official production domain is confirmed.
+- Simplified the tablet/mobile footer into a balanced two-column grid of six primary destinations. Detailed program links remain above 980px; narrower screens use one `Explore programs` route plus Team, Alumni, Partners, Get involved, and Instagram. Shared CSS now uses `v=20260730-footer` cache-busting.
 - Launch content dependencies remain external: official domain, newsletter subscribe URL, dedicated MCombinator application form, approved local replacement for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
 
 ### July 28 application form correction
@@ -482,6 +483,25 @@ curl -I --max-time 3 http://127.0.0.1:5182/contact.html
 python3 -m json.tool assets/mpowered-loader.json >/dev/null
 rg -n "TODO|placeholder|demo|lorem|fake|sample" .
 ```
+
+## July 30 Team Card Interaction
+
+- Team cards align to the start of each grid row instead of stretching to the tallest open card.
+- Opening a biography expands only that person's card; neighboring LinkedIn and Bio controls stay in place.
+- Every LinkedIn/action row shares the same left edge as the person's name.
+- The shared stylesheet cache key is `20260730-team`.
+
+## July 30 Partner Brand Marks
+
+- Red Bull and GitHub use a dedicated large-format treatment in the Brand Clout tier instead of inheriting the smaller institutional-logo sizing.
+- Keep these marks at roughly 112-144px on desktop and 104px on mobile so they remain visually credible beside the partner copy.
+- The shared stylesheet cache key is `20260730-partners`.
+
+## July 30 Team LinkedIn Alignment
+
+- Team card bodies and LinkedIn/action rows explicitly remove inherited inline padding so the LinkedIn icon starts on the exact same left edge as each person's name.
+- LinkedIn actions use a 16px icon and 14px label for clearer, less awkward visual weight.
+- The shared stylesheet cache key is `20260730-team-actions`.
 
 ---
 
