@@ -5,6 +5,25 @@
 - MCombinator public Apply buttons now route to `mailto:mpowered-directors@umich.edu` until a dedicated MCombinator application URL is confirmed.
 - Do not wire the overall MPowered form back onto MCombinator Apply CTAs.
 
+## July 29 Site-Wide Launch Polish
+
+- All 13 public routes were audited at desktop and mobile widths. They return HTTP 200, keep one `h1` and a `main` landmark, load without broken images, and have no desktop overflow.
+- Program, partner, team, and director images now have intrinsic dimensions to prevent layout shift. Shared header and active-section behavior now uses IntersectionObserver instead of a raw scroll listener.
+- Homepage section navigation, mobile menu focus and Escape behavior, and pathfinder click/arrow-key controls were browser-tested.
+- Every page now has Open Graph title/description/type and Twitter summary metadata. Canonical URLs and an absolute social image remain blocked on confirmation of the official production domain.
+- Shared CSS and JavaScript use `v=20260729-launch` cache-busting. Preserve that or increment it when launch assets change.
+- Remaining external launch inputs: official domain, newsletter subscribe URL, dedicated MCombinator application form, permission/local asset for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
+
+## July 28 MPowered Build on the Get Involved Branch
+
+- MPowered Build now lives on `cursor/get-involved-hub-cc77` at and after `a2b491c`. Preserve this branch's Get Involved, performance, team, and application-link work.
+- Added Program 08 at `programs/mpowered-build.html`, with page-scoped `mpowered-build.css`, an eighth homepage tile, an AI-builder pathfinder route, and site-wide footer links.
+- The page now moves through What, Why, How, Who, and the flagship event. Weekly demos, the semester team, and Build Michigan read as one connected path. The evidence section intentionally keeps only Pearson (84% used generative AI for school) and Lumina Foundation-Gallup (57% use AI in coursework at least weekly); no Codex adoption percentage is claimed.
+- The approved horizontal Build logo is `assets/programs/mpowered-build-logo.svg`: no separate cube/icon, a maize Michigan block M, navy `Powered`, and maize `Build`. The Build page and homepage program tile use this scalable asset. Masson's image is a full 4:5 portrait.
+- MPowered Build is a new flagship program and uses the same full-width featured homepage tile treatment as MCombinator.
+- The first polish pass removes the lead/event section seam and tightens the logo panel, dividers, and responsive spacing. Five alternate logo directions remain review-only until Masson chooses one.
+- Still unconfirmed: Build Michigan date, venue, registration route, partners, and prize package.
+
 
 # MPowered Michigan Site Handoff
 

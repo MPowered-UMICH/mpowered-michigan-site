@@ -7,20 +7,20 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
   executives: [
-    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
-    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imagePosition: "46% 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
-    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
-    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
-    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
-    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imagePosition: "center 24%", bio: "" },
-    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296", bio: "" },
+    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imageWidth: 1000, imageHeight: 1226, imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
+    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imageWidth: 1000, imageHeight: 1000, imagePosition: "46% 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
+    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", imageWidth: 768, imageHeight: 1024, linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
+    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imageWidth: 560, imageHeight: 560, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
+    { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imageWidth: 500, imageHeight: 500, imagePosition: "center 24%", bio: "" },
+    { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imageWidth: 400, imageHeight: 400, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296", bio: "" },
   ],
   directors: [
-    { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
-    { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
-    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a", bio: "" },
-    { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
-    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350", bio: "" },
+    { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imageWidth: 682, imageHeight: 1024, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
+    { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imageWidth: 715, imageHeight: 1024, imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
+    { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a", bio: "" },
+    { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imageWidth: 933, imageHeight: 1400, imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
+    { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350", bio: "" },
   ],
 };
 
@@ -80,7 +80,7 @@ function renderTeam() {
     const members = getTeamGroupMembers(group.dataset.teamGroup);
     group.innerHTML = members.map((member, index) => {
       const portrait = member.image
-        ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
+        ? `<div class="person-portrait"><img class="person-photo-portrait" src="${member.image}" alt="${member.name}" width="${member.imageWidth}" height="${member.imageHeight}" decoding="async" style="--portrait-position: ${member.imagePosition || "center top"}; --portrait-scale: ${member.imageScale || "1"}" /></div>`
         : `<div class="person-marker" aria-hidden="true"><span>${String(index + 1).padStart(2, "0")}</span></div>`;
       return `<article class="person-card reveal">${portrait}<div class="person-card-body"><div class="person-card-copy"><h3>${member.name}</h3><p>${member.title}</p></div>${personMeta(member)}</div></article>`;
     }).join("");
@@ -97,7 +97,7 @@ function renderProgramDirectors() {
     if (!member) return;
 
     const portrait = member.image
-      ? `<div class="program-director-portrait"><img src="${assetPath(member.image)}" alt="${member.name}" style="--portrait-position: ${member.imagePosition || "center top"}" /></div>`
+      ? `<div class="program-director-portrait"><img src="${assetPath(member.image)}" alt="${member.name}" width="${member.imageWidth}" height="${member.imageHeight}" loading="lazy" decoding="async" style="--portrait-position: ${member.imagePosition || "center top"}" /></div>`
       : "";
     const linkedin = member.linkedin
       ? `<a class="person-link" href="${member.linkedin}" target="_blank" rel="noreferrer">LinkedIn<span class="visually-hidden"> (opens in new tab)</span></a>`
@@ -194,6 +194,18 @@ const PATHFINDER = [
     secondaryHref: "https://forms.gle/p5iEdFiHLDt48kzQ7",
     secondaryCta: "Apply to MPowered",
     secondaryExternal: true,
+  },
+  {
+    id: "ai-builder",
+    choice: "I want to build with AI",
+    theme: "prototype",
+    code: "MPowered Build",
+    label: "Recommended route",
+    title: "MPowered Build",
+    body: "Weekly live demos, a semester team project, and Build Michigan turn AI curiosity into practical building experience.",
+    fit: "Best if you want to understand AI by using it to solve real problems and ship working ideas.",
+    href: "./programs/mpowered-build.html",
+    cta: "Explore MPowered Build",
   },
   {
     id: "pitch",
@@ -499,10 +511,6 @@ if (loader) {
   runHeroEntrance();
 }
 
-function setHeaderState() {
-  header?.classList.toggle("is-raised", window.scrollY > 10);
-}
-
 function getNavFocusables() {
   if (!navToggle || !nav) return [];
   return [navToggle, ...nav.querySelectorAll("a, button")].filter(
@@ -580,34 +588,62 @@ const navSections = navLinks
   })
   .filter(Boolean);
 
-function setActiveNav() {
-  if (!navSections.length) return;
-  const offset = (header?.offsetHeight || 72) + 24;
-  const position = window.scrollY + offset;
-
+function markActiveNav(link = null) {
   navLinks.forEach((link) => link.classList.remove("is-active"));
-
-  const aboutSection = document.getElementById("about");
-  if (aboutSection && position < aboutSection.offsetTop - 48) {
-    return;
-  }
-
-  let current = null;
-  navSections.forEach((entry) => {
-    if (entry.section.offsetTop <= position) current = entry;
-  });
-
-  if (current && !current.link.hasAttribute("aria-current")) {
-    current.link.classList.add("is-active");
-  }
+  if (link && !link.hasAttribute("aria-current")) link.classList.add("is-active");
 }
 
-window.addEventListener("scroll", () => {
-  setHeaderState();
-  setActiveNav();
-}, { passive: true });
-setHeaderState();
-setActiveNav();
+if ("IntersectionObserver" in window) {
+  const headerSentinel = document.createElement("span");
+  headerSentinel.setAttribute("aria-hidden", "true");
+  Object.assign(headerSentinel.style, {
+    position: "absolute",
+    inset: "10px auto auto 0",
+    width: "1px",
+    height: "1px",
+    pointerEvents: "none",
+  });
+  document.body.prepend(headerSentinel);
+
+  const headerObserver = new IntersectionObserver(([entry]) => {
+    header?.classList.toggle("is-raised", !entry.isIntersecting);
+  });
+  headerObserver.observe(headerSentinel);
+
+  if (navSections.length) {
+    const activeOffset = (header?.offsetHeight || 72) + 24;
+    const activeNavObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const current = navSections.find(({ marker }) => marker === entry.target);
+          markActiveNav(current?.link);
+        });
+      },
+      {
+        rootMargin: `-${activeOffset}px 0px -70% 0px`,
+        threshold: 0,
+      },
+    );
+    navSections.forEach((entry) => {
+      const marker = document.createElement("span");
+      marker.setAttribute("aria-hidden", "true");
+      Object.assign(marker.style, {
+        position: "absolute",
+        inset: "0 auto auto 0",
+        width: "1px",
+        height: "1px",
+        pointerEvents: "none",
+      });
+      if (window.getComputedStyle(entry.section).position === "static") {
+        entry.section.style.position = "relative";
+      }
+      entry.section.prepend(marker);
+      entry.marker = marker;
+      activeNavObserver.observe(marker);
+    });
+  }
+}
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(

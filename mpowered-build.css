@@ -1,0 +1,778 @@
+/* MPowered Build
+   A focused What / Why / How / Who / Event page flow. */
+
+.mpowered-build-page {
+  background: #001d38;
+}
+
+.mpowered-build-page .section-pad {
+  padding: clamp(72px, 8vw, 112px) 0;
+}
+
+.build-hero,
+.build-evidence,
+.build-path,
+.build-lead-section,
+.build-michigan {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.build-hero {
+  min-height: calc(100svh - var(--header-height));
+  padding: calc(var(--header-height) + clamp(36px, 5vw, 66px)) 0 clamp(58px, 7vw, 92px);
+  color: var(--blue);
+  background: var(--maize);
+}
+
+.build-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(380px, 0.92fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: clamp(28px, 4vw, 52px) clamp(48px, 8vw, 108px);
+  align-items: center;
+}
+
+.build-back-link {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--blue);
+}
+
+.build-hero-copy h1 {
+  max-width: 8.6ch;
+  margin: 0 0 24px;
+  color: var(--blue);
+  font-size: clamp(64px, 7.8vw, 112px);
+  line-height: 0.88;
+  letter-spacing: -0.072em;
+}
+
+.build-hero-lede {
+  max-width: 44ch;
+  margin: 0;
+  color: rgba(0, 39, 76, 0.8);
+  font-size: clamp(18px, 1.9vw, 24px);
+  font-weight: 700;
+  line-height: 1.46;
+  letter-spacing: -0.02em;
+}
+
+.build-hero-copy .hero-actions {
+  margin-top: 30px;
+}
+
+.build-hero-copy .button.primary {
+  color: #fff;
+  background: var(--blue);
+}
+
+.build-hero-copy .button.primary:hover,
+.build-hero-copy .button.primary:focus-visible {
+  color: var(--blue);
+  background: #fff;
+}
+
+.build-hero-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: clamp(34px, 5vw, 54px) 0 0;
+  border-top: 3px solid var(--blue);
+  border-bottom: 1px solid rgba(0, 39, 76, 0.28);
+}
+
+.build-hero-facts > div {
+  padding: 17px 14px 16px 0;
+}
+
+.build-hero-facts > div + div {
+  padding-left: 18px;
+  border-left: 1px solid rgba(0, 39, 76, 0.22);
+}
+
+.build-hero-facts dt {
+  color: var(--blue);
+  font-size: clamp(22px, 2.2vw, 31px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.build-hero-facts dd {
+  margin: 7px 0 0;
+  color: rgba(0, 39, 76, 0.62);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.build-hero-media {
+  display: grid;
+  min-height: 250px;
+  margin: 0;
+  padding: clamp(28px, 4vw, 48px);
+  place-items: center;
+  background: #fff;
+  border: 2px solid var(--blue);
+  box-shadow: 14px 14px 0 rgba(0, 39, 76, 0.16);
+}
+
+.build-hero-media img,
+.build-michigan-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.build-section-intro {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) minmax(280px, 0.72fr);
+  gap: 18px clamp(48px, 9vw, 124px);
+  align-items: end;
+}
+
+.build-section-intro .eyebrow {
+  grid-column: 1 / -1;
+  color: var(--maize);
+}
+
+.build-section-intro h2 {
+  max-width: 15ch;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(48px, 6.5vw, 88px);
+  line-height: 0.94;
+  letter-spacing: -0.064em;
+}
+
+.build-section-intro > p:last-child {
+  max-width: 46ch;
+  margin: 0 0 6px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: clamp(17px, 1.8vw, 22px);
+  font-weight: 700;
+  line-height: 1.52;
+  letter-spacing: -0.02em;
+}
+
+.build-evidence {
+  color: #fff;
+  background: #00274c;
+}
+
+.build-evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: clamp(54px, 7vw, 84px);
+  border-top: 3px solid var(--maize);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-evidence-grid article {
+  display: flex;
+  min-height: 265px;
+  padding: clamp(28px, 4vw, 42px) clamp(28px, 4vw, 46px) 30px 0;
+  flex-direction: column;
+}
+
+.build-evidence-grid article + article {
+  padding-left: clamp(28px, 4vw, 46px);
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-evidence-grid strong {
+  color: var(--maize);
+  font-size: clamp(58px, 7vw, 90px);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.065em;
+}
+
+.build-evidence-grid p {
+  max-width: 38ch;
+  margin: 24px 0 20px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.build-evidence-grid a {
+  max-width: 44ch;
+  margin-top: auto;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 203, 5, 0.5);
+  text-underline-offset: 4px;
+}
+
+.build-evidence-grid a:hover,
+.build-evidence-grid a:focus-visible {
+  color: #fff;
+  text-decoration-color: var(--maize);
+}
+
+.build-evidence-grid a:focus-visible {
+  outline: 2px solid var(--maize);
+  outline-offset: 5px;
+}
+
+.build-path {
+  color: var(--blue);
+  background: #fffef8;
+}
+
+.build-section-intro-light .eyebrow,
+.build-section-intro-light h2 {
+  color: var(--blue);
+}
+
+.build-section-intro-light > p:last-child {
+  color: var(--muted);
+}
+
+.build-path-list {
+  margin: clamp(54px, 7vw, 84px) 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 3px solid var(--blue);
+}
+
+.build-path-list li {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 64px);
+  padding: clamp(32px, 4vw, 48px) 0;
+  border-bottom: 1px solid rgba(0, 39, 76, 0.22);
+  align-items: start;
+}
+
+.build-path-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.build-path-number {
+  color: rgba(0, 39, 76, 0.42);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.build-path-list li > div {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.55fr) minmax(250px, 1fr) minmax(220px, 0.78fr);
+  gap: clamp(24px, 4vw, 58px);
+  align-items: start;
+}
+
+.build-path-kicker {
+  margin: 4px 0 0;
+  color: rgba(0, 39, 76, 0.58);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.55;
+  text-transform: uppercase;
+}
+
+.build-path-list h3 {
+  max-width: 14ch;
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(30px, 3.7vw, 50px);
+  line-height: 0.98;
+  letter-spacing: -0.052em;
+}
+
+.build-path-list li > div > p:last-child {
+  max-width: 42ch;
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.build-lead-section {
+  position: relative;
+  z-index: 1;
+  color: var(--blue);
+  background: var(--maize);
+  box-shadow: inset 0 -2px 0 var(--maize);
+}
+
+.build-lead-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(48px, 9vw, 132px);
+  align-items: center;
+}
+
+.build-lead-portrait {
+  width: min(100%, 430px);
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: rgba(0, 39, 76, 0.12);
+  border: 2px solid var(--blue);
+  box-shadow: 14px 14px 0 rgba(0, 39, 76, 0.16);
+}
+
+.build-lead-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.build-lead-copy .eyebrow {
+  color: var(--blue);
+}
+
+.build-lead-copy h2 {
+  max-width: 11ch;
+  margin: 0 0 26px;
+  color: var(--blue);
+  font-size: clamp(50px, 6.8vw, 88px);
+  line-height: 0.92;
+  letter-spacing: -0.064em;
+}
+
+.build-lead-copy > p:not(.eyebrow) {
+  max-width: 50ch;
+  margin: 0;
+  color: rgba(0, 39, 76, 0.78);
+  font-size: clamp(18px, 2vw, 23px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.build-lead-identity {
+  display: flex;
+  max-width: 50rem;
+  margin-top: 36px;
+  padding-top: 18px;
+  justify-content: space-between;
+  gap: 24px;
+  border-top: 1px solid rgba(0, 39, 76, 0.48);
+}
+
+.build-lead-identity strong {
+  font-size: 18px;
+}
+
+.build-lead-identity span {
+  color: rgba(0, 39, 76, 0.64);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.build-michigan {
+  position: relative;
+  overflow: hidden;
+  margin-top: -2px;
+  color: #fff;
+  background: #001d38;
+  border-top: 14px solid var(--maize);
+}
+
+.build-michigan-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(330px, 0.72fr);
+  gap: clamp(50px, 9vw, 128px);
+  align-items: end;
+}
+
+.build-michigan-copy .eyebrow {
+  color: var(--maize);
+}
+
+.build-michigan-copy h2 {
+  max-width: 9ch;
+  margin: 0 0 24px;
+  color: #fff;
+  font-size: clamp(66px, 8.6vw, 124px);
+  line-height: 0.83;
+  letter-spacing: -0.074em;
+}
+
+.build-michigan-copy > p:last-child {
+  max-width: 54ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.build-michigan-mark {
+  padding: clamp(24px, 3vw, 34px);
+  background: #fff;
+  border: 2px solid var(--maize);
+}
+
+.build-michigan-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: clamp(54px, 7vw, 84px) 0 0;
+  border-top: 3px solid var(--maize);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-michigan-facts > div {
+  padding: 21px 18px 20px 0;
+}
+
+.build-michigan-facts > div + div {
+  padding-left: 18px;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.build-michigan-facts dt {
+  color: #fff;
+  font-size: clamp(22px, 2.4vw, 33px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.build-michigan-facts dd {
+  margin: 7px 0 0;
+  color: rgba(255, 255, 255, 0.56);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.build-event-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.82fr) minmax(360px, 1.18fr);
+  gap: clamp(48px, 8vw, 112px);
+  margin-top: clamp(54px, 7vw, 84px);
+}
+
+.build-event-label {
+  margin: 0 0 28px;
+  color: var(--maize);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.build-event-tracks ol,
+.build-event-judging ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.build-event-tracks li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 16px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  align-items: center;
+}
+
+.build-event-tracks li:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-event-tracks li span {
+  color: var(--maize);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.build-event-tracks li strong {
+  color: #fff;
+  font-size: clamp(22px, 2.4vw, 32px);
+  letter-spacing: -0.035em;
+}
+
+.build-event-judging {
+  padding: clamp(28px, 4vw, 44px);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-event-judging h3 {
+  max-width: 12ch;
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(36px, 4.6vw, 60px);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+
+.build-event-judging > p:not(.build-event-label) {
+  max-width: 42ch;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.66);
+  line-height: 1.6;
+}
+
+.build-event-judging ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 32px;
+  border-top: 1px solid rgba(255, 203, 5, 0.58);
+}
+
+.build-event-judging li {
+  padding: 16px 10px 0 0;
+}
+
+.build-event-judging li + li {
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.build-event-judging li strong,
+.build-event-judging li span {
+  display: block;
+}
+
+.build-event-judging li strong {
+  color: var(--maize);
+  font-size: 22px;
+}
+
+.build-event-judging li span {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.build-event-cta {
+  display: flex;
+  margin-top: clamp(52px, 7vw, 78px);
+  padding-top: 28px;
+  justify-content: space-between;
+  gap: 28px;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.build-event-cta p {
+  max-width: 42ch;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(20px, 2.4vw, 29px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.build-evidence,
+.build-path,
+.build-lead-section,
+.build-michigan {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 850px;
+}
+
+@media (max-width: 960px) {
+  .build-hero-grid,
+  .build-section-intro,
+  .build-lead-layout,
+  .build-michigan-header,
+  .build-event-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .build-hero-grid {
+    grid-template-rows: auto auto auto;
+  }
+
+  .build-back-link,
+  .build-section-intro .eyebrow {
+    grid-column: auto;
+  }
+
+  .build-hero-copy h1 {
+    max-width: 10ch;
+  }
+
+  .build-hero-media {
+    min-height: 0;
+  }
+
+  .build-section-intro > p:last-child {
+    margin-top: 10px;
+  }
+
+  .build-path-list li > div {
+    grid-template-columns: minmax(170px, 0.52fr) minmax(240px, 1fr);
+  }
+
+  .build-path-list li > div > p:last-child {
+    grid-column: 2;
+  }
+
+  .build-lead-portrait {
+    width: min(70vw, 430px);
+  }
+
+  .build-michigan-copy h2 {
+    max-width: 12ch;
+  }
+
+  .build-michigan-mark {
+    max-width: 620px;
+  }
+}
+
+@media (max-width: 680px) {
+  .mpowered-build-page .section-pad {
+    padding: 64px 0;
+  }
+
+  .build-hero {
+    min-height: auto;
+    padding-top: calc(var(--header-height) + 32px);
+  }
+
+  .build-hero-grid {
+    gap: 28px;
+  }
+
+  .build-hero-copy h1 {
+    max-width: 8ch;
+    font-size: clamp(56px, 17vw, 82px);
+  }
+
+  .build-hero-lede,
+  .build-michigan-copy > p:last-child {
+    font-size: 17px;
+  }
+
+  .build-hero-copy .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .build-hero-copy .button {
+    width: 100%;
+    padding-right: 10px;
+    padding-left: 10px;
+    justify-content: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .build-hero-facts,
+  .build-evidence-grid,
+  .build-michigan-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .build-hero-facts > div,
+  .build-hero-facts > div + div {
+    display: flex;
+    padding: 13px 0;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: baseline;
+    border-left: 0;
+    border-bottom: 1px solid rgba(0, 39, 76, 0.16);
+  }
+
+  .build-hero-facts > div:last-child {
+    border-bottom: 0;
+  }
+
+  .build-hero-media {
+    min-height: 170px;
+    padding: 20px 16px;
+    box-shadow: 8px 8px 0 rgba(0, 39, 76, 0.16);
+  }
+
+  .build-section-intro h2 {
+    font-size: clamp(44px, 13.5vw, 66px);
+  }
+
+  .build-evidence-grid article,
+  .build-evidence-grid article + article {
+    min-height: 0;
+    padding: 28px 0;
+    border-left: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .build-evidence-grid article:last-child {
+    border-bottom: 0;
+  }
+
+  .build-path-list li {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .build-path-list li > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .build-path-list li > div > p:last-child {
+    grid-column: auto;
+  }
+
+  .build-path-list h3 {
+    max-width: none;
+  }
+
+  .build-lead-portrait {
+    width: calc(100% - 14px);
+    box-shadow: 10px 10px 0 rgba(0, 39, 76, 0.16);
+  }
+
+  .build-lead-identity,
+  .build-event-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .build-lead-identity {
+    gap: 6px;
+  }
+
+  .build-michigan-facts {
+    border-bottom: 0;
+  }
+
+  .build-michigan-facts > div,
+  .build-michigan-facts > div + div {
+    padding: 17px 0;
+    border-left: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .build-event-judging ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 0;
+  }
+
+  .build-event-judging li:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mpowered-build-page .reveal,
+  .mpowered-build-page .button {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 160">
+  <title>MPowered Build</title>
+  <desc>A maize Michigan block M followed by Powered in navy and Build in maize.</desc>
+  <path
+    fill="#ffcb05"
+    d="M0 20h52l28 46 28-46h52v20h-16v80h16v20h-60v-20h16V63l-36 52-36-52v57h16v20H0v-20h16V40H0z"
+  />
+  <text
+    x="174"
+    y="140"
+    fill="#00274c"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="150"
+    font-weight="700"
+    letter-spacing="-7"
+  >Powered</text>
+  <text
+    x="827"
+    y="140"
+    fill="#ffcb05"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="150"
+    font-weight="700"
+    letter-spacing="-7"
+  >Build</text>
+</svg>

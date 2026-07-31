@@ -20,12 +20,33 @@ Skill pack included:
 
 ## Current State
 
+### July 29 site-wide launch polish
+
+- Audited all 13 public routes at desktop and mobile widths. Every route returns HTTP 200, has one `h1`, a `main` landmark, a stable 64px header, complete Open Graph/Twitter summary metadata, no broken images, and no desktop overflow.
+- Added intrinsic dimensions and asynchronous decoding to program, partner, team, and director imagery so the page reserves media space before files load.
+- Replaced the shared raw scroll listener with IntersectionObserver-driven header elevation, active homepage navigation, and section markers. Homepage About / Your path / Programs navigation, the mobile menu focus flow and Escape close behavior, and pathfinder click/arrow-key controls were browser-tested.
+- Added tactile pressed states, shortened the returning-visitor hero entrance, fixed the homepage About grid's narrow-screen min-content overflow, and standardized CSS/JS cache-busting on `v=20260729-launch`.
+- Added per-page `og:title`, `og:description`, `og:type`, and `twitter:card` metadata without inventing a canonical host. Add canonical URLs and an absolute social preview image only after the official production domain is confirmed.
+- Launch content dependencies remain external: official domain, newsletter subscribe URL, dedicated MCombinator application form, approved local replacement for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
+
 ### July 28 application form correction
 
 - Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.
 - Get Involved / Apply to the team CTAs use that overall form.
 - MCombinator public Apply buttons now route to `mailto:mpowered-directors@umich.edu` until a dedicated MCombinator application URL is confirmed.
 - Do not wire the overall MPowered form back onto MCombinator Apply CTAs.
+
+### July 28 MPowered Build on the Get Involved branch
+
+- MPowered Build was ported onto `cursor/get-involved-hub-cc77` at and after `a2b491c`; do not restore the earlier Build patch over this branch's Get Involved, performance, team, or application-link work.
+- Added `programs/mpowered-build.html` as Program 08 with a dedicated `mpowered-build.css`, a homepage program tile, a new AI-builder pathfinder route, and footer links across every root and program page.
+- The page now follows a focused What / Why / How / Who / Event sequence. Weekly demos, the semester team project, and Build Michigan are presented as one connected path instead of separate information-heavy blocks.
+- The evidence section intentionally keeps only two broad U.S. college figures: Pearson spring 2025 (84% of surveyed students had used generative AI for school) and Lumina Foundation-Gallup 2026 (57% use AI in coursework at least weekly). No Codex adoption percentage is claimed because no credible college-student figure was found.
+- Build Michigan uses only confirmed pitch facts: one Saturday from 9 AM to 9 PM, teams of 2 to 4, three tracks, pre-event materials, no prior AI experience, CFE network and local founder judges, and the 40/25/20/15 viability rubric.
+- `assets/programs/mpowered-build-logo.svg` is the approved horizontal Build wordmark: no separate cube/icon, a maize Michigan block M, navy `Powered`, and maize `Build`. The Build page and homepage program tile use this scalable asset. Masson's program-lead photo uses a full 4:5 portrait treatment.
+- MPowered Build is a new flagship program and uses the same full-width featured homepage tile treatment as MCombinator.
+- The first polish pass removes the composited seam between Masson's maize lead section and the Build Michigan section, tightens the oversized logo panel, and normalizes section rhythm and mobile spacing. Five alternate logo directions are being reviewed separately and are not yet wired into the public page.
+- Still unconfirmed: Build Michigan date, venue, registration route, partners, and prize package. Keep those gaps private until confirmed.
 
 ### July 28 performance polish
 
