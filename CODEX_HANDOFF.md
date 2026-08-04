@@ -28,7 +28,15 @@ Skill pack included:
 - Added tactile pressed states, shortened the returning-visitor hero entrance, fixed the homepage About grid's narrow-screen min-content overflow, and standardized CSS/JS cache-busting on `v=20260729-launch`.
 - Added per-page `og:title`, `og:description`, `og:type`, and `twitter:card` metadata without inventing a canonical host. Add canonical URLs and an absolute social preview image only after the official production domain is confirmed.
 - Simplified the tablet/mobile footer into a balanced two-column grid of six primary destinations. Detailed program links remain above 980px; narrower screens use one `Explore programs` route plus Team, Alumni, Partners, Get involved, and Instagram. Shared CSS now uses `v=20260730-footer` cache-busting.
-- Launch content dependencies remain external: official domain, newsletter subscribe URL, dedicated MCombinator application form, approved local replacement for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
+- Launch content dependencies remain external: official domain, newsletter subscribe URL, approved local replacement for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
+
+### August 4 confirmed MCombinator application
+
+- Official application: `https://docs.google.com/forms/d/e/1FAIpQLSdDZy6ubcyYdnNurmgMt1seVYjMhRkXUHBskXfxndLPJaiwpA/viewform`.
+- The MCombinator page's hero and application-panel CTAs open this form in a new tab.
+- The homepage founder pathfinder uses this program-specific form and labels the action `Apply to MCombinator`.
+- This supersedes the earlier email-inquiry fallback. Do not replace the overall MPowered team application with this program-specific form.
+- Shared JavaScript cache key: `20260804-mcombinator-application`.
 
 ### July 28 application form correction
 
@@ -538,6 +546,13 @@ rg -n "TODO|placeholder|demo|lorem|fake|sample" .
 - Checked every page at 390x844 phone and 834x1112 tablet viewports. No page produced document-level horizontal overflow, and the responsive navigation fits within the phone viewport with seven complete routes.
 - Visually reviewed the homepage, Team, and 10,000 Pitches pages at both breakpoints; browser console checks returned no errors.
 - Corrected the MCombinator leadership labels so Sophia Figueroa remains Co-Director of MCombinator and Ivana Vera Sanchez is identified as MPowered Co-President.
+
+## August 4 Official LinkedIn
+
+- The official MPowered organization page is `https://www.linkedin.com/company/official-umich-mpowered-organization/`.
+- Use the clean company URL without LinkedIn tracking parameters.
+- The organization LinkedIn is linked from every page footer and appears as a primary social path on the homepage and Get Involved page.
+- Shared stylesheet cache key: `20260804-linkedin`.
 
 ---
 

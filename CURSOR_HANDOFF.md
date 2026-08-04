@@ -1,3 +1,10 @@
+### August 4 confirmed MCombinator application
+
+- Official application: `https://docs.google.com/forms/d/e/1FAIpQLSdDZy6ubcyYdnNurmgMt1seVYjMhRkXUHBskXfxndLPJaiwpA/viewform`.
+- MCombinator page CTAs and the homepage founder pathfinder now use this dedicated form.
+- This supersedes the prior email-inquiry fallback while preserving `https://forms.gle/p5iEdFiHLDt48kzQ7` as the overall MPowered team application.
+- Shared JavaScript cache key: `20260804-mcombinator-application`.
+
 ### July 28 application form correction
 
 - Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.
@@ -13,7 +20,7 @@
 - Every page now has Open Graph title/description/type and Twitter summary metadata. Canonical URLs and an absolute social image remain blocked on confirmation of the official production domain.
 - The tablet/mobile footer is a balanced two-column grid of six primary destinations. Detailed program links remain above 980px; narrower screens use one `Explore programs` route plus Team, Alumni, Partners, Get involved, and Instagram.
 - Shared JavaScript uses `v=20260729-launch`; shared CSS uses `v=20260730-footer`. Preserve or increment those keys when their launch assets change.
-- Remaining external launch inputs: official domain, newsletter subscribe URL, dedicated MCombinator application form, permission/local asset for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
+- Remaining external launch inputs: official domain, newsletter subscribe URL, permission/local asset for the remote 10,000 Pitches image, final Build Michigan date/venue/registration/partners/prize, and final roster/name/content approvals.
 
 ## July 28 MPowered Build on the Get Involved Branch
 
@@ -368,6 +375,8 @@ August 3 roster correction supersedes earlier leadership notes: Masson Sam and I
 Team portrait rows are now deliberately centered: officer and program-director groups use four centered desktop columns, while phone layouts remain two columns. Advisor portraits use centered horizontal crops. Shared CSS and JavaScript cache key: `20260803-team-centering`.
 
 August 4 pre-publish QA passed all 13 pages for internal links, anchors, local assets, duplicate IDs, phone layout at 390x844, and tablet layout at 834x1112. No document-level overflow or browser console errors were found. The application Google Form is the intended destination but requires authentication. MCombinator correctly labels Sophia Figueroa as Co-Director and Ivana Vera Sanchez as MPowered Co-President.
+
+The official MPowered organization LinkedIn is `https://www.linkedin.com/company/official-umich-mpowered-organization/`. Use the clean company URL without tracking parameters. It is linked from every footer and from the homepage and Get Involved social actions. Shared stylesheet cache key: `20260804-linkedin`.
 
 1. Audit the existing pages in browser at `http://127.0.0.1:5182/`, `/team.html`, and `/contact.html`.
 2. Rebuild `team.html` around the confirmed roster above; implement Ivana immediately once her image exists locally, and mark missing bios/headshots/LinkedIn as content gaps instead of inventing details.

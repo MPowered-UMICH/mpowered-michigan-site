@@ -180,7 +180,7 @@ function initMcoPhaseSpy() {
 
 initMcoPhaseSpy();
 
-// Visitor-controlled routes only. Swap mailto join href when a public form URL is confirmed.
+// Visitor-controlled routes only. Program-specific forms are used only when confirmed by MPowered.
 const PATHFINDER = [
   {
     id: "founder",
@@ -193,8 +193,8 @@ const PATHFINDER = [
     fit: "Best if you have a team ready to validate, build, and pitch through a structured semester.",
     href: "./programs/mcombinator.html",
     cta: "Explore MCombinator",
-    secondaryHref: "https://forms.gle/p5iEdFiHLDt48kzQ7",
-    secondaryCta: "Apply to MPowered",
+    secondaryHref: "https://docs.google.com/forms/d/e/1FAIpQLSdDZy6ubcyYdnNurmgMt1seVYjMhRkXUHBskXfxndLPJaiwpA/viewform",
+    secondaryCta: "Apply to MCombinator",
     secondaryExternal: true,
   },
   {
