@@ -7,20 +7,22 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
   executives: [
-    { name: "Karen Vera Sanchez", title: "Co-President", image: "./assets/karen-vera-sanchez.jpg", imageWidth: 1000, imageHeight: 1226, imagePosition: "34% 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
-    { name: "Elliott Hayes", title: "Co-President", image: "./assets/elliott-hayes.jpg", imageWidth: 1000, imageHeight: 1000, imagePosition: "46% 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
-    { name: "Masson Sam", title: "Chief Technology Officer", image: "./assets/masson-sam.jpg", imageWidth: 768, imageHeight: 1024, linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Masson Sam", title: "Co-President", image: "./assets/masson-sam.jpg", imageWidth: 768, imageHeight: 1024, linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Ivana Vera Sanchez", title: "Co-President", image: "./assets/ivana-vera-sanchez.jpg", imageWidth: 682, imageHeight: 1024, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
-    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imageWidth: 560, imageHeight: 560, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "" },
+    { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imageWidth: 560, imageHeight: 560, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "Halley is the Chief Outreach Officer at MPowered Entrepreneurship. She is from Pewaukee, WI, and is studying Business with a minor in entrepreneurship. In her free time, she enjoys playing tennis and competing in pageants. Halley is excited to bring new people, ideas, and connections to MPowered to ensure our campus offers the opportunity of entrepreneurial innovation to everyone." },
     { name: "Lauren Smith", title: "Chief Operating Officer", image: "./assets/lauren-smith.jpg", imageWidth: 500, imageHeight: 500, imagePosition: "center 24%", bio: "" },
     { name: "Srinitya Pamulapati", title: "Chief Financial Officer", image: "./assets/srinitya-pamulapati.jpg", imageWidth: 400, imageHeight: 400, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/srinitya-pamulapati-6968a4296", bio: "" },
   ],
   directors: [
-    { name: "Ivana Vera Sanchez", title: "Co-Director of MCombinator", image: "./assets/ivana-vera-sanchez.jpg", imageWidth: 682, imageHeight: 1024, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Sophia Figueroa", title: "Co-Director of MCombinator", image: "./assets/sophia-figueroa.jpg", imageWidth: 715, imageHeight: 1024, imagePosition: "center 16%", linkedin: "https://www.linkedin.com/in/figueroa-sophia", bio: "Sophia is a Sophomore from Grand Rapids, Michigan. She is studying computer science with interests in a business or entrepreneurship minor. Her career aspirations involve software engineering, AI, and cybersecurity." },
     { name: "Devyn Sivin", title: "Director of TrailBlaze", image: "./assets/devyn-sivin.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/devyn-sivin-221b4b38a", bio: "" },
     { name: "Fiona Jobson", title: "Director of MTank", image: "./assets/fiona-jobson.jpeg", imageWidth: 933, imageHeight: 1400, imagePosition: "center 24%", linkedin: "https://www.linkedin.com/in/fiona-j-", bio: "Fiona Jobson is a student at the University of Michigan in the College of LSA interested in the intersection between sustainability, creative technology, and business. She is the Director of MTank and is excited to help the event grow and offer new pathways." },
     { name: "Grant Richmond", title: "Director of Startup Career Fair", image: "./assets/grant-richmond.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/grant-richmond-b8a093350", bio: "" },
+  ],
+  advisors: [
+    { name: "Elliott Hayes", title: "Advisor", image: "./assets/elliott-hayes.jpg", imageWidth: 1000, imageHeight: 1000, imagePosition: "center 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
+    { name: "Karen Vera Sanchez", title: "Advisor", image: "./assets/karen-vera-sanchez.jpg", imageWidth: 1000, imageHeight: 1226, imagePosition: "center 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
   ],
 };
 
@@ -29,12 +31,12 @@ const PROGRAM_DIRECTOR_MAP = {
   mtank: "Fiona Jobson",
   trailblaze: "Devyn Sivin",
   marketing: "Aleena Malik",
-  // No current IC director confirmed; Karen led IC 2024 and is Co-President.
+  // No current IC director confirmed; Karen led IC 2024 and now serves as an advisor.
   "innovation-challenge": "Karen Vera Sanchez",
 };
 
 function findTeamMember(name) {
-  return [...TEAM_ROSTER.executives, ...TEAM_ROSTER.directors].find((member) => member.name === name);
+  return [...TEAM_ROSTER.executives, ...TEAM_ROSTER.directors, ...TEAM_ROSTER.advisors].find((member) => member.name === name);
 }
 
 function sitePrefix() {

@@ -8245,6 +8245,22 @@ body.nav-open {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
+.team-advisors {
+  background: #fffef8;
+  border-top: 1px solid rgba(0, 39, 76, 0.1);
+}
+
+.team-advisors .team-section-heading {
+  text-align: center;
+  justify-items: center;
+}
+
+.team-page .team-grid-advisors {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(880px, 100%);
+  margin-inline: auto;
+}
+
 .team-page .person-card {
   display: flex;
   flex-direction: column;
@@ -8470,7 +8486,8 @@ body.nav-open {
 
   .team-page .team-grid-presidents,
   .team-page .team-grid-officers,
-  .team-page .team-grid-directors {
+  .team-page .team-grid-directors,
+  .team-page .team-grid-advisors {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
   }
@@ -9071,5 +9088,76 @@ body.nav-open {
 @media (max-width: 900px) {
   .hero-media-video {
     /* Prefer poster on smaller devices to cut decode cost */
+  }
+}
+
+/* July 30 mobile launch polish */
+html {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@supports (overflow: clip) {
+  html {
+    overflow-x: clip;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav {
+    max-height: calc(100svh - var(--header-height) - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .nav-primary a,
+  .nav .nav-cta.button {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .program-hero-facts > div {
+    padding-right: 0;
+  }
+
+  .program-steps > li,
+  .program-dates > li {
+    padding-inline: 16px;
+  }
+
+  .home-involve-action {
+    padding: 24px 18px;
+  }
+
+  .footer-links-row a {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 380px) {
+  .team-page .team-grid {
+    column-gap: 12px;
+    row-gap: 30px;
+  }
+
+  .team-page .person-card h3 {
+    font-size: 16px;
+  }
+
+  .team-page .person-card-copy > p,
+  .team-page .person-meta,
+  .team-page .person-linkedin {
+    font-size: 12px;
+  }
+}
+
+/* August 3 team portrait centering */
+@media (min-width: 721px) {
+  .team-page .team-grid-officers,
+  .team-page .team-grid-directors {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(1040px, 100%);
+    margin-inline: auto;
   }
 }

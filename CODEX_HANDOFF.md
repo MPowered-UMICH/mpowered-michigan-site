@@ -503,6 +503,42 @@ rg -n "TODO|placeholder|demo|lorem|fake|sample" .
 - LinkedIn actions use a 16px icon and 14px label for clearer, less awkward visual weight.
 - The shared stylesheet cache key is `20260730-team-actions`.
 
+## July 30 Halley Maglio Bio
+
+- Halley's confirmed public bio is now included in the shared team roster data and appears behind the Bio disclosure on `team.html`.
+- The shared script cache key is `20260730-halley-bio`.
+
+## July 30 Mobile Polish
+
+- The main conversion paths were visually checked at a 390px phone viewport: homepage hero/pathfinder/programs, Team, Partners, Get Involved, MCombinator, and the shared program template.
+- The document root now clips decorative overflow so homepage transforms cannot create a horizontal swipe.
+- The mobile navigation has 48px touch targets plus viewport-safe scrolling for short screens.
+- Shared program facts, steps, dates, homepage involvement cards, footer links, and extra-small team cards received targeted spacing and typography refinements.
+- The shared stylesheet cache key is `20260730-mobile`.
+
+## August 3 Leadership Roster Correction
+
+- Masson Sam and Ivana Vera Sanchez are the current MPowered Co-Presidents.
+- Elliott Hayes and Karen Vera Sanchez now appear in a lower Advisors section on `team.html`, each with the public title `Advisor`.
+- Ivana no longer appears in the team page's Program Directors grid; Sophia Figueroa remains listed as Co-Director of MCombinator.
+- Program-page references now identify Masson as Co-President, Ivana as MPowered Co-President, and Karen as an advisor.
+- This correction supersedes the June 19 roster notes wherever they conflict.
+- Shared CSS and JavaScript cache key: `20260803-leadership`.
+
+## August 3 Team Portrait Centering
+
+- Four-person officer and program-director rows are centered in a four-column grid on desktop and remain two columns on phones.
+- Elliott Hayes and Karen Vera Sanchez now use horizontally centered portrait crops in the Advisors section.
+- Shared CSS and JavaScript cache key: `20260803-team-centering`.
+
+## August 4 Pre-Publish QA
+
+- Audited all 13 HTML pages for internal links, hash targets, local images/assets, CSS URL references, and duplicate IDs; all passed.
+- Verified the main external destinations. The team application Google Form resolves to the intended form and requires authentication; Instagram, Gallup, Pearson, Michigan Daily, Zell Lurie, and the remote 10,000 Pitches image returned successfully.
+- Checked every page at 390x844 phone and 834x1112 tablet viewports. No page produced document-level horizontal overflow, and the responsive navigation fits within the phone viewport with seven complete routes.
+- Visually reviewed the homepage, Team, and 10,000 Pitches pages at both breakpoints; browser console checks returned no errors.
+- Corrected the MCombinator leadership labels so Sophia Figueroa remains Co-Director of MCombinator and Ivana Vera Sanchez is identified as MPowered Co-President.
+
 ---
 
 ## MCombinator Deep Research (Added June 19, 2026)

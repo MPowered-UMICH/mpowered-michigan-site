@@ -359,6 +359,16 @@ The Partners Brand Clout tier uses large-format Red Bull and GitHub marks (112-1
 
 Team LinkedIn actions now explicitly remove inherited inline padding, align the icon with the first word of each name, and use a 16px icon with a 14px label. Preserve this alignment. Shared stylesheet cache key: `20260730-team-actions`.
 
+Halley Maglio's confirmed public bio is now included in the shared team roster data. Preserve the approved wording and the Bio disclosure behavior. Shared script cache key: `20260730-halley-bio`.
+
+The July 30 mobile polish pass covers the homepage, Team, Partners, Get Involved, MCombinator, and shared program pages at a 390px phone viewport. Preserve root overflow clipping, scroll-safe mobile navigation, 48px navigation targets, the two-column team roster at phone widths, and the compact program/footer spacing. Shared stylesheet cache key: `20260730-mobile`.
+
+August 3 roster correction supersedes earlier leadership notes: Masson Sam and Ivana Vera Sanchez are Co-Presidents. Elliott Hayes and Karen Vera Sanchez are Advisors and belong in the lower Advisors section on `team.html`. Sophia Figueroa remains Co-Director of MCombinator. Shared CSS and JavaScript cache key: `20260803-leadership`.
+
+Team portrait rows are now deliberately centered: officer and program-director groups use four centered desktop columns, while phone layouts remain two columns. Advisor portraits use centered horizontal crops. Shared CSS and JavaScript cache key: `20260803-team-centering`.
+
+August 4 pre-publish QA passed all 13 pages for internal links, anchors, local assets, duplicate IDs, phone layout at 390x844, and tablet layout at 834x1112. No document-level overflow or browser console errors were found. The application Google Form is the intended destination but requires authentication. MCombinator correctly labels Sophia Figueroa as Co-Director and Ivana Vera Sanchez as MPowered Co-President.
+
 1. Audit the existing pages in browser at `http://127.0.0.1:5182/`, `/team.html`, and `/contact.html`.
 2. Rebuild `team.html` around the confirmed roster above; implement Ivana immediately once her image exists locally, and mark missing bios/headshots/LinkedIn as content gaps instead of inventing details.
 3. Add or strengthen MCombinator on the homepage using only confirmed copy: new program, connected to a CFE promotional campaign, needs a learn-more web presence. Pull exact details from the Google Doc once Masson opens it.
