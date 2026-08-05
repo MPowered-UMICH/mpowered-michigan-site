@@ -38,6 +38,14 @@ Skill pack included:
 - This supersedes the earlier email-inquiry fallback. Do not replace the overall MPowered team application with this program-specific form.
 - Shared JavaScript cache key: `20260804-mcombinator-application`.
 
+### August 5 MPowered Build logo
+
+- The user-provided 2026 MPowered Build logo is stored at `assets/programs/mpowered-build-logo-official-2026.png`; the public pages use the lossless optimized `assets/programs/mpowered-build-logo-official-2026.webp` copy.
+- It replaces the earlier SVG on the homepage featured program tile, the MPowered Build hero, and the Build Michigan section.
+- The prior SVG and PNG assets remain preserved as fallbacks; do not delete or overwrite them.
+- The approved mark uses a maize Michigan block M, navy uppercase `POWERED`, and widely spaced maize uppercase `BUILD` below.
+- Shared stylesheet cache key: `20260805-build-logo`.
+
 ### July 28 application form correction
 
 - Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.

@@ -5,6 +5,13 @@
 - This supersedes the prior email-inquiry fallback while preserving `https://forms.gle/p5iEdFiHLDt48kzQ7` as the overall MPowered team application.
 - Shared JavaScript cache key: `20260804-mcombinator-application`.
 
+### August 5 MPowered Build logo
+
+- The user-provided 2026 source logo is `assets/programs/mpowered-build-logo-official-2026.png`; public pages use its lossless optimized `.webp` copy.
+- It is used on the homepage featured tile and in both logo placements on `programs/mpowered-build.html`.
+- Preserve the older `mpowered-build-logo.svg` and `mpowered-build-logo.png` as fallback assets.
+- Shared stylesheet cache key: `20260805-build-logo`.
+
 ### July 28 application form correction
 
 - Confirmed: `https://forms.gle/p5iEdFiHLDt48kzQ7` is the **overall MPowered application**, not MCombinator.
