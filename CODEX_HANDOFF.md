@@ -20,6 +20,21 @@ Skill pack included:
 
 ## Current State
 
+### August 5 mobile viewing fixes
+
+- A deep phone-width pass covered all 13 public routes at narrow and standard mobile widths, including navigation, pathfinder interaction, team bios, impact counters, partner logos, program openings, and the footer.
+- The homepage About headline now scales from 32px to 44px and can wrap safely, preventing `entrepreneurship` from clipping on common phone widths.
+- Team grids switch to one column below 560px, use a shorter 4:3 portrait frame, and give LinkedIn/Bio controls 44px touch targets so expanded biographies remain readable.
+- Get Involved cards use viewport-based narrow-phone gutters below 380px and cannot exceed their grid width.
+- Homepage, Team, and Get Involved stylesheet cache key: `20260805-mobile-polish`.
+
+### August 5 impact estimate refresh
+
+- The homepage impact counters now use the research-based, rounded estimates `18,000+ students reached through entrepreneurship` and `550+ startups and companies connected`.
+- These figures are estimates through 2026, not audited totals. The public section includes a concise methodology note; do not remove the estimate framing unless internal registration and exhibitor records are reconciled.
+- The existing intersection-triggered count-up animation remains in place, preserves comma formatting and plus signs, and leaves the final values visible when reduced motion is requested.
+- The impact counter implementation remains unchanged; the homepage stylesheet cache key is now `20260805-mobile-polish` after the mobile viewing fixes.
+
 ### July 29 site-wide launch polish
 
 - Audited all 13 public routes at desktop and mobile widths. Every route returns HTTP 200, has one `h1`, a `main` landmark, a stable 64px header, complete Open Graph/Twitter summary metadata, no broken images, and no desktop overflow.

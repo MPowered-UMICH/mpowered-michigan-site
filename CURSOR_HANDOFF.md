@@ -381,6 +381,10 @@ August 3 roster correction supersedes earlier leadership notes: Masson Sam and I
 
 Team portrait rows are now deliberately centered: officer and program-director groups use four centered desktop columns, while phone layouts remain two columns. Advisor portraits use centered horizontal crops. Shared CSS and JavaScript cache key: `20260803-team-centering`.
 
+August 5 mobile viewing fixes: all 13 public routes were checked at narrow and standard phone widths. The homepage About headline now scales and wraps without clipping, Team switches to a readable one-column roster below 560px with 44px LinkedIn/Bio touch targets and 4:3 portraits, and Get Involved cards preserve even gutters below 380px. Homepage, Team, and Get Involved stylesheet cache key: `20260805-mobile-polish`.
+
+August 5 impact estimate update: the homepage counters now read `18,000+ students reached through entrepreneurship` and `550+ startups and companies connected`. Both are rounded research-based estimates through 2026 rather than audited totals, so keep the public estimate note until internal registration and exhibitor records are reconciled. The existing reduced-motion-safe count-up animation remains the intended behavior. Homepage stylesheet cache key: `20260805-mobile-polish`.
+
 August 4 pre-publish QA passed all 13 pages for internal links, anchors, local assets, duplicate IDs, phone layout at 390x844, and tablet layout at 834x1112. No document-level overflow or browser console errors were found. The application Google Form is the intended destination but requires authentication. MCombinator correctly labels Sophia Figueroa as Co-Director and Ivana Vera Sanchez as MPowered Co-President.
 
 The official MPowered organization LinkedIn is `https://www.linkedin.com/company/official-umich-mpowered-organization/`. Use the clean company URL without tracking parameters. It is linked from every footer and from the homepage and Get Involved social actions. Shared stylesheet cache key: `20260804-linkedin`.

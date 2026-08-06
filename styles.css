@@ -5470,6 +5470,15 @@ body {
   font-size: clamp(42px, 5vw, 68px);
 }
 
+.impact-note {
+  max-width: 680px;
+  margin: 18px 0 0;
+  color: rgba(0, 39, 76, 0.68);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
 .about-actions {
   display: flex;
   flex-wrap: wrap;
@@ -5792,7 +5801,8 @@ body {
   }
 
   #about .section-intro h2 {
-    font-size: 44px;
+    font-size: clamp(32px, 10vw, 44px);
+    overflow-wrap: break-word;
   }
 
   #about .stats {
@@ -8494,6 +8504,31 @@ body.nav-open {
     width: 100%;
   }
 }
+
+@media (max-width: 560px) {
+  .team-page .team-grid-presidents,
+  .team-page .team-grid-officers,
+  .team-page .team-grid-directors,
+  .team-page .team-grid-advisors {
+    grid-template-columns: 1fr;
+  }
+
+  .team-page .person-portrait {
+    aspect-ratio: 4 / 3;
+  }
+
+  .team-page .person-linkedin,
+  .team-page .person-bio summary {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .team-page .person-meta-sep {
+    align-self: center;
+  }
+}
 /* Get Involved hub - contact.html and homepage #get-involved */
 .involve-hero {
   border-bottom: 4px solid var(--maize);
@@ -9166,6 +9201,16 @@ html {
 }
 
 @media (max-width: 380px) {
+  .involve-page .involve-simple > .container {
+    width: calc(100vw - 40px);
+  }
+
+  .involve-page .involve-simple-grid,
+  .involve-page .involve-simple-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
   .team-page .team-grid {
     column-gap: 12px;
     row-gap: 30px;
