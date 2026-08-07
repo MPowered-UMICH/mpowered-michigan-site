@@ -1,28 +1,33 @@
-# MPowered Michigan Site
+# MPowered Entrepreneurship
 
-Static site for [MPowered Entrepreneurship](https://mpowered.umich.edu/) at the University of Michigan.
+Public website for [MPowered Entrepreneurship](https://mpowered.umich.edu/) at the University of Michigan — the student-led home for builders, founders, programs, and campus innovation.
 
-## Preview
+## Preview locally
 
 ```bash
 python3 -m http.server 5182 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:5182/`
+Open [http://127.0.0.1:5182/](http://127.0.0.1:5182/)
 
 ## Stack
 
-- HTML, CSS, and vanilla JS
-- No build step
+- Static HTML, CSS, and JavaScript
+- No build step or package manager required
 
-## Main pages
+## Site map
 
-- `index.html` — homepage
-- `team.html` — leadership roster
-- `contact.html` — contact routes
-- `partners.html` — ecosystem partners
-- `programs/` — program detail pages
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Homepage, pathfinder, programs overview |
+| `team.html` | Leadership roster |
+| `contact.html` | Get involved / contact routes |
+| `alumni.html` | Alumni engagement |
+| `partners.html` | Ecosystem partners |
+| `programs/` | Program detail pages |
 
-## Project context
+## Contact
 
-See `AGENTS.md`, `CODEX_HANDOFF.md`, and `CURSOR_HANDOFF.md` for content rules, roster source of truth, and active design direction.
+Questions about MPowered: [mpowered-directors@umich.edu](mailto:mpowered-directors@umich.edu)
+
+Instagram: [@mpoweredentrepreneurship](https://www.instagram.com/mpoweredentrepreneurship/)
