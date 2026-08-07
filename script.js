@@ -7,7 +7,7 @@ const loaderVideo = document.querySelector("[data-loader-video]");
 // Confirmed roster only. Missing approved headshots and LinkedIn URLs intentionally fall back safely.
 const TEAM_ROSTER = {
   executives: [
-    { name: "Masson Sam", title: "Co-President", image: "./assets/masson-sam.jpg", imageWidth: 768, imageHeight: 1024, linkedin: "https://www.linkedin.com/in/masson-sam", bio: "" },
+    { name: "Masson Sam", title: "Co-President", image: "./assets/masson-sam.jpg", imageWidth: 768, imageHeight: 1024, linkedin: "https://www.linkedin.com/in/masson-sam", bio: "Masson is a co-president at MPowered Entrepreneurship and a University of Michigan student interested in how technology, entrepreneurship, and education can create practical impact. He works on projects that help people and organizations better understand and use emerging tools, while staying focused on building things that are genuinely useful." },
     { name: "Ivana Vera Sanchez", title: "Co-President", image: "./assets/ivana-vera-sanchez.jpg", imageWidth: 682, imageHeight: 1024, imagePosition: "center 20%", linkedin: "https://www.linkedin.com/in/ivana-vera-2217b9307", bio: "Ivana is from Mexico City. She is a sophomore majoring in Industrial and Operations Engineering with a double minor in Entrepreneurship and Environmental Engineering. Her career aspirations involve socially driven impact, entrepreneurship, optimization, machine learning, and sustainability." },
     { name: "Aleena Malik", title: "Chief Marketing Officer", image: "./assets/aleena-malik.jpg", imageWidth: 800, imageHeight: 800, imagePosition: "center 22%", linkedin: "https://www.linkedin.com/in/thealeenamalik", bio: "" },
     { name: "Halley Maglio", title: "Chief Outreach Officer", image: "./assets/halley-maglio.jpg", imageWidth: 560, imageHeight: 560, imagePosition: "center 18%", linkedin: "https://www.linkedin.com/in/halley-maglio", bio: "Halley is the Chief Outreach Officer at MPowered Entrepreneurship. She is from Pewaukee, WI, and is studying Business with a minor in entrepreneurship. In her free time, she enjoys playing tennis and competing in pageants. Halley is excited to bring new people, ideas, and connections to MPowered to ensure our campus offers the opportunity of entrepreneurial innovation to everyone." },
@@ -22,7 +22,7 @@ const TEAM_ROSTER = {
   ],
   advisors: [
     { name: "Elliott Hayes", title: "Advisor", image: "./assets/elliott-hayes.jpg", imageWidth: 1000, imageHeight: 1000, imagePosition: "center 22%", imageScale: "1", linkedin: "https://www.linkedin.com/in/elliott-hayes-ba951a294/", bio: "" },
-    { name: "Karen Vera Sanchez", title: "Advisor", image: "./assets/karen-vera-sanchez.jpg", imageWidth: 1000, imageHeight: 1226, imagePosition: "center 24%", imageScale: "1.06", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
+    { name: "Karen Vera Sanchez", title: "Advisor", image: "./assets/karen-vera-sanchez.jpg", imageWidth: 1000, imageHeight: 1226, imagePosition: "center 12%", imageScale: "1", linkedin: "https://www.linkedin.com/in/kveragoblue/", bio: "" },
   ],
 };
 
@@ -392,9 +392,8 @@ if (heroVideo) {
   let heroInView = false;
 
   const saveData = navigator.connection?.saveData;
-  const smallScreen = window.matchMedia("(max-width: 720px)").matches;
   const syncHeroMotion = () => {
-    if (heroMotionPreference.matches || !heroInView || document.hidden || saveData || smallScreen) {
+    if (heroMotionPreference.matches || !heroInView || document.hidden || saveData) {
       heroVideo.pause();
       return;
     }
@@ -526,11 +525,44 @@ function setNavOpen(open) {
   navToggle.setAttribute("aria-expanded", String(open));
   navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
   document.body.classList.toggle("nav-open", open);
+
+  // Never freeze document scroll on iOS. Clear any leftover inline locks.
+  document.body.style.position = "";
+  document.body.style.top = "";
+  document.body.style.width = "";
+  document.body.style.overflow = "";
+  document.body.style.touchAction = "";
+  document.documentElement.style.overflow = "";
+
   if (open) {
     const firstLink = nav?.querySelector("a");
     window.requestAnimationFrame(() => firstLink?.focus());
   }
 }
+
+function clearNavScrollLock() {
+  document.body.classList.remove("nav-open");
+  document.body.style.position = "";
+  document.body.style.top = "";
+  document.body.style.width = "";
+  document.body.style.overflow = "";
+  document.body.style.touchAction = "";
+  document.documentElement.style.overflow = "";
+  delete document.body.dataset.navScrollY;
+  header?.classList.remove("is-open");
+  navToggle?.setAttribute("aria-expanded", "false");
+  navToggle?.setAttribute("aria-label", "Open navigation");
+}
+
+window.addEventListener("pagehide", clearNavScrollLock);
+window.addEventListener("pageshow", (event) => {
+  clearNavScrollLock();
+  // bfcache restores can leave stale overflow locks on iOS Safari.
+  if (event.persisted) clearNavScrollLock();
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") clearNavScrollLock();
+});
 
 navToggle?.addEventListener("click", () => {
   setNavOpen(!header.classList.contains("is-open"));
@@ -647,6 +679,11 @@ if ("IntersectionObserver" in window) {
   }
 }
 
+// Program tiles must stay fully painted while scrolling on iOS. Reveal
+// transforms + overflow clipping make mid-card copy vanish mid-scroll.
+const programTiles = document.querySelectorAll("#programs .program-tile");
+programTiles.forEach((el) => el.classList.add("is-visible"));
+
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
     (entries) => {
@@ -657,10 +694,11 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    { threshold: 0.14, rootMargin: "0px 0px -8% 0px" },
+    { threshold: 0.01, rootMargin: "80px 0px 80px 0px" },
   );
 
   revealEls.forEach((el) => {
+    if (el.matches?.("#programs .program-tile")) return;
     observer.observe(el);
   });
 } else {

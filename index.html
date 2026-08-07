@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>MPowered Entrepreneurship | University of Michigan</title>
     <meta
       name="description"
@@ -11,15 +11,21 @@
     <meta property="og:title" content="MPowered Entrepreneurship | University of Michigan" />
     <meta property="og:description" content="Michigan's student-led entrepreneurship home for builders, founders, and the campus innovation community." />
     <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="/assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="./assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="./assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260805-mobile-polish" />
+    <link rel="stylesheet" href="./styles.css?v=20260807-build-logo-solid" />
     <script>
       try {
         if (sessionStorage.getItem("mpowered-intro-seen") === "1") {
@@ -30,8 +36,8 @@
   </head>
   <body>
     <div class="loader" data-loader>
-      <video class="loader-video" data-loader-video muted playsinline preload="metadata" aria-hidden="true">
-        <source src="./assets/mpowered-loader-intro-display-matched-v2.mp4?v=display-match-v2" type="video/mp4" />
+      <video class="loader-video" data-loader-video muted playsinline preload="auto" aria-hidden="true">
+        <source src="./assets/mpowered-loader-intro-fullbleed-v3.mp4?v=fullbleed-v3" type="video/mp4" />
       </video>
       <span class="visually-hidden">Loading MPowered Entrepreneurship</span>
       <button class="loader-skip" type="button" data-loader-skip>Skip intro</button>
@@ -205,7 +211,7 @@
             >
               <img
                 class="mpowered-build-logo-current"
-                src="./assets/programs/mpowered-build-logo-official-2026.webp"
+                src="./assets/programs/mpowered-build-logo-official-2026.webp?v=20260807-build-logo-solid"
                 alt="MPowered Build"
                 width="1975"
                 height="796"
@@ -387,6 +393,6 @@
       </div>
     </footer>
 
-    <script defer src="./script.js?v=20260804-mcombinator-application"></script>
+    <script defer src="./script.js?v=20260807-build-logo-solid"></script>
   </body>
 </html>
