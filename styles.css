@@ -6491,6 +6491,11 @@ body {
   transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+#programs .program-tile img.program-tile-logo {
+  object-fit: contain;
+  background: #fff;
+}
+
 #programs .program-tile-brand img {
   object-fit: contain;
   padding: clamp(34px, 5vw, 58px);
