@@ -254,7 +254,7 @@ const PATHFINDER = [
     title: "Join the interest list",
     body: "Reach out to learn about membership, events, open roles, and how students plug into MPowered.",
     fit: "Best if you want to get involved with the organization behind Michigan's student entrepreneurship programs.",
-    href: "mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=mpowered-directors%40umich.edu&su=Join%20the%20MPowered%20interest%20list",
     cta: "Email MPowered",
   },
   {
