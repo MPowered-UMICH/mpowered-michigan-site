@@ -2,32 +2,47 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Marketing | MPowered Entrepreneurship</title>
     <meta name="description" content="MPowered Marketing builds, protects, and grows the brand, channels, and campaigns behind every MPowered program." />
+    <meta property="og:title" content="Marketing | MPowered Entrepreneurship" />
+    <meta property="og:description" content="Meet the student team building the brand and campaigns behind every MPowered program." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="./assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="../assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="../assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260720-fable-audit" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css?v=20260807-programs-scroll" />
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
-  <body>
+  <body class="program-template">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
+            <a href="../index.html#pathfinder">Your path</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -35,159 +50,125 @@
       </div>
     </header>
 
-    <main>
-      <section class="marketing-hero">
-        <div class="container marketing-hero-grid">
-          <a class="program-back-link marketing-hero-back" href="../index.html#programs">← All programs</a>
-          <div class="marketing-hero-heading">
-            <p class="eyebrow">Program 05 · Brand</p>
-            <h1 class="visually-hidden">MPowered Marketing</h1>
-          </div>
-          <figure class="marketing-hero-media">
-            <img src="../assets/programs/marketing-logo.png" alt="MPowered Marketing" loading="eager" />
-            <figcaption>Brand · Campaigns · Campus</figcaption>
-          </figure>
-          <div class="marketing-hero-copy">
-            <p class="eyebrow">The connective tissue</p>
-            <p>
-              MPowered Marketing builds the brand and campaigns that help people hear about an event, show up, and
-              remember it.
+    <main id="main">
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy hero-enter">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 05 · Brand</p>
+            <h1>Marketing</h1>
+            <p class="program-hero-lede">
+              The brand, channels, and campaigns behind every MPowered program - so people hear about an event, show
+              up, and remember it.
             </p>
-            <dl class="marketing-hero-facts" aria-label="Marketing program facts">
+            <div class="hero-actions">
+              <a class="button primary" href="../contact.html">Join Marketing</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
+            </div>
+            <dl class="program-hero-facts" aria-label="Marketing program facts">
               <div>
-                <dt>5</dt>
-                <dd>disciplines</dd>
+                <dt>Disciplines</dt>
+                <dd>5 craft lanes</dd>
               </div>
               <div>
-                <dt>3 to 5</dt>
-                <dd>hours each week</dd>
+                <dt>Weekly</dt>
+                <dd>3 to 5 hours</dd>
               </div>
               <div>
-                <dt>4</dt>
-                <dd>programs supported</dd>
-              </div>
-              <div>
-                <dt>CMO</dt>
-                <dd>led</dd>
+                <dt>Led by</dt>
+                <dd>CMO</dd>
               </div>
             </dl>
           </div>
         </div>
       </section>
 
-      <section class="section marketing-story">
-        <div class="container">
-          <div class="marketing-mandate">
-            <header class="marketing-mandate-heading">
-              <p class="eyebrow dark">The mandate</p>
-              <h2><span>Build.</span><span>Protect.</span><span>Grow.</span></h2>
-            </header>
-            <div class="marketing-mandate-copy">
-              <p>
-                Marketing works across the entire organization. Every MPowered team relies on it to make programs
-                clear, recognizable, and visible across campus.
-              </p>
-              <div class="marketing-workstreams">
-                <article>
-                  <strong>MPowered's brand</strong>
-                  <p>Voice, visual identity, website, social channels, recruitment, and shared brand assets.</p>
-                </article>
-                <article>
-                  <strong>Major events</strong>
-                  <p>Campaigns for Innovation Challenge, Startup Career Fair, MTank, and TrailBlaze.</p>
-                </article>
-              </div>
-              <a class="button primary" href="../contact.html">Join Marketing</a>
-            </div>
-          </div>
-
-          <div class="marketing-lanes">
-            <header class="marketing-lanes-heading reveal">
-              <p class="eyebrow dark">Find your lane</p>
-              <h2>Five disciplines. One public voice.</h2>
-              <p>Choose the craft you want to own, then build alongside every MPowered program.</p>
-            </header>
-            <div class="marketing-subteam-list" data-reveal-stagger>
-              <article class="reveal">
-                <h3>Social Media</h3>
-                <p>Plan content calendars, write captions, run platform campaigns, and track engagement.</p>
-              </article>
-              <article class="reveal">
-                <h3>Graphic Design &amp; Creative</h3>
-                <p>Create event posters, social graphics, templates, branded decks, and partner materials.</p>
-              </article>
-              <article class="reveal">
-                <h3>Content &amp; Copywriting</h3>
-                <p>Write newsletters, website updates, recruitment copy, captions, and event scripts.</p>
-              </article>
-              <article class="reveal">
-                <h3>Photography &amp; Videography</h3>
-                <p>Capture event-day moments and turn them into photos, recaps, reels, and behind-the-scenes stories.</p>
-              </article>
-              <article class="reveal">
-                <h3>Brand Partnerships &amp; PR</h3>
-                <p>Support sponsor recognition, cross-campus collaborations, press outreach, and partner-facing materials.</p>
-              </article>
-            </div>
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
+            <h2>Build. Protect. Grow.</h2>
+            <p>
+              Marketing works across the entire organization. Every MPowered team relies on it to make programs clear,
+              recognizable, and visible across campus.
+            </p>
+            <p>
+              From social and design to photography, copy, and partnerships, the team builds the public voice behind
+              Innovation Challenge, Startup Career Fair, MTank, TrailBlaze, and more.
+            </p>
+            <ul class="program-about-list">
+              <li>Brand, voice, website, and shared assets</li>
+              <li>Campaigns for major MPowered events</li>
+              <li>Five disciplines: social, design, copy, photo/video, and partnerships</li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="section section-pad marketing-operating-model">
-        <div class="container marketing-operating-grid">
-          <header class="section-heading reveal">
-            <p class="eyebrow">How work moves</p>
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+                    <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
             <h2>Real campaigns, not busywork.</h2>
-            <p>
-              The team is led by MPowered's Chief Marketing Officer. Sub-teams coordinate their own work while staying
-              connected to the full organization.
-            </p>
           </header>
-          <ol class="marketing-workflow" data-reveal-stagger>
+          <ol class="program-steps" data-reveal-stagger>
             <li class="reveal">
               <span>01</span>
               <div>
-                <h3>Plan around the work</h3>
-                <p>Flexible sub-team meetings keep each campaign moving alongside MPowered general meetings.</p>
+                <h3>Build the brand</h3>
+                <p>Shape voice, visuals, channels, and assets that keep MPowered consistent.</p>
               </div>
             </li>
             <li class="reveal">
               <span>02</span>
               <div>
-                <h3>Build the campaign</h3>
-                <p>Move from strategy into creation and execution with a clear deliverable in view.</p>
+                <h3>Run event campaigns</h3>
+                <p>Plan and ship the creative that helps people show up for each program.</p>
               </div>
             </li>
             <li class="reveal">
               <span>03</span>
               <div>
-                <h3>Work in real time</h3>
-                <p>Contribute approximately 3 to 5 hours each week, shaped by active program needs.</p>
-              </div>
-            </li>
-            <li class="reveal">
-              <span>04</span>
-              <div>
-                <h3>Close the loop</h3>
-                <p>Review performance and carry portfolio-ready marketing, design, content, and campaign work forward.</p>
+                <h3>Grow campus presence</h3>
+                <p>Contribute about 3 to 5 hours each week and leave with portfolio-ready work.</p>
               </div>
             </li>
           </ol>
         </div>
       </section>
 
-      <section class="section section-pad page-close marketing-page-close">
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Leadership</p>
+            <h2>Led by MPowered's CMO.</h2>
+            <p>If you care about brand, storytelling, design, photography, video, or content, bring your craft here.</p>
+          </div>
+          <aside
+            class="program-director-card reveal"
+            data-program-director="marketing"
+            data-director-label="Program leadership"
+          ></aside>
+        </div>
+      </section>
+
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Join Marketing</p>
             <h2>Make the work people see and remember.</h2>
             <p class="close-lede">
-              If you care about brand, storytelling, design, photography, video, or content, bring your craft to a
-              team whose work reaches every part of MPowered.
+              Reach out to join Marketing, or join the MPowered interest list while recruitment is open.
             </p>
             <div class="hero-actions">
               <a class="button primary light" href="../contact.html">Join Marketing</a>
-              <a class="button secondary light" href="../index.html#programs">Explore programs</a>
+              <a
+                class="button secondary light"
+                href="https://docs.google.com/forms/d/e/1FAIpQLScIPvO8t7nrCTM-ebi2bUcAOLyFCqLjKZ3Ze0lbXn_U_4exyQ/viewform"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Join interest list
+              </a>
             </div>
           </div>
         </div>
@@ -204,12 +185,15 @@
           <a href="./trailblaze.html">TrailBlaze</a>
           <a href="./marketing.html">Marketing</a>
           <a href="./1000-pitches.html">10,000 Pitches</a>
+          <a href="./mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="../index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="../team.html">Team</a>
           <a href="../alumni.html">Alumni</a>
           <a href="../partners.html">Partners</a>
           <a href="../contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -217,6 +201,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script defer src="../script.js?v=20260807-programs-scroll"></script>
   </body>
 </html>

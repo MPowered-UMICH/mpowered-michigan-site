@@ -2,32 +2,47 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Startup Career Fair | MPowered Entrepreneurship</title>
     <meta name="description" content="Startup Career Fair connects University of Michigan students with 45+ high-growth startups." />
+    <meta property="og:title" content="Startup Career Fair | MPowered Entrepreneurship" />
+    <meta property="og:description" content="Connect with 45+ high-growth startups hiring University of Michigan talent." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="./assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="../assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="../assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css?v=20260807-programs-scroll" />
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
-  <body>
+  <body class="program-template">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
+            <a href="../index.html#pathfinder">Your path</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -35,54 +50,112 @@
       </div>
     </header>
 
-    <main>
-      <section class="container program-page-hero">
-        <div class="program-page-copy">
-          <a class="program-back-link" href="../index.html#programs">← All programs</a>
-          <p class="eyebrow dark">Program 01 · Career</p>
-          <h1>Startup Career Fair</h1>
-          <p class="hero-lede">Career fair with 45+ high-growth startups recruiting Michigan talent.</p>
+    <main id="main">
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy hero-enter">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 01 · Career</p>
+            <h1>Startup Career Fair</h1>
+            <p class="program-hero-lede">
+              750+ students meet 45+ high-growth startups for internships, roles, and founder conversations.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="../contact.html">Recruit or attend</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
+            </div>
+            <dl class="program-hero-facts" aria-label="Startup Career Fair facts">
+              <div>
+                <dt>Students</dt>
+                <dd>750+</dd>
+              </div>
+              <div>
+                <dt>Startups</dt>
+                <dd>45+</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Internships &amp; roles</dd>
+              </div>
+            </dl>
+          </div>
         </div>
-        <figure class="program-page-media">
-          <img src="../assets/programs/scf-gif.gif" alt="Startup Career Fair" loading="lazy" />
-        </figure>
       </section>
 
-      <section class="section section-pad">
-        <div class="container program-detail-grid">
-          <div class="program-detail-copy reveal">
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
             <h2>Startups meet Michigan builders.</h2>
             <p>
               Startup Career Fair brings high-growth companies to campus so students can explore internships, full-time
               roles, and direct founder access in one concentrated event.
             </p>
             <p>
-              For startups, it is a pipeline into one of the country's strongest student talent pools. For students, it
-              is a front-row seat to companies building the next wave of ventures.
+              For startups, it is a pipeline into Michigan talent. For students, it is a front-row seat to companies
+              building the next wave of ventures.
             </p>
-            <ul class="program-detail-list">
+            <ul class="program-about-list">
               <li>45+ high-growth startup employers</li>
               <li>Internships, jobs, and founder conversations</li>
               <li>Flagship MPowered campus recruiting event</li>
             </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="../contact.html">Recruit or attend</a>
-            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+                    <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
+            <h2>One fair. Three ways in.</h2>
+          </header>
+          <ol class="program-steps" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Startups recruit</h3>
+                <p>High-growth companies come to campus to meet Michigan builders across majors.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Students meet founders</h3>
+                <p>Explore internships, full-time roles, and founder conversations in one place.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Follow up</h3>
+                <p>Leave with clearer next steps into startups that are hiring and growing.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Leadership</p>
+            <h2>Led by students who run the fair.</h2>
+            <p>Questions about recruiting or attending? Start with the Startup Career Fair director.</p>
           </div>
           <aside class="program-director-card reveal" data-program-director="startup-career-fair"></aside>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Get involved</p>
-                <h2>Ready to take the next step?</h2>
-                <p class="close-lede">Reach out to MPowered and we'll connect you with the right program team.</p>
-                <div class="hero-actions">
-                  <a class="button primary light" href="../contact.html">Contact MPowered</a>
-                  <a class="button secondary light" href="../index.html#programs">Explore programs</a>
-                </div>
+            <h2>Recruit talent or find your next role.</h2>
+            <p class="close-lede">Reach out to MPowered and we will route you to the Startup Career Fair team.</p>
+            <div class="hero-actions">
+              <a class="button primary light" href="../contact.html">Contact MPowered</a>
+              <a class="button secondary light" href="../index.html#programs">Explore programs</a>
+            </div>
           </div>
         </div>
       </section>
@@ -98,12 +171,15 @@
           <a href="./trailblaze.html">TrailBlaze</a>
           <a href="./marketing.html">Marketing</a>
           <a href="./1000-pitches.html">10,000 Pitches</a>
+          <a href="./mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="../index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="../team.html">Team</a>
           <a href="../alumni.html">Alumni</a>
           <a href="../partners.html">Partners</a>
           <a href="../contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -111,6 +187,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script defer src="../script.js?v=20260807-programs-scroll"></script>
   </body>
 </html>

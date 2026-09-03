@@ -2,38 +2,53 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Contact | MPowered Entrepreneurship</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Get Involved | MPowered Entrepreneurship</title>
     <meta
       name="description"
-      content="Contact MPowered Entrepreneurship for membership, startup recruiting, MCombinator, TrailBlaze, MTank, and partnership inquiries."
+      content="Get involved with MPowered: apply to the team, join the newsletter, and follow on Instagram and LinkedIn."
     />
+    <meta property="og:title" content="Get Involved | MPowered Entrepreneurship" />
+    <meta property="og:description" content="Apply to the team, join the newsletter, or follow MPowered at Michigan." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="./assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="./assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=20260807-programs-scroll" />
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
-  <body>
+  <body class="involve-page">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="./index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="./assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="./assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="./index.html#about">About</a>
+            <a href="./index.html#pathfinder">Your path</a>
             <a href="./index.html#programs">Programs</a>
             <a href="./team.html">Team</a>
-          <a href="./alumni.html">Alumni</a>
+            <a href="./alumni.html">Alumni</a>
             <a href="./partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="./contact.html" aria-current="page">Get involved</a>
@@ -41,82 +56,88 @@
       </div>
     </header>
 
-    <main>
-      <section class="page-hero contact-hero">
-        <p class="eyebrow">Start here</p>
-        <h1>Students, startups, sponsors, and partners all enter through one door.</h1>
-        <p>
-          Reach out for membership, MCombinator, Startup Career Fair, MTank, TrailBlaze, Marketing, or broader
-          entrepreneurship collaboration.
-        </p>
-      </section>
-
-      <section class="section section-pad">
-        <div class="container contact-layout">
-        <div class="contact-panel reveal">
-          <p class="eyebrow dark">Main contact</p>
-          <h2>Talk to MPowered</h2>
-          <p>
-            If you have questions, big or small, email the directors and the right team will help route the next step.
-          </p>
-          <a class="button primary" href="mailto:mpowered-directors@umich.edu">Email MPowered</a>
-        </div>
-        <div class="contact-routes" data-reveal-stagger>
-          <a
-            class="route-card reveal"
-            href="mailto:mpowered-directors@umich.edu?subject=Student%20membership%20inquiry"
-          >
-            <span>01</span>
-            <h3>Students</h3>
-            <p>Join a team, attend a program, build a venture, or find your first startup community.</p>
-          </a>
-          <a
-            class="route-card reveal"
-            href="mailto:mpowered-directors@umich.edu?subject=Startup%20partnership%20inquiry"
-          >
-            <span>02</span>
-            <h3>Startups</h3>
-            <p>Recruit Michigan talent, pitch at MTank, or connect with campus builders.</p>
-          </a>
-          <a
-            class="route-card reveal"
-            href="mailto:mpowered-directors@umich.edu?subject=CFE%20%2F%20partner%20inquiry"
-          >
-            <span>03</span>
-            <h3>CFE + partners</h3>
-            <p>Coordinate MCombinator, entrepreneurship programming, and campus-wide promotion.</p>
-          </a>
-          <a
-            class="route-card reveal"
-            href="mailto:mpowered-directors@umich.edu?subject=School%20%2F%20community%20inquiry"
-          >
-            <span>04</span>
-            <h3>Schools + community</h3>
-            <p>Collaborate on TrailBlaze and youth entrepreneurship experiences.</p>
-          </a>
-          <a
-            class="route-card reveal"
-            href="mailto:mpowered-directors@umich.edu?subject=Sponsor%20or%20alumni%20inquiry"
-          >
-            <span>05</span>
-            <h3>Sponsors + alumni</h3>
-            <p>Support programs, recruit talent, or stay connected to Michigan entrepreneurship.</p>
-          </a>
-        </div>
+    <main id="main">
+      <section class="involve-simple-hero">
+        <div class="container involve-simple-hero-inner">
+          <p class="eyebrow">Get involved</p>
+          <h1>MPowered</h1>
+          <p class="involve-simple-lede">Apply to the team, join the newsletter, or follow along on Instagram and LinkedIn.</p>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad involve-simple" id="ways-in" aria-labelledby="ways-in-title">
         <div class="container">
-          <div class="close-panel reveal">
-            <p class="eyebrow">Stay connected</p>
-                <h2>Follow MPowered for what's next.</h2>
-                <p class="close-lede">Get event updates, program news, and ways to plug into Michigan entrepreneurship.</p>
-                <div class="hero-actions">
-                  <a class="button primary light" href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Follow on Instagram</a>
-                  <a class="button secondary light" href="mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list">Join interest list</a>
-                </div>
+          <h2 id="ways-in-title" class="visually-hidden">Ways to get involved</h2>
+          <div class="involve-simple-grid" data-reveal-stagger>
+            <a
+              class="involve-simple-card involve-simple-card--apply reveal"
+              id="apply"
+              href="https://forms.gle/p5iEdFiHLDt48kzQ7"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="involve-simple-kicker">01</span>
+              <h3>Apply to the team</h3>
+              <p>Join MPowered for the fall and help build Michigan entrepreneurship.</p>
+              <span class="involve-simple-cta">Open application</span>
+            </a>
+
+            <a
+              class="involve-simple-card involve-simple-card--newsletter reveal"
+              id="newsletter"
+              href="https://docs.google.com/forms/d/e/1FAIpQLScIPvO8t7nrCTM-ebi2bUcAOLyFCqLjKZ3Ze0lbXn_U_4exyQ/viewform"
+              target="_blank"
+              rel="noreferrer"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="involve-simple-kicker">02</span>
+              <h3>Join the Newsletter</h3>
+              <p>Get program news, events, and ways to plug into MPowered.</p>
+              <span class="involve-simple-cta">Email to join</span>
+            </a>
+
+            <a
+              class="involve-simple-card involve-simple-card--instagram reveal"
+              id="social"
+              href="https://instagram.com/mpoweredentrepreneurship"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="involve-simple-kicker">
+                <img class="involve-ig-icon" src="./assets/instagram.svg" alt="" width="28" height="28" decoding="async" />
+              </span>
+              <h3>Instagram</h3>
+              <p>Follow @mpoweredentrepreneurship for events, calls, and community updates.</p>
+              <span class="involve-simple-cta">
+                <img class="involve-ig-icon involve-ig-icon--inline" src="./assets/instagram.svg" alt="" width="18" height="18" decoding="async" />
+                @mpoweredentrepreneurship
+              </span>
+            </a>
+
+            <a
+              class="involve-simple-card involve-simple-card--linkedin reveal"
+              id="linkedin"
+              href="https://www.linkedin.com/company/official-umich-mpowered-organization/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="involve-simple-kicker">
+                <img class="involve-linkedin-icon" src="./assets/linkedin.svg" alt="" width="28" height="28" decoding="async" />
+              </span>
+              <h3>LinkedIn</h3>
+              <p>Follow MPowered's official organization page for leadership, program, and community updates.</p>
+              <span class="involve-simple-cta">
+                <img class="involve-linkedin-icon involve-linkedin-icon--inline" src="./assets/linkedin.svg" alt="" width="18" height="18" decoding="async" />
+                Follow MPowered
+              </span>
+            </a>
           </div>
+
+          <p class="involve-simple-email reveal">
+            Questions?
+            <a href="mailto:mpowered-directors@umich.edu">mpowered-directors@umich.edu</a>
+          </p>
         </div>
       </section>
     </main>
@@ -131,12 +152,15 @@
           <a href="./programs/trailblaze.html">TrailBlaze</a>
           <a href="./programs/marketing.html">Marketing</a>
           <a href="./programs/1000-pitches.html">10,000 Pitches</a>
+          <a href="./programs/mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="./index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="./team.html">Team</a>
           <a href="./alumni.html">Alumni</a>
           <a href="./partners.html">Partners</a>
           <a href="./contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -144,6 +168,6 @@
         </div>
       </div>
     </footer>
-    <script src="./script.js"></script>
+    <script defer src="./script.js?v=20260807-programs-scroll"></script>
   </body>
 </html>

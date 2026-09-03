@@ -2,43 +2,64 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>MPowered Entrepreneurship | University of Michigan</title>
     <meta
       name="description"
       content="MPowered Entrepreneurship is the University of Michigan's student-led entrepreneurship engine, connecting students, startups, builders, and the Ann Arbor innovation ecosystem."
     />
-    <meta property="og:image" content="./assets/mpowered-campus-logo.png" />
+    <meta property="og:title" content="MPowered Entrepreneurship | University of Michigan" />
+    <meta property="og:description" content="Michigan's student-led entrepreneurship home for builders, founders, and the campus innovation community." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="./assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="./assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260720-loader-clean-exit" />
+    <link rel="stylesheet" href="./styles.css?v=20260807-build-logo-solid" />
+    <script>
+      try {
+        if (sessionStorage.getItem("mpowered-intro-seen") === "1") {
+          document.documentElement.classList.add("intro-seen");
+        }
+      } catch (e) {}
+    </script>
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
   <body>
     <div class="loader" data-loader>
       <video class="loader-video" data-loader-video muted playsinline preload="auto" aria-hidden="true">
-        <source src="./assets/mpowered-loader-intro-display-matched-v2.mp4?v=display-match-v2" type="video/mp4" />
+        <source src="./assets/mpowered-loader-intro-fullbleed-v3.mp4?v=fullbleed-v3" type="video/mp4" />
       </video>
       <span class="visually-hidden">Loading MPowered Entrepreneurship</span>
+      <button class="loader-skip" type="button" data-loader-skip>Skip intro</button>
     </div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="./index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="./assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="./assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="#about">About</a>
+            <a href="#pathfinder">Your path</a>
             <a href="#programs">Programs</a>
             <a href="./team.html">Team</a>
           <a href="./alumni.html">Alumni</a>
@@ -52,15 +73,14 @@
     <main id="main">
       <section class="hero" id="top">
         <div class="hero-media" aria-hidden="true">
-          <img class="hero-media-poster" src="./assets/mpowered-hero-poster.jpg" alt="" />
+          <img class="hero-media-poster" src="./assets/mpowered-hero-poster.jpg" alt="" width="1600" height="900" decoding="async" fetchpriority="high" />
           <video
             class="hero-media-video"
             data-hero-video
-            autoplay
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
             poster="./assets/mpowered-hero-poster.jpg"
           >
             <source src="./assets/mpowered-hero-loop.mp4" type="video/mp4" />
@@ -75,14 +95,9 @@
               Ann Arbor ecosystem.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#programs">Explore programs</a>
-              <a class="button secondary" href="#about">Who we are</a>
+              <a class="button primary" href="#pathfinder">Find your path</a>
+              <a class="button secondary" href="#programs">Explore programs</a>
             </div>
-            <a class="hero-mcombinator hero-enter button secondary" href="./programs/mcombinator.html">
-              <span class="hero-mcombinator-label">Now building</span>
-              <strong>MCombinator</strong>
-              <span class="hero-mcombinator-cta">Explore the program →</span>
-            </a>
           </div>
         </div>
       </section>
@@ -103,44 +118,71 @@
               <span>majors represented</span>
             </div>
             <div class="stat reveal">
-              <strong>15,000</strong>
-              <span>students exposed to entrepreneurship</span>
+              <strong>18,000+</strong>
+              <span>students reached through entrepreneurship</span>
             </div>
             <div class="stat reveal">
-              <strong>463</strong>
-              <span>startups and companies brought to Michigan</span>
+              <strong>550+</strong>
+              <span>startups and companies connected</span>
             </div>
           </div>
+          <p class="impact-note reveal">Estimated cumulative reach through 2026 based on documented program participation.</p>
           <div class="about-actions reveal">
             <a class="button secondary dark" href="./team.html">Meet the team</a>
+            <a class="button primary dark" href="#pathfinder">Find your path</a>
           </div>
         </div>
       </section>
 
-      <section class="section section-pad section-divider" id="history">
+      <section class="pathfinder section-pad" id="pathfinder" aria-labelledby="pathfinder-title">
+        <div class="container">
+          <div class="pathfinder-header reveal">
+            <p class="eyebrow">Find your path</p>
+            <h2 id="pathfinder-title">Where do you want to start?</h2>
+            <p>Tell us what you came for. We'll route you to one program or contact path.</p>
+          </div>
+          <div class="pathfinder-tool reveal" data-pathfinder>
+            <div
+              class="pathfinder-choices"
+              data-pathfinder-choices
+              role="tablist"
+              aria-label="Choose your entrepreneurship path"
+            ></div>
+            <div
+              class="path-result"
+              data-pathfinder-result
+              data-path-theme="prototype"
+              role="tabpanel"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad history-band" id="history">
         <div class="container">
           <div class="section-heading reveal">
             <p class="eyebrow dark">History</p>
             <h2>Built by students. Expanded by every generation.</h2>
             <p>Every class leaves MPowered stronger - widening the paths the next cohort can take into building.</p>
           </div>
-          <div class="history-grid" data-reveal-stagger>
-            <article class="history-card reveal">
-              <span>Then</span>
+          <ol class="history-timeline" data-reveal-stagger>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Then</span>
               <h3>Campus entrepreneurship needed a center of gravity.</h3>
               <p>MPowered became the student organization that brought people, startups, and opportunities together.</p>
-            </article>
-            <article class="history-card reveal">
-              <span>Now</span>
+            </li>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Now</span>
               <h3>Students need clearer paths into building.</h3>
               <p>Programs like MCombinator, the Startup Career Fair, MTank, and TrailBlaze turn curiosity into action.</p>
-            </article>
-            <article class="history-card reveal">
-              <span>Next</span>
+            </li>
+            <li class="history-milestone reveal">
+              <span class="history-marker">Next</span>
               <h3>Every generation widens the door for founders.</h3>
               <p>Students arrive with ideas, leave with teams, and carry Michigan entrepreneurship into the world.</p>
-            </article>
-          </div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -148,8 +190,7 @@
         <div class="container">
           <div class="section-heading reveal">
             <p class="eyebrow dark">Programs</p>
-            <h2>Seven ways to build at Michigan.</h2>
-            <p>From MCombinator to career fairs and pitch nights - each program has its own page with leadership and how to get involved.</p>
+            <h2>Eight ways to build at Michigan.</h2>
           </div>
           <div class="program-grid" data-reveal-stagger aria-label="MPowered programs">
             <a class="program-tile program-tile-featured program-tile-brand reveal" href="./programs/mcombinator.html">
@@ -167,8 +208,28 @@
                 <span class="program-tile-link">Explore MCombinator →</span>
               </div>
             </a>
+            <a
+              class="program-tile program-tile-featured program-tile-brand reveal"
+              href="./programs/mpowered-build.html"
+            >
+              <img
+                class="mpowered-build-logo-current"
+                src="./assets/programs/mpowered-build-logo-official-2026.webp?v=20260807-build-logo-solid"
+                alt="MPowered Build"
+                width="1975"
+                height="796"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="program-tile-body">
+                <span class="program-num">Featured · Build</span>
+                <h3>MPowered Build</h3>
+                <p>Weekly AI demos, a semester team project, and Build Michigan, the flagship campus hackathon.</p>
+                <span class="program-tile-link">Explore MPowered Build →</span>
+              </div>
+            </a>
             <a class="program-tile reveal" href="./programs/startup-career-fair.html">
-              <img src="./assets/programs/scf-gif.gif" alt="Students at the MPowered Startup Career Fair" loading="lazy" />
+              <img src="./assets/programs/scf-still.jpg" alt="Students at the MPowered Startup Career Fair" width="600" height="338" loading="lazy" decoding="async" />
               <div class="program-tile-body">
                 <span class="program-num">01 · Career</span>
                 <h3>Startup Career Fair</h3>
@@ -177,7 +238,7 @@
               </div>
             </a>
             <a class="program-tile reveal" href="./programs/mtank.html">
-              <img src="./assets/programs/mtank.png" alt="MTank pitch competition" loading="lazy" />
+              <img src="./assets/programs/mtank.jpg" alt="MTank pitch competition" width="960" height="540" loading="lazy" decoding="async" />
               <div class="program-tile-body">
                 <span class="program-num">02 · Pitch</span>
                 <h3>MTank</h3>
@@ -186,7 +247,7 @@
               </div>
             </a>
             <a class="program-tile reveal" href="./programs/trailblaze.html">
-              <img src="./assets/programs/trailblaze.gif" alt="TrailBlaze entrepreneurship workshops" loading="lazy" />
+              <img src="./assets/programs/trailblaze-still.jpg" alt="TrailBlaze entrepreneurship workshops" width="600" height="338" loading="lazy" decoding="async" />
               <div class="program-tile-body">
                 <span class="program-num">03 · Community</span>
                 <h3>TrailBlaze</h3>
@@ -195,16 +256,16 @@
               </div>
             </a>
             <a class="program-tile reveal" href="./programs/innovation-challenge.html">
-              <img src="./assets/programs/ic-logo-16x9.png" alt="Innovation Challenge" loading="lazy" />
+              <img src="./assets/programs/ic-logo-16x9.jpg" alt="Innovation Challenge" width="1214" height="683" loading="lazy" decoding="async" />
               <div class="program-tile-body">
                 <span class="program-num">04 · Build</span>
                 <h3>Innovation Challenge</h3>
-                <p>36-hour design, build, and pitch sprint across disciplines.</p>
+                <p>Prototyping and design competition for Michigan students across disciplines.</p>
                 <span class="program-tile-link">Learn more →</span>
               </div>
             </a>
             <a class="program-tile reveal" href="./programs/marketing.html">
-              <img src="./assets/programs/marketing-logo.png" alt="MPowered Marketing team" loading="lazy" />
+              <img src="./assets/programs/marketing-logo.jpg" alt="MPowered Marketing team" width="1400" height="788" loading="lazy" decoding="async" />
               <div class="program-tile-body">
                 <span class="program-num">05 · Brand</span>
                 <h3>Marketing</h3>
@@ -214,9 +275,13 @@
             </a>
             <a class="program-tile reveal" href="./programs/1000-pitches.html">
               <img
-                src="https://zli.umich.edu/wp-content/uploads/2025/09/Newsletter-Asset-1920-x-900-px-5.jpg"
-                alt="University of Michigan podium on a blue stage"
+                class="program-tile-logo"
+                src="./assets/programs/10k-pitches-logo.png"
+                alt="10K Pitches logo"
+                width="1206"
+                height="685"
                 loading="lazy"
+                decoding="async"
               />
               <div class="program-tile-body">
                 <span class="program-num">06 · Ideas</span>
@@ -237,28 +302,73 @@
             <p>CFE, Ross, Red Bull, GitHub, Ann Arbor SPARK, and Zell Lurie help MPowered run programs students can actually access.</p>
           </div>
           <div class="partner-strip-logos" aria-label="MPowered partners" data-reveal-stagger>
-            <img class="reveal" src="./assets/partners/cfe.svg" alt="Center for Entrepreneurship" />
-            <img class="reveal" src="./assets/partners/ross-impact.png" alt="Ross +Impact Studio" />
-            <img class="reveal" src="./assets/partners/redbull.svg" alt="Red Bull" />
-            <img class="reveal" src="./assets/partners/github-logo.svg" alt="GitHub" />
-            <img class="reveal" src="./assets/partners/spark.svg" alt="Ann Arbor SPARK" />
-            <img class="reveal" src="./assets/partners/zli-logo.png" alt="Zell Lurie Institute" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/cfe.svg" alt="Center for Entrepreneurship" width="230" height="108" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/ross-impact.png" alt="Ross +Impact Studio" width="351" height="78" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/redbull.svg" alt="Red Bull" width="24" height="24" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/github-logo.svg" alt="GitHub" width="24" height="24" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/spark.svg" alt="Ann Arbor SPARK" width="369" height="110" />
+            <img loading="lazy" decoding="async" class="reveal" src="./assets/partners/zli-logo.png" alt="Zell Lurie Institute" width="1531" height="847" />
           </div>
           <a class="button secondary dark" href="./partners.html">Meet our partners</a>
         </div>
       </section>
 
-      <section class="section section-pad page-close" id="get-involved">
+      <section class="section section-pad home-involve" id="get-involved" aria-labelledby="get-involved-title">
         <div class="container">
-          <div class="close-panel reveal">
+          <div class="home-involve-intro reveal">
             <p class="eyebrow">Get involved</p>
-            <h2>Start from where you are.</h2>
-            <p class="close-lede">Questions about membership, programs, or partnerships? We'll route you to the right team.</p>
-            <div class="hero-actions">
-              <a class="button primary light" href="./contact.html">Contact MPowered</a>
-              <a class="button secondary light" href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Follow on Instagram</a>
-            </div>
-            <p class="close-note">Or email <a href="mailto:mpowered-directors@umich.edu?subject=Join%20the%20MPowered%20interest%20list">mpowered-directors@umich.edu</a> to join the interest list.</p>
+            <h2 id="get-involved-title">Tap into MPowered.</h2>
+            <p>Apply to the team, join the newsletter, or follow MPowered on Instagram and LinkedIn.</p>
+          </div>
+
+          <div class="home-involve-actions" data-reveal-stagger>
+            <a
+              class="home-involve-action reveal"
+              href="https://forms.gle/p5iEdFiHLDt48kzQ7"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>01</span>
+              <strong>Apply to the team</strong>
+              <p>Submit the fall leadership application.</p>
+            </a>
+            <a
+              class="home-involve-action reveal"
+              href="https://docs.google.com/forms/d/e/1FAIpQLScIPvO8t7nrCTM-ebi2bUcAOLyFCqLjKZ3Ze0lbXn_U_4exyQ/viewform"
+              target="_blank"
+              rel="noreferrer"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>02</span>
+              <strong>Newsletter</strong>
+              <p>Email the directors to join the interest list.</p>
+            </a>
+            <a
+              class="home-involve-action reveal"
+              href="https://instagram.com/mpoweredentrepreneurship"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="home-involve-ig"><img src="./assets/instagram.svg" alt="" width="18" height="18" decoding="async" /></span>
+              <strong>Instagram</strong>
+              <p>Follow @mpoweredentrepreneurship.</p>
+            </a>
+            <a
+              class="home-involve-action reveal"
+              href="https://www.linkedin.com/company/official-umich-mpowered-organization/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="home-involve-social"><img src="./assets/linkedin.svg" alt="" width="18" height="18" decoding="async" /></span>
+              <strong>LinkedIn</strong>
+              <p>Follow the official MPowered organization page.</p>
+            </a>
+          </div>
+
+          <div class="home-involve-foot reveal">
+            <a class="button primary light" href="./contact.html">Open Get Involved</a>
+            <p>Questions? Email <a href="mailto:mpowered-directors@umich.edu">mpowered-directors@umich.edu</a>.</p>
           </div>
         </div>
       </section>
@@ -274,12 +384,15 @@
           <a href="./programs/trailblaze.html">TrailBlaze</a>
           <a href="./programs/marketing.html">Marketing</a>
           <a href="./programs/1000-pitches.html">10,000 Pitches</a>
+          <a href="./programs/mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="./index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="./team.html">Team</a>
           <a href="./alumni.html">Alumni</a>
           <a href="./partners.html">Partners</a>
           <a href="./contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -288,6 +401,6 @@
       </div>
     </footer>
 
-    <script src="./script.js?v=20260720-loader-clean-exit"></script>
+    <script defer src="./script.js?v=20260807-build-logo-solid"></script>
   </body>
 </html>

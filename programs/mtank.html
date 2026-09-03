@@ -2,32 +2,47 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>MTank | MPowered Entrepreneurship</title>
     <meta name="description" content="MTank gives University of Michigan student founders live pitch feedback, judge coaching, exposure, and the opportunity to compete for capital." />
+    <meta property="og:title" content="MTank | MPowered Entrepreneurship" />
+    <meta property="og:description" content="Live pitch feedback, judge coaching, exposure, and a chance to compete for capital." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="./assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="../assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="../assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../styles.css?v=20260720-mtank-editorial" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css?v=20260807-programs-scroll" />
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
-  <body class="mtank-page">
+  <body class="program-template">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
+            <a href="../index.html#pathfinder">Your path</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
-          <a href="../alumni.html">Alumni</a>
+            <a href="../alumni.html">Alumni</a>
             <a href="../partners.html">Partners</a>
           </div>
           <a class="button primary nav-cta" href="../contact.html">Get involved</a>
@@ -35,116 +50,127 @@
       </div>
     </header>
 
-    <main>
-      <section class="mtank-hero">
-        <div class="container mtank-hero-grid">
-          <a class="program-back-link mtank-back-link" href="../index.html#programs">← All programs</a>
-          <div class="mtank-hero-copy">
-            <p class="eyebrow">Program 02 · Pitch</p>
+    <main id="main">
+      <section class="program-hero">
+        <div class="container program-hero-grid">
+          <div class="program-hero-copy hero-enter">
+            <a class="program-back-link" href="../index.html#programs">← All programs</a>
+            <p class="eyebrow dark">Program 02 · Pitch</p>
             <h1>MTank</h1>
-            <p class="mtank-hero-lede">
+            <p class="program-hero-lede">
               Put your startup idea in front of live judges. Get direct feedback, coaching, exposure, and a chance to
               compete for capital.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#compete">See the competition</a>
-              <a class="button secondary light" href="#join-team">Build the event</a>
+              <a class="button primary" href="../contact.html">Get competition updates</a>
+              <a class="button secondary" href="#how-it-works">How it works</a>
             </div>
-            <dl class="mtank-hero-facts" aria-label="MTank experience">
-              <div><dt>Live</dt><dd>feedback</dd></div>
-              <div><dt>Judge</dt><dd>coaching</dd></div>
-              <div><dt>Capital</dt><dd>competition</dd></div>
-              <div><dt>Campus</dt><dd>exposure</dd></div>
+            <dl class="program-hero-facts" aria-label="MTank experience">
+              <div>
+                <dt>Live</dt>
+                <dd>Judge feedback</dd>
+              </div>
+              <div>
+                <dt>Stage</dt>
+                <dd>Campus finals</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd>Capital competition</dd>
+              </div>
             </dl>
           </div>
-          <figure class="mtank-hero-media">
-            <img src="../assets/programs/mtank.png" alt="MTank pitch competition audience and wordmark" loading="eager" />
-            <figcaption>Presented by MPowered · University of Michigan</figcaption>
-          </figure>
         </div>
       </section>
 
-      <section class="section section-pad mtank-competition" id="compete">
-        <div class="container">
-          <div class="mtank-competition-grid">
-            <header class="mtank-competition-heading reveal">
-              <p class="eyebrow dark">Enter the tank</p>
-              <h2>Your idea. A live room. Real momentum.</h2>
-            </header>
-            <div class="mtank-competition-copy reveal">
-              <p>
-                Inspired by the energy of Shark Tank, MTank gives students a stage to pitch startup ideas, receive
-                live feedback, work with judges, and compete for capital. It is a chance to get an early idea into the
-                room or add momentum to a startup already in motion.
-              </p>
-              <a class="button primary" href="../contact.html">Get competition updates</a>
-            </div>
-          </div>
-          <div class="mtank-founder-value" data-reveal-stagger>
-            <article class="reveal"><span>01</span><h3>Guidance</h3><p>Shape the story and make the opportunity easier to understand.</p></article>
-            <article class="reveal"><span>02</span><h3>Feedback</h3><p>Hear direct reactions from judges while the idea is still taking shape.</p></article>
-            <article class="reveal"><span>03</span><h3>Exposure</h3><p>Put the venture in front of Michigan's entrepreneurship community.</p></article>
-            <article class="reveal"><span>04</span><h3>Momentum</h3><p>Leave with a clearer next move for the startup.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-pad mtank-awards">
-        <div class="container mtank-awards-grid">
-          <header class="reveal">
-            <p class="eyebrow dark">Changing award pathways</p>
-            <h2>Different ideas deserve different ways to win.</h2>
-          </header>
-          <div class="mtank-award-list" data-reveal-stagger>
-            <article class="reveal"><span>Overall placement</span><p>Recognition for the strongest pitches in the field.</p></article>
-            <article class="reveal"><span>Art startup</span><p>A pathway that can recognize ventures rooted in art and creative practice.</p></article>
-            <article class="reveal"><span>Sustainability startup</span><p>A pathway that can recognize ideas addressing environmental challenges.</p></article>
-          </div>
-          <p class="mtank-awards-note reveal">Award areas can change each year with the competition.</p>
-        </div>
-      </section>
-
-      <section class="section section-pad mtank-timeline">
-        <div class="container mtank-timeline-grid">
-          <header class="reveal">
-            <p class="eyebrow">The 2026-27 cycle</p>
-            <h2>Three dates from application to finals.</h2>
-          </header>
-          <ol class="mtank-dates" data-reveal-stagger>
-            <li class="reveal"><span>01</span><div><strong>January 24</strong><p>Application deadline</p></div></li>
-            <li class="reveal"><span>02</span><div><strong>February 19</strong><p>Semi-finals</p></div></li>
-            <li class="reveal"><span>03</span><div><strong>March 26</strong><p>Finals</p></div></li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section section-pad mtank-team" id="join-team">
-        <div class="container">
-          <header class="section-heading reveal">
-            <p class="eyebrow dark">Build MTank</p>
-            <h2>Help create the stage behind the pitches.</h2>
+      <section class="section section-pad program-about">
+        <div class="container program-about-grid">
+          <div class="program-about-copy reveal">
+            <h2>Your idea. A live room. Real momentum.</h2>
             <p>
-              MTank's small, hands-on team gives students real agency over how the event takes shape each year.
+              Inspired by the energy of Shark Tank, MTank gives students a stage to pitch startup ideas, receive live
+              feedback, work with judges, and compete for capital.
             </p>
-          </header>
-          <div class="mtank-team-layout">
-            <div class="mtank-role-list" data-reveal-stagger>
-              <article class="reveal"><span>Marketing</span><p>Build the campaign that brings founders and the campus audience into the room.</p></article>
-              <article class="reveal"><span>Shark leads</span><p>Help shape the judge experience and the feedback founders receive.</p></article>
-              <article class="reveal"><span>Sponsorship</span><p>Develop the relationships and resources that help the event grow.</p></article>
-              <a class="button primary reveal" href="../contact.html">Ask about joining the team</a>
-            </div>
-            <aside class="program-director-card mtank-director reveal" data-program-director="mtank"></aside>
+            <p>
+              It is a chance to get an early idea into the room or add momentum to a startup already in motion - with
+              Michigan's entrepreneurship community watching.
+            </p>
+            <ul class="program-about-list">
+              <li>Live pitch night with real judges</li>
+              <li>Feedback, coaching, and campus exposure</li>
+              <li>Competition for capital support</li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="section section-pad page-close mtank-close">
+      <section class="section section-pad program-how" id="how-it-works">
+        <div class="container">
+                    <header class="section-heading reveal">
+            <p class="eyebrow dark">How it works</p>
+            <h2>Apply. Advance. Pitch the finals.</h2>
+          </header>
+          <ol class="program-steps" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Apply</h3>
+                <p>Submit your startup idea for the current MTank cycle.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Semifinals &amp; mentorship</h3>
+                <p>Advance through review, then sharpen the pitch with mentorship and feedback.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Finals</h3>
+                <p>Pitch live to judges and the campus audience for capital and momentum.</p>
+              </div>
+            </li>
+          </ol>
+          <ol class="program-dates" aria-label="2026-27 MTank cycle" data-reveal-stagger>
+            <li class="reveal">
+              <span>01</span>
+              <strong>January 24</strong>
+              <p>Application deadline</p>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <strong>February 19</strong>
+              <p>Semi-finals</p>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <strong>March 26</strong>
+              <p>Finals</p>
+            </li>
+          </ol>
+          <p class="program-how-note reveal">2026-27 cycle dates. Award pathways can change each year with the competition.</p>
+        </div>
+      </section>
+
+      <section class="section section-pad program-leadership">
+        <div class="container program-leadership-grid">
+          <div class="program-leadership-copy reveal">
+            <p class="eyebrow dark">Leadership</p>
+            <h2>Pitch the idea or help build the room.</h2>
+            <p>Ask about competing, joining the MTank team, or getting updates for the current cycle.</p>
+          </div>
+          <aside class="program-director-card reveal" data-program-director="mtank"></aside>
+        </div>
+      </section>
+
+      <section class="section section-pad page-close program-close">
         <div class="container">
           <div class="close-panel reveal">
             <p class="eyebrow">Choose your side of the stage</p>
-            <h2>Pitch the idea or help build the room.</h2>
-            <p class="close-lede">Contact MPowered for the current MTank competition and team routes.</p>
+            <h2>Compete - or help run MTank.</h2>
+            <p class="close-lede">Contact MPowered for the current competition and team routes.</p>
             <div class="hero-actions">
               <a class="button primary light" href="../contact.html">Ask about competing</a>
               <a class="button secondary light" href="../contact.html">Ask about the team</a>
@@ -164,12 +190,15 @@
           <a href="./trailblaze.html">TrailBlaze</a>
           <a href="./marketing.html">Marketing</a>
           <a href="./1000-pitches.html">10,000 Pitches</a>
+          <a href="./mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="../index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="../team.html">Team</a>
           <a href="../alumni.html">Alumni</a>
           <a href="../partners.html">Partners</a>
           <a href="../contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -177,6 +206,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js?v=20260720-fiona-bio"></script>
+    <script defer src="../script.js?v=20260807-programs-scroll"></script>
   </body>
 </html>

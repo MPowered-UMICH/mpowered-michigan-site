@@ -2,35 +2,50 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>MCombinator | MPowered Entrepreneurship</title>
     <meta
       name="description"
       content="MCombinator by MPowered is Michigan's premier student-led, one-semester pre-seed accelerator for University of Michigan builders."
     />
+    <meta property="og:title" content="MCombinator | MPowered Entrepreneurship" />
+    <meta property="og:description" content="Michigan's student-led, one-semester pre-seed accelerator for University of Michigan builders." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/mpowered-og-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MPowered Entrepreneurship" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="./assets/mpowered-og-share.jpg" />
     <link rel="icon" type="image/png" href="../assets/mpowered-blue-official.png" />
+    <link rel="apple-touch-icon" href="../assets/mpowered-blue-official.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles.css?v=20260807-programs-scroll" />
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"02ecc168dbd047e0babf68c18c775bf6"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
   <body class="mcombinator-page">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="../index.html" aria-label="MPowered Entrepreneurship home">
-          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="2625" height="530" decoding="async" />
+          <img class="brand-logo" src="../assets/mpowered-blue-official.png" alt="" width="180" height="36" decoding="async" />
         </a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle aria-controls="site-nav">
           <span></span>
           <span></span>
           <span></span>
         </button>
-        <nav class="nav" data-nav>
+        <nav class="nav" id="site-nav" data-nav>
           <div class="nav-primary">
             <a href="../index.html#about">About</a>
+            <a href="../index.html#pathfinder">Your path</a>
             <a href="../index.html#programs">Programs</a>
             <a href="../team.html">Team</a>
           <a href="../alumni.html">Alumni</a>
@@ -41,7 +56,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="mco-page-hero">
         <div class="container mco-page-hero-inner">
           <div class="mco-page-hero-copy reveal">
@@ -71,7 +86,12 @@
               </div>
             </dl>
             <div class="hero-actions">
-              <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now</a>
+              <a
+                class="button primary"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdDZy6ubcyYdnNurmgMt1seVYjMhRkXUHBskXfxndLPJaiwpA/viewform"
+                target="_blank"
+                rel="noreferrer"
+              >Apply to MCombinator</a>
               <a class="button secondary light" href="#curriculum">See the curriculum</a>
             </div>
           </div>
@@ -182,12 +202,12 @@
           </div>
           <div class="mco-partner-cards" data-reveal-stagger>
             <article class="mco-partner-card reveal">
-              <img src="../assets/partners/michigan.png" alt="University of Michigan" />
+              <img src="../assets/partners/michigan.png" alt="University of Michigan" width="640" height="480" loading="lazy" decoding="async" />
               <h3>Center for Entrepreneurship</h3>
               <p>Campus-wide innovation resources, faculty guidance, and tools for deep-tech and software ventures.</p>
             </article>
             <article class="mco-partner-card reveal">
-              <img src="../assets/partners/ross-impact.png" alt="Ross +Impact Studio" />
+              <img src="../assets/partners/ross-impact.png" alt="Ross +Impact Studio" width="351" height="78" loading="lazy" decoding="async" />
               <h3>Ross +Impact Studio</h3>
               <p>Business frameworks, impact-driven design, and operational insight for sustainable ventures.</p>
             </article>
@@ -212,7 +232,7 @@
                 <img src="../assets/ivana-vera-sanchez.jpg" alt="Ivana Vera Sanchez" width="56" height="56" />
                 <span>
                   <strong>Ivana Vera Sanchez</strong>
-                  <small>Co-Director of MCombinator</small>
+                  <small>MPowered Co-President</small>
                 </span>
               </a>
             </div>
@@ -223,8 +243,13 @@
             <p>Applications close</p>
             <strong>September 13, 2026</strong>
             <span>Cohort announced September 20, 2026</span>
-            <a class="button primary" href="https://forms.gle/p5iEdFiHLDt48kzQ7" target="_blank" rel="noreferrer">Apply now</a>
-            <small>Continue to the official MCombinator application form.</small>
+            <a
+              class="button primary"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdDZy6ubcyYdnNurmgMt1seVYjMhRkXUHBskXfxndLPJaiwpA/viewform"
+              target="_blank"
+              rel="noreferrer"
+            >Open the application</a>
+            <small>Complete the official MCombinator application through the linked Google Form.</small>
           </div>
         </div>
       </section>
@@ -254,12 +279,15 @@
           <a href="./trailblaze.html">TrailBlaze</a>
           <a href="./marketing.html">Marketing</a>
           <a href="./1000-pitches.html">10,000 Pitches</a>
+          <a href="./mpowered-build.html">MPowered Build</a>
+          <a class="footer-programs-link" href="../index.html#programs">Explore programs</a>
           <span class="footer-links-break" aria-hidden="true"></span>
           <a href="../team.html">Team</a>
           <a href="../alumni.html">Alumni</a>
           <a href="../partners.html">Partners</a>
           <a href="../contact.html">Get involved</a>
           <a href="https://instagram.com/mpoweredentrepreneurship" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/company/official-umich-mpowered-organization/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
         <div class="footer-base reveal">
           <p>© 2026 MPowered Entrepreneurship. Non-profit student organization.</p>
@@ -267,6 +295,6 @@
         </div>
       </div>
     </footer>
-    <script src="../script.js"></script>
+    <script defer src="../script.js?v=20260807-programs-scroll"></script>
   </body>
 </html>

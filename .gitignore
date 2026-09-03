@@ -1,3 +1,40 @@
+# OS / editor
 .DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets and local env
 .env
 .env.*
+*.pem
+*.key
+credentials.json
+**/secrets/
+
+# Local tooling / agent / QA (not for public)
+.audit/
+.mobile-qa/
+.cursor/
+.tmp*
+*.tmp
+.private/
+
+# Internal planning / research notes (kept locally, not published)
+AGENTS.md
+CODEX_HANDOFF.md
+CURSOR_HANDOFF.md
+SITE_CREATION_SKILLS.md
+UI_LAYOUT_AUDIT.md
+CFE_RESEARCH.md
+MCOMBINATOR_RESEARCH.md
+
+# Local media experiments and source masters
+videos/
+assets/source/
+
+# Dependencies if added later
+node_modules/
+package-lock.json
+yarn.lock
