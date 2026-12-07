@@ -36,53 +36,113 @@
     </header>
 
     <main>
+      <!--
+        SCF page draft (Davin, MPowered 2026-27 SCF website scope).
+        Placeholder copy is shown in [BRACKETS] and will be replaced as details are confirmed:
+        date/time/venue -> Venue; startup sign-up -> Startup Recruitment;
+        student RSVP + copy/branding -> Marketing; sponsorship -> TBD.
+      -->
       <section class="container program-page-hero">
         <div class="program-page-copy">
           <a class="program-back-link" href="../index.html#programs">← All programs</a>
           <p class="eyebrow dark">Program 01 · Career</p>
-          <h1>Startup Career Fair</h1>
-          <p class="hero-lede">Career fair with 45+ high-growth startups recruiting Michigan talent.</p>
+          <h1>Startup Career Fair [YEAR]</h1>
+          <p class="eyebrow dark">[DATE] · [TIME] · [VENUE], Ann Arbor</p>
+          <p class="hero-lede">
+            Meet [45+] high-growth startups hiring for internships and full-time roles — and talk directly with the
+            founders building them.
+          </p>
+          <div class="hero-actions">
+            <!-- TODO: replace href with [STUDENT RSVP LINK] -->
+            <a class="button primary" href="#attend">RSVP as a Student</a>
+            <!-- TODO: replace href with [STARTUP SIGN-UP LINK] -->
+            <a class="button secondary" href="#recruit">Register Your Startup</a>
+          </div>
         </div>
         <figure class="program-page-media">
-          <img src="../assets/programs/scf-gif.gif" alt="Startup Career Fair" loading="lazy" />
+          <img src="../assets/programs/scf-gif.gif" alt="Students and startups at the Startup Career Fair" loading="lazy" />
         </figure>
       </section>
 
-      <section class="section section-pad">
+      <section class="section section-pad" id="about">
+        <div class="container">
+          <div class="stats" aria-label="Startup Career Fair at a glance">
+            <div class="stat reveal">
+              <strong>[750+]</strong>
+              <span>Students</span>
+            </div>
+            <div class="stat reveal">
+              <strong>[45+]</strong>
+              <span>Startups</span>
+            </div>
+            <div class="stat reveal">
+              <strong>Internships &amp; roles</strong>
+              <span>Focus</span>
+            </div>
+          </div>
+        </div>
         <div class="container program-detail-grid">
           <div class="program-detail-copy reveal">
-            <h2>Startups meet Michigan builders.</h2>
+            <h2>About</h2>
             <p>
-              Startup Career Fair brings high-growth companies to campus so students can explore internships, full-time
-              roles, and direct founder access in one concentrated event.
+              Startup Career Fair is MPowered's flagship recruiting event, bringing [45+] high-growth startups to campus
+              to meet [750+] Michigan students. Students explore internships, full-time roles, and founder conversations
+              in one place. Startups get direct access to Michigan talent across every major.
             </p>
-            <p>
-              For startups, it is a pipeline into one of the country's strongest student talent pools. For students, it
-              is a front-row seat to companies building the next wave of ventures.
-            </p>
-            <ul class="program-detail-list">
-              <li>45+ high-growth startup employers</li>
-              <li>Internships, jobs, and founder conversations</li>
-              <li>Flagship MPowered campus recruiting event</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="../contact.html">Recruit or attend</a>
-            </div>
           </div>
           <aside class="program-director-card reveal" data-program-director="startup-career-fair"></aside>
         </div>
       </section>
 
-      <section class="section section-pad page-close">
+      <section class="section section-pad" id="attend">
+        <div class="container program-detail-grid">
+          <div class="program-detail-copy reveal">
+            <h2>Attendee Info</h2>
+            <p><strong>For students of all majors and years.</strong> No experience in startups needed.</p>
+            <ul class="program-detail-list">
+              <li><strong>When:</strong> [DATE], [START TIME]–[END TIME]</li>
+              <li><strong>Where:</strong> [VENUE NAME], [ADDRESS]</li>
+              <li><strong>Cost:</strong> Free</li>
+              <li><strong>RSVP:</strong> [STUDENT RSVP LINK] by [RSVP DEADLINE]</li>
+            </ul>
+            <p>
+              <strong>How to prepare:</strong> Bring copies of your resume, look over the list of attending startups
+              [LINK — posted by DATE], and come ready to ask founders about what they're building.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad" id="recruit">
+        <div class="container program-detail-grid">
+          <div class="program-detail-copy reveal">
+            <h2>Startup &amp; Sponsor Info</h2>
+            <p>
+              <strong>Recruit at SCF.</strong> Meet [750+] motivated Michigan students across engineering, business,
+              design, and more — all in one afternoon.
+            </p>
+            <ul class="program-detail-list">
+              <li><strong>Registration deadline:</strong> [DATE]</li>
+              <li><strong>Cost:</strong> [FREE / FEE]</li>
+              <li><strong>Register:</strong> [STARTUP SIGN-UP LINK]</li>
+            </ul>
+            <p>
+              <strong>Sponsor SCF.</strong> Sponsorship puts your brand in front of Michigan's startup-minded students.
+              [SPONSORSHIP TIERS / BENEFITS]. Interested? [SPONSOR INQUIRY LINK OR EMAIL]
+            </p>
+            <p>[OPTIONAL: Past participating startups — logo grid]</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-pad page-close" id="contact">
         <div class="container">
           <div class="close-panel reveal">
-            <p class="eyebrow">Get involved</p>
-                <h2>Ready to take the next step?</h2>
-                <p class="close-lede">Reach out to MPowered and we'll connect you with the right program team.</p>
-                <div class="hero-actions">
-                  <a class="button primary light" href="../contact.html">Contact MPowered</a>
-                  <a class="button secondary light" href="../index.html#programs">Explore programs</a>
-                </div>
+            <p class="eyebrow">Contact</p>
+            <h2>Questions about recruiting, sponsoring, or attending?</h2>
+            <p class="close-lede">Reach the SCF team:</p>
+            <p class="close-lede">[DIRECTOR NAME], Startup Career Fair Director — [EMAIL]</p>
+            <p class="close-lede">General: <a href="mailto:mpowered-directors@umich.edu">mpowered-directors@umich.edu</a></p>
           </div>
         </div>
       </section>
